@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1016000**
-- latest census cursor: **2998686**
+- total census repositories scanned: **1024000**
+- latest census cursor: **3019257**
 - retained candidates: **200**
 - governed fork queue: **47**
 
@@ -52,12 +52,8 @@
 - **DataDog/datadog-agent** — score=0.831, stars=3775; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **gma1k/podtrace** — score=0.825, stars=205; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:kubernetes
+- **mogretici/nestlens** — score=0.821, stars=46; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:logging
 - **deployex/observer_web** — score=0.819, stars=54; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **logtide-dev/logtide** — score=0.816, stars=462; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-
-### embedded-iot
-
-- **IOsonata/IOsonata** — score=0.813, stars=92; category:embedded-iot, keyword:embedded, keyword:iot, keyword:firmware, keyword:sensors
 
 ### mobile-crossplatform
 
