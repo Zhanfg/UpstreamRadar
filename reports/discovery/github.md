@@ -1,14 +1,15 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1056000**
-- latest census cursor: **3106453**
+- total census repositories scanned: **1064000**
+- latest census cursor: **3128609**
 - retained candidates: **200**
-- governed fork queue: **47**
+- governed fork queue: **48**
 
 ## Top directions
 
 ### ai-agents
 
+- **openlit/openlit** — score=0.935, stars=3113; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
 - **DemonDamon/AgenticX** — score=0.933, stars=238; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:orchestration
 - **wulawulu/learn-claude-code-rs** — score=0.924, stars=144; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **context-labs/whip** — score=0.919, stars=1104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
@@ -16,7 +17,6 @@
 - **Balanov/uncut** — score=0.917, stars=104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **saigontechnology/AgentCrew** — score=0.917, stars=225; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
 - **ThreeMoonsLab/agents-shipgate** — score=0.913, stars=87; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
-- **ashishsinha1602/schemagate** — score=0.913, stars=127; category:ai-agents, keyword:agent, keyword:mcp, keyword:llm, keyword:rag
 
 ### android-kernel
 
@@ -39,17 +39,17 @@
 - **digoal/blog** — score=0.853, stars=8616; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **amacneil/dbmate** — score=0.836, stars=7562; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **DokaDev/datarig** — score=0.835, stars=171; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **xo/usql** — score=0.834, stars=10181; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **stephenafamo/bob** — score=0.830, stars=1804; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
 - **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **monoscope-tech/monoscope** — score=0.838, stars=2144; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **monoscope-tech/monoscope** — score=0.838, stars=2158; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **metrico/gigapipe** — score=0.835, stars=1725; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **DataDog/datadog-agent** — score=0.831, stars=3775; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **DataDog/datadog-agent** — score=0.831, stars=3780; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **gma1k/podtrace** — score=0.825, stars=205; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:kubernetes
 - **mogretici/nestlens** — score=0.821, stars=46; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:logging
@@ -59,7 +59,6 @@
 
 - **sceneview/sceneview** — score=0.819, stars=1379; category:mobile-crossplatform, keyword:flutter, keyword:swiftui, keyword:kotlin-multiplatform, keyword:ios
 - **dkhamsing/open-source-ios-apps** — score=0.818, stars=53505; category:mobile-crossplatform, keyword:flutter, keyword:react-native, keyword:swiftui, keyword:ios
-- **NativeScript/SimDeck** — score=0.815, stars=161; category:mobile-crossplatform, keyword:flutter, keyword:react-native, keyword:swiftui, keyword:ios
 
 ### networking
 
@@ -86,6 +85,7 @@
 ## Fork queue
 
 - **ahmed-alnassif/GKID-Kernels** → android-kernel (score=0.945, license=GPL-3.0)
+- **openlit/openlit** → ai-agents (score=0.935, license=Apache-2.0)
 - **HyNetworks/hysteria** → networking (score=0.933, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
@@ -104,6 +104,5 @@
 - **Agent-One-Lab/AgentFly** → ai-agents (score=0.901, license=Apache-2.0)
 - **nibor1896/Crow** → ai-agents (score=0.898, license=MIT)
 - **hedioum/Hedioum-Pool-Tunnel** → networking (score=0.897, license=GPL-3.0)
-- **CodeSoul-co/Hypha** → ai-agents (score=0.897, license=Apache-2.0)
 
 Fork execution is intentionally separated from discovery so namespace, permissions, deduplication, and daily/weekly caps can be enforced safely.
