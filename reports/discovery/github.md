@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1040000**
-- latest census cursor: **3062040**
+- total census repositories scanned: **1048000**
+- latest census cursor: **3083789**
 - retained candidates: **200**
 - governed fork queue: **47**
 
@@ -27,7 +27,7 @@
 - **Najip/KernelSU_SUSFS_Samsung_SM-A325X** — score=0.891, stars=3; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **SampleBlazkness/AdbHide-Kernel** — score=0.890, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **leemikepop/avd-kernelsu-x86_64** — score=0.888, stars=4; category:android-kernel, keyword:android, keyword:gki, keyword:kernelsu, keyword:susfs
-- **iasnezhkov/android_device_ikko_mindone** — score=0.883, stars=1; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:device-tree
+- **iasnezhkov/android_device_ikko_mindone** — score=0.884, stars=1; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:device-tree
 
 ### data-engineering
 
