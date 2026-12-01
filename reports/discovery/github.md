@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1064000**
-- latest census cursor: **3128609**
+- total census repositories scanned: **1072000**
+- latest census cursor: **3150812**
 - retained candidates: **200**
 - governed fork queue: **48**
 
@@ -31,7 +31,7 @@
 
 ### data-engineering
 
-- **apache/flink-cdc** — score=0.816, stars=6495; category:data-engineering, keyword:data-pipeline, keyword:etl, keyword:kafka, keyword:streaming
+- **apache/flink-cdc** — score=0.816, stars=6494; category:data-engineering, keyword:data-pipeline, keyword:etl, keyword:kafka, keyword:streaming
 
 ### databases-storage
 
