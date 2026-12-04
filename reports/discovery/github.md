@@ -1,15 +1,15 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1096000**
-- latest census cursor: **3218345**
+- total census repositories scanned: **1104000**
+- latest census cursor: **3240903**
 - retained candidates: **200**
-- governed fork queue: **48**
+- governed fork queue: **49**
 
 ## Top directions
 
 ### ai-agents
 
-- **openlit/openlit** — score=0.935, stars=3113; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
+- **openlit/openlit** — score=0.935, stars=3132; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
 - **DemonDamon/AgenticX** — score=0.933, stars=238; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:orchestration
 - **wulawulu/learn-claude-code-rs** — score=0.924, stars=144; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **context-labs/whip** — score=0.919, stars=1104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
@@ -43,9 +43,9 @@
 ### devops-observability
 
 - **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **monoscope-tech/monoscope** — score=0.838, stars=2158; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **metrico/gigapipe** — score=0.835, stars=1725; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **DataDog/datadog-agent** — score=0.831, stars=3780; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **monoscope-tech/monoscope** — score=0.838, stars=2168; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **gma1k/podtrace** — score=0.825, stars=205; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:kubernetes
 - **mogretici/nestlens** — score=0.821, stars=46; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:logging
