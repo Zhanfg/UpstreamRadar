@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1088000**
-- latest census cursor: **3196026**
+- total census repositories scanned: **1096000**
+- latest census cursor: **3218345**
 - retained candidates: **200**
 - governed fork queue: **48**
 
@@ -28,10 +28,6 @@
 - **SampleBlazkness/AdbHide-Kernel** — score=0.890, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **leemikepop/avd-kernelsu-x86_64** — score=0.889, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernelsu, keyword:susfs
 - **iasnezhkov/android_device_ikko_mindone** — score=0.884, stars=1; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:device-tree
-
-### data-engineering
-
-- **apache/flink-cdc** — score=0.816, stars=6494; category:data-engineering, keyword:data-pipeline, keyword:etl, keyword:kafka, keyword:streaming
 
 ### databases-storage
 
@@ -77,10 +73,10 @@
 - **getkern/kern** — score=0.875, stars=491; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:rootless
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **exein-io/analyzer-scan** — score=0.848, stars=5; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
-- **m62624/cageforge** — score=0.845, stars=2; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
+- **m62624/cageforge** — score=0.846, stars=2; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **Steck43/isolation-layer** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **whiskeyjimbo/bento** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **cokovali10-sketch/AegisRuntime** — score=0.829, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
+- **albyte-ai/qontain** — score=0.831, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 
 ## Fork queue
 
