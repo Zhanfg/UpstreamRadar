@@ -121,6 +121,30 @@
   },
   {
     "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "Mountless metamodule for KernelSU/Magisk: hides root modules from /proc/mounts. Stock GKI via LKM or built into the kernel",
+    "forks": 7,
+    "full_name": "Bouteillepleine/NoMount-Suite",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T08:18:11Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:kernel-module",
+      "keyword:magisk",
+      "recently-active"
+    ],
+    "score": 0.92424931,
+    "source_id": "1348859677",
+    "stars": 39,
+    "url": "https://github.com/Bouteillepleine/NoMount-Suite"
+  },
+  {
+    "auto_fork_eligible": true,
     "category": "ai-agents",
     "description": "Build an AI agent harness in Rust, from a minimal loop to tools, subagents, memory, teams, worktrees,   MCP, and typed tool routing.",
     "forks": 32,
@@ -816,6 +840,30 @@
     "url": "https://github.com/patil-shubham-dev/AgenticOS"
   },
   {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Unofficial LineageOS 24.0 / Android 17 device tree for the iKKO MindOne (MediaTek MT6789 / Helio G99) on the Linux 6.18 GKI kernel — own AIDL audio, sensors, GNSS and camera services, in-tree V4L2 Codec2, 64-bit only. lineage-23.2 branch for Android 16 with Linux 6.12",
+    "forks": 0,
+    "full_name": "iasnezhkov/android_device_ikko_mindone",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T13:00:24Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:device-tree",
+      "recently-active",
+      "license:Apache-2.0",
+      "emerging"
+    ],
+    "score": 0.88753999,
+    "source_id": "1372534919",
+    "stars": 2,
+    "url": "https://github.com/iasnezhkov/android_device_ikko_mindone"
+  },
+  {
     "auto_fork_eligible": true,
     "category": "networking",
     "description": "Chrome and Firefox extension (Manifest V3): leak protection for a SOCKS5 proxy or a system VPN/TUN. Matches timezone, language and geolocation to the proxy or VPN exit, blocks WebRTC, DNS and QUIC leaks, with kill switch and built-in leak test. A FoxyProxy alternative.",
@@ -910,30 +958,6 @@
     "source_id": "1217200228",
     "stars": 12,
     "url": "https://github.com/YawLabs/postgres-mcp"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Unofficial LineageOS 24.0 / Android 17 device tree for the iKKO MindOne (MediaTek MT6789 / Helio G99) on the Linux 6.18 GKI kernel — own AIDL audio, sensors, GNSS and camera services, in-tree V4L2 Codec2, 64-bit only. lineage-23.2 branch for Android 16 with Linux 6.12",
-    "forks": 0,
-    "full_name": "iasnezhkov/android_device_ikko_mindone",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-29T23:37:46Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:device-tree",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.88428707,
-    "source_id": "1372534919",
-    "stars": 1,
-    "url": "https://github.com/iasnezhkov/android_device_ikko_mindone"
   },
   {
     "auto_fork_eligible": true,
@@ -1364,6 +1388,30 @@
     "url": "https://github.com/Vladivostok1017/vangogh-kernel-ksu"
   },
   {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Go SDK, CLI and MCP server for streaming agents, tools, memory, retrieval and evaluations, with pluggable model providers and durable execution.",
+    "forks": 0,
+    "full_name": "urmzd/saige",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T20:38:34Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:rag",
+      "recently-active",
+      "license:Apache-2.0",
+      "emerging"
+    ],
+    "score": 0.87541176,
+    "source_id": "1185960398",
+    "stars": 6,
+    "url": "https://github.com/urmzd/saige"
+  },
+  {
     "auto_fork_eligible": true,
     "category": "security-sandbox",
     "description": "kern: fast, rootless container runtime and sandbox with no daemon. Runs untrusted code and AI agent tool calls under kernel-enforced isolation.",
@@ -1386,30 +1434,6 @@
     "source_id": "1304895218",
     "stars": 491,
     "url": "https://github.com/getkern/kern"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Go SDK, CLI and MCP server for streaming agents, tools, memory, retrieval and evaluations, with pluggable model providers and durable execution.",
-    "forks": 0,
-    "full_name": "urmzd/saige",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-21T06:20:14Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "keyword:rag",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.87499116,
-    "source_id": "1185960398",
-    "stars": 6,
-    "url": "https://github.com/urmzd/saige"
   },
   {
     "auto_fork_eligible": true,
@@ -1482,6 +1506,30 @@
     "source_id": "1233848543",
     "stars": 3,
     "url": "https://github.com/zlogic-labs/zlogic"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "An open-source AI coding agent designed to unlock the full potential of LLMs through intelligent context management, adaptive memory, and efficient tool use.",
+    "forks": 1,
+    "full_name": "yuuichieguchi/MomongaCode",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T19:51:15Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:ai-agent",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.8738789,
+    "source_id": "1448481300",
+    "stars": 3,
+    "url": "https://github.com/yuuichieguchi/MomongaCode"
   },
   {
     "auto_fork_eligible": false,
@@ -2177,6 +2225,30 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "Redmi K70 (vermeer) GKI 5.15.194 kernel with SukiSU-Nova + SUSFS + KPM",
+    "forks": 1,
+    "full_name": "xzhaoran/vermeer-gki-sukisu-susfs",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T14:19:01Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:GPL-2.0"
+    ],
+    "score": 0.86594198,
+    "source_id": "1463165448",
+    "stars": 0,
+    "url": "https://github.com/xzhaoran/vermeer-gki-sukisu-susfs"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": "Automated Android GKI build pipeline with ReSukiSU, SUSFS v2.3.0, ZeroMount, and Ring-0 Thermal Perf Engine",
     "forks": 0,
     "full_name": "CptOddball/GKI_KernelSU_SUSFS-Zero",
@@ -2392,6 +2464,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Plan-then-execute LLM agent for lab automation: grounded in the cell over MCP, it clarifies requests with the human through custom tools and emits a typed workflow spec that code validates; after human approval, Orca runs it deterministically, with no LLM in the loop, on a simulated workcell (SCARA arm, ROS 2).",
+    "forks": 0,
+    "full_name": "mihindupaul/agentic-orchestration",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T20:50:05Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:orchestration",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.86324929,
+    "source_id": "1466666246",
+    "stars": 1,
+    "url": "https://github.com/mihindupaul/agentic-orchestration"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Minimal agent runtime for Smeldr. Anthropic tool-use loop, MCP client, and cron scheduler. Embeds directly in a Smeldr app.",
     "forks": 0,
     "full_name": "Smeldr/agent",
@@ -2584,26 +2680,49 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
-    "description": "An open-source AI coding agent designed to unlock the full potential of LLMs through intelligent context management, adaptive memory, and efficient tool use.",
+    "description": "Turn agent experience into reusable capabilities: distill procedures, recall them when relevant, feed outcomes back. Local MCP server for Codex / DSH (Python 3.11+).",
     "forks": 0,
-    "full_name": "yuuichieguchi/MomongaCode",
+    "full_name": "SimulationDuTe/ToolSeed",
     "license_id": "MIT",
     "platform": "github",
-    "pushed_at": "2026-11-26T03:29:08Z",
+    "pushed_at": "2026-12-05T09:51:10Z",
     "reasons": [
       "category:ai-agents",
       "keyword:agent",
       "keyword:mcp",
+      "keyword:tool-use",
       "keyword:llm",
-      "keyword:ai-agent",
       "recently-active",
       "license:MIT",
       "emerging"
     ],
-    "score": 0.86183948,
-    "source_id": "1448481300",
+    "score": 0.86233606,
+    "source_id": "1423235462",
     "stars": 1,
-    "url": "https://github.com/yuuichieguchi/MomongaCode"
+    "url": "https://github.com/SimulationDuTe/ToolSeed"
+  },
+  {
+    "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "A github workflow to build custom android common kernels with specified parameters",
+    "forks": 25,
+    "full_name": "chknkernel/ack-build-workflow",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T16:34:41Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.860616,
+    "source_id": "962696766",
+    "stars": 9,
+    "url": "https://github.com/chknkernel/ack-build-workflow"
   },
   {
     "auto_fork_eligible": false,
@@ -2651,30 +2770,6 @@
     "source_id": "1116965238",
     "stars": 168,
     "url": "https://github.com/labstack/pitot"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Redmi K70 (vermeer) GKI 5.15.194 kernel with SukiSU-Nova + SUSFS + KPM",
-    "forks": 0,
-    "full_name": "xzhaoran/vermeer-gki-sukisu-susfs",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-18T18:19:06Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:susfs",
-      "recently-active",
-      "license:GPL-2.0"
-    ],
-    "score": 0.86041848,
-    "source_id": "1463165448",
-    "stars": 0,
-    "url": "https://github.com/xzhaoran/vermeer-gki-sukisu-susfs"
   },
   {
     "auto_fork_eligible": false,
@@ -2817,6 +2912,30 @@
     "source_id": "1301123185",
     "stars": 4,
     "url": "https://github.com/crapthings/hysteria-rust"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "zero: Android GKI kernel module (fork of enkernel, GPL-2.0)",
+    "forks": 0,
+    "full_name": "Cyruss-top/zero",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-04T21:46:21Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernel-module",
+      "recently-active",
+      "license:GPL-2.0",
+      "emerging"
+    ],
+    "score": 0.85729776,
+    "source_id": "1483838968",
+    "stars": 0,
+    "url": "https://github.com/Cyruss-top/zero"
   },
   {
     "auto_fork_eligible": false,
@@ -3037,6 +3156,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "A governed hook-execution engine for agent tool-use: declarative hooks.yaml, typed lifecycle events, sync/async execution with timeouts + budget gating, and in-process MCP tool invocation",
+    "forks": 0,
+    "full_name": "hairglasses-studio/hook-runner",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T20:27:37Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.85647981,
+    "source_id": "1293439506",
+    "stars": 0,
+    "url": "https://github.com/hairglasses-studio/hook-runner"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "AI agent that investigates production-line anomalies: anomaly/RUL analytics, RAG over SOPs, tool use, model routing, guardrails, human approval. Evaluated against baselines.",
     "forks": 0,
     "full_name": "Muskaanmahadik10/factory-copilot",
@@ -3153,6 +3296,30 @@
     "source_id": "1461115199",
     "stars": 0,
     "url": "https://github.com/haroonkhan02/agent-mcp-robotics"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "A4A: Anything for Agents. Turns a source of information into verified tasks and tools for LLM agents, and measures whether they help. Today the sources are Python repositories and their documentation.",
+    "forks": 0,
+    "full_name": "muhammadov-q/a4a",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T17:44:39Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.85625366,
+    "source_id": "1447564390",
+    "stars": 0,
+    "url": "https://github.com/muhammadov-q/a4a"
   },
   {
     "auto_fork_eligible": false,
@@ -3348,6 +3515,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Safe, auditable tool-using AI agent for access governance: MCP tools, human approval gate, prompt-injection defense, audit log and eval harness.",
+    "forks": 0,
+    "full_name": "ommundada16/Sentinel_Agent_Project",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T10:57:20Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "keyword:ai-agent",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.85568934,
+    "source_id": "1460223570",
+    "stars": 0,
+    "url": "https://github.com/ommundada16/Sentinel_Agent_Project"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Pull request reviewer on the Claude Agent SDK and a custom Model Context Protocol (MCP) server: Zod-validated structured findings, tool use, and a measured LLM evaluation suite. Private; synthetic data.",
     "forks": 0,
     "full_name": "juanescobarsv/pr-review-copilot",
@@ -3416,30 +3607,6 @@
     "source_id": "1311787094",
     "stars": 0,
     "url": "https://github.com/rarebit-one/harness-kernel"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Turn agent experience into reusable capabilities: distill procedures, recall them when relevant, feed outcomes back. Local MCP server for Codex / DSH (Python 3.11+).",
-    "forks": 0,
-    "full_name": "SimulationDuTe/ToolSeed",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-29T11:25:00Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85485313,
-    "source_id": "1423235462",
-    "stars": 0,
-    "url": "https://github.com/SimulationDuTe/ToolSeed"
   },
   {
     "auto_fork_eligible": false,
@@ -3563,11 +3730,11 @@
     "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "GKI2 5.10+ Kernels built with KernelSU & SUSFS",
-    "forks": 6287,
+    "forks": 6367,
     "full_name": "WildKernels/GKI_KernelSU_SUSFS",
     "license_id": "NOASSERTION",
     "platform": "github",
-    "pushed_at": "2026-11-21T12:16:46Z",
+    "pushed_at": "2026-12-05T19:56:59Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -3578,9 +3745,9 @@
       "recently-active",
       "community-signal"
     ],
-    "score": 0.8510723,
+    "score": 0.85112009,
     "source_id": "908746124",
-    "stars": 1769,
+    "stars": 1802,
     "url": "https://github.com/WildKernels/GKI_KernelSU_SUSFS"
   },
   {
@@ -3941,6 +4108,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "轻量级 LLM Agent 框架：ReAct、计划-执行、分层记忆、MCP 工具接入、任务评测，零重型依赖",
+    "forks": 0,
+    "full_name": "FredXing1/agentflow",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-05T11:31:58Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.83563728,
+    "source_id": "1484601210",
+    "stars": 0,
+    "url": "https://github.com/FredXing1/agentflow"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "Prebuilt LKM modules that bring Droidspaces container support to stock Android GKI kernels — no kernel reflash. Multi-KMI arm64 builds.",
     "forks": 4,
@@ -4107,6 +4298,53 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
+    "forks": 0,
+    "full_name": "PECABOO/Droidspaces-Xring-O1",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T16:40:32Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.83096508,
+    "source_id": "1481643411",
+    "stars": 0,
+    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "ZebraOps 的门面与调度中枢：契约、工具目录、验证规则与本地栈脚本。",
+    "forks": 0,
+    "full_name": "ZebraOps/zebra-agent",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T12:48:49Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:Apache-2.0",
+      "emerging"
+    ],
+    "score": 0.83094366,
+    "source_id": "1482268632",
+    "stars": 0,
+    "url": "https://github.com/ZebraOps/zebra-agent"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "security-sandbox",
     "description": "A runtime that runs AI agents like untrusted code: microVM isolation, no network except a broker that enforces allowlists and budgets, and a flight recorder.",
     "forks": 0,
@@ -4128,6 +4366,29 @@
     "source_id": "1236790855",
     "stars": 0,
     "url": "https://github.com/albyte-ai/qontain"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Monitor mode + packet injection for RTL8812AU USB Wi-Fi adapters (Alfa AWUS036ACH/ACS) on rooted Android GKI 6.1 phones via USB-C OTG. Kernel/driver patches — including the kCFI fix that otherwise reboots the phone on injection — plus a build guide and PC tooling to load and test over adb (cable or Wi-Fi).",
+    "forks": 0,
+    "full_name": "nachoalv/rtl8812au-android-gki",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-05T10:35:25Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-2.0",
+      "emerging"
+    ],
+    "score": 0.8304594,
+    "source_id": "1484559922",
+    "stars": 0,
+    "url": "https://github.com/nachoalv/rtl8812au-android-gki"
   },
   {
     "auto_fork_eligible": false,
@@ -4324,11 +4585,11 @@
     "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "Linux 6.18 for the iKKO MindOne (MediaTek MT6789 / Helio G99) — device modules, DTB/DTBO and a Kleaf DDK build over Google's android17-6.18 GKI, with android16-6.12 kept as the previous line; an independent port, made without vendor support",
-    "forks": 2,
+    "forks": 4,
     "full_name": "iasnezhkov/android_kernel_ikko_mindone",
     "license_id": "NOASSERTION",
     "platform": "github",
-    "pushed_at": "2026-11-29T23:01:27Z",
+    "pushed_at": "2026-12-05T00:40:24Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -4338,7 +4599,7 @@
       "recently-active",
       "emerging"
     ],
-    "score": 0.82550607,
+    "score": 0.8267733,
     "source_id": "1372535099",
     "stars": 10,
     "url": "https://github.com/iasnezhkov/android_kernel_ikko_mindone"
@@ -4505,261 +4766,5 @@
     "source_id": "264192686",
     "stars": 4611,
     "url": "https://github.com/supabase/supabase-js"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "努比亚 Z60 Ultra（NX721J）Android 16 内核 · 支持 Droidspaces 容器与 Kali NetHunter · 星云OS 2.0.8 / 6.1.145",
-    "forks": 0,
-    "full_name": "HANPU5838/Nubia-Z60-Ultra-Droidspaces-Kernel",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-03T15:59:18Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.82325068,
-    "source_id": "1448981873",
-    "stars": 0,
-    "url": "https://github.com/HANPU5838/Nubia-Z60-Ultra-Droidspaces-Kernel"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "devops-observability",
-    "description": "Laravel Telescope-inspired debugging and monitoring for NestJS. Track requests, queries, exceptions, jobs and 15 more watchers in a real-time dashboard, and let AI agents read it over MCP.",
-    "forks": 6,
-    "full_name": "mogretici/nestlens",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-28T22:45:33Z",
-    "reasons": [
-      "category:devops-observability",
-      "keyword:observability",
-      "keyword:monitoring",
-      "keyword:tracing",
-      "keyword:logging",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.82110479,
-    "source_id": "1121286497",
-    "stars": 46,
-    "url": "https://github.com/mogretici/nestlens"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "A GKI kernel ported for Redmi Note 4 (Nikel), current lacks HAL support, no UI availble.",
-    "forks": 0,
-    "full_name": "xzyylx00/android_kernel_xiaomi_nikel_gki",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-29T07:33:22Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.82041326,
-    "source_id": "1476369369",
-    "stars": 0,
-    "url": "https://github.com/xzyylx00/android_kernel_xiaomi_nikel_gki"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "🎬 StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation",
-    "forks": 0,
-    "full_name": "OpenRaiser/StudioBench",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-26T06:11:43Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.82011228,
-    "source_id": "1451264999",
-    "stars": 3,
-    "url": "https://github.com/OpenRaiser/StudioBench"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Claude Certified Architect Foundations exam-prep course: tested Python code for AI agents, Claude Agent SDK, tool use, MCP",
-    "forks": 0,
-    "full_name": "hereandnowai/claude-architect-course",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-26T21:00:43Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.81940544,
-    "source_id": "1473022649",
-    "stars": 1,
-    "url": "https://github.com/hereandnowai/claude-architect-course"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Read-only PostgreSQL MCP server for AI agents: ten DBA tools (SQL, EXPLAIN with hypothetical indexes, top queries, health checks, locks), bounded CSV results, one static Go binary. Drop-in replacement for crystaldba/postgres-mcp.",
-    "forks": 0,
-    "full_name": "a-lafon/postgres-dba-mcp",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-25T13:17:44Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:mcp",
-      "keyword:llm",
-      "keyword:model-context-protocol",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.81935887,
-    "source_id": "1430021742",
-    "stars": 1,
-    "url": "https://github.com/a-lafon/postgres-dba-mcp"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "devops-observability",
-    "description": "[Production Safe] Phoenix Liveview Dashboard for Observability including Ports and Processes details, Tracing/Profiling with erlang debugger, Beam VM metrics and much more",
-    "forks": 3,
-    "full_name": "deployex/observer_web",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-25T11:31:26Z",
-    "reasons": [
-      "category:devops-observability",
-      "keyword:observability",
-      "keyword:monitoring",
-      "keyword:tracing",
-      "keyword:metrics",
-      "recently-active",
-      "license:MIT"
-    ],
-    "score": 0.81926527,
-    "source_id": "923722875",
-    "stars": 54,
-    "url": "https://github.com/deployex/observer_web"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "OpenTelemetry-native agent observability: trace every LLM call, tool call and agent step, with cost per call, alerts, and Claude Code / Codex / Cursor session tracing. TypeScript SDK.",
-    "forks": 0,
-    "full_name": "glassflow/rius-sdk-typescript",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-20T09:05:08Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:llm",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.81913045,
-    "source_id": "1331873239",
-    "stars": 1,
-    "url": "https://github.com/glassflow/rius-sdk-typescript"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Guardrails service for AI agents. Default-deny tool call evaluation with LLM safety analysis, priority-ordered decision matrix, and human-in-the-loop escalations. Session recording, behavioral analysis, MCP proxy, secret redaction, and real-time audit.",
-    "forks": 9,
-    "full_name": "fpytloun/intaris",
-    "license_id": "NOASSERTION",
-    "platform": "github",
-    "pushed_at": "2026-11-22T19:07:27Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "emerging"
-    ],
-    "score": 0.81871799,
-    "source_id": "1182558298",
-    "stars": 23,
-    "url": "https://github.com/fpytloun/intaris"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "mobile-crossplatform",
-    "description": "3D & AR SDK for Jetpack Compose (Filament, ARCore), Compose Multiplatform, SwiftUI (RealityKit, ARKit) and the web, with Flutter and React Native bridges. The maintained successor to Google Sceneform. Opens glTF/GLB and USDZ, at real size in AR. Assistant-ready: MCP server, AGENTS.md and llms.txt.",
-    "forks": 251,
-    "full_name": "sceneview/sceneview",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-18T17:15:00Z",
-    "reasons": [
-      "category:mobile-crossplatform",
-      "keyword:flutter",
-      "keyword:swiftui",
-      "keyword:kotlin-multiplatform",
-      "keyword:ios",
-      "recently-active",
-      "license:Apache-2.0",
-      "community-signal"
-    ],
-    "score": 0.81857547,
-    "source_id": "426414439",
-    "stars": 1379,
-    "url": "https://github.com/sceneview/sceneview"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "mobile-crossplatform",
-    "description": ":iphone: Collaborative List of Open-Source iOS Apps",
-    "forks": 6199,
-    "full_name": "dkhamsing/open-source-ios-apps",
-    "license_id": "CC0-1.0",
-    "platform": "github",
-    "pushed_at": "2026-11-27T13:31:21Z",
-    "reasons": [
-      "category:mobile-crossplatform",
-      "keyword:flutter",
-      "keyword:react-native",
-      "keyword:swiftui",
-      "keyword:ios",
-      "recently-active",
-      "license:CC0-1.0",
-      "community-signal"
-    ],
-    "score": 0.81826516,
-    "source_id": "29887499",
-    "stars": 53505,
-    "url": "https://github.com/dkhamsing/open-source-ios-apps"
   }
 ]

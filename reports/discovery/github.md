@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1120000**
-- latest census cursor: **3286100**
+- total census repositories scanned: **1128000**
+- latest census cursor: **3307190**
 - retained candidates: **200**
-- governed fork queue: **49**
+- governed fork queue: **51**
 
 ## Top directions
 
@@ -21,13 +21,13 @@
 ### android-kernel
 
 - **ahmed-alnassif/GKID-Kernels** — score=0.945, stars=94; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
+- **Bouteillepleine/NoMount-Suite** — score=0.924, stars=39; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **Spring-bulid/MakoSU** — score=0.907, stars=18; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **sysretq0/android-kernel-builder** — score=0.906, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **ZxAlif-ID/Flavenz-Kernel-Peridot** — score=0.897, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **Najip/KernelSU_SUSFS_Samsung_SM-A325X** — score=0.891, stars=3; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **SampleBlazkness/AdbHide-Kernel** — score=0.890, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **leemikepop/avd-kernelsu-x86_64** — score=0.889, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernelsu, keyword:susfs
-- **iasnezhkov/android_device_ikko_mindone** — score=0.884, stars=1; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:device-tree
 
 ### databases-storage
 
@@ -48,13 +48,6 @@
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **gma1k/podtrace** — score=0.825, stars=205; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:kubernetes
-- **mogretici/nestlens** — score=0.821, stars=46; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:logging
-- **deployex/observer_web** — score=0.819, stars=54; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-
-### mobile-crossplatform
-
-- **sceneview/sceneview** — score=0.819, stars=1379; category:mobile-crossplatform, keyword:flutter, keyword:swiftui, keyword:kotlin-multiplatform, keyword:ios
-- **dkhamsing/open-source-ios-apps** — score=0.818, stars=53505; category:mobile-crossplatform, keyword:flutter, keyword:react-native, keyword:swiftui, keyword:ios
 
 ### networking
 
@@ -85,6 +78,7 @@
 - **HyNetworks/hysteria** → networking (score=0.933, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
+- **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.924, license=GPL-3.0)
 - **wulawulu/learn-claude-code-rs** → ai-agents (score=0.924, license=MIT)
 - **context-labs/whip** → ai-agents (score=0.919, license=Apache-2.0)
 - **EvannZhongg/Nosis** → ai-agents (score=0.918, license=MIT)
@@ -99,6 +93,5 @@
 - **keminar/anyproxy** → networking (score=0.903, license=MIT)
 - **Agent-One-Lab/AgentFly** → ai-agents (score=0.901, license=Apache-2.0)
 - **nibor1896/Crow** → ai-agents (score=0.898, license=MIT)
-- **hedioum/Hedioum-Pool-Tunnel** → networking (score=0.897, license=GPL-3.0)
 
 Fork execution is intentionally separated from discovery so namespace, permissions, deduplication, and daily/weekly caps can be enforced safely.
