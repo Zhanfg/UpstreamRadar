@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1136000**
-- latest census cursor: **3329118**
+- total census repositories scanned: **1144000**
+- latest census cursor: **3351500**
 - retained candidates: **200**
 - governed fork queue: **51**
 
@@ -43,7 +43,7 @@
 ### devops-observability
 
 - **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **monoscope-tech/monoscope** — score=0.838, stars=2168; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **monoscope-tech/monoscope** — score=0.838, stars=2175; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
