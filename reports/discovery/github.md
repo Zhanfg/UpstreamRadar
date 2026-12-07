@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1160000**
-- latest census cursor: **3396331**
+- total census repositories scanned: **1168000**
+- latest census cursor: **3419026**
 - retained candidates: **200**
-- governed fork queue: **51**
+- governed fork queue: **52**
 
 ## Top directions
 
@@ -25,9 +25,9 @@
 - **Spring-bulid/MakoSU** — score=0.907, stars=18; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **sysretq0/android-kernel-builder** — score=0.906, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **ZxAlif-ID/Flavenz-Kernel-Peridot** — score=0.897, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
+- **leemikepop/avd-kernelsu-x86_64** — score=0.893, stars=6; category:android-kernel, keyword:android, keyword:gki, keyword:kernelsu, keyword:susfs
 - **Najip/KernelSU_SUSFS_Samsung_SM-A325X** — score=0.891, stars=3; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
-- **SampleBlazkness/AdbHide-Kernel** — score=0.890, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
-- **leemikepop/avd-kernelsu-x86_64** — score=0.889, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernelsu, keyword:susfs
+- **iasnezhkov/android_device_ikko_mindone** — score=0.890, stars=3; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:device-tree
 
 ### databases-storage
 
@@ -47,18 +47,17 @@
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **gma1k/podtrace** — score=0.825, stars=205; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:kubernetes
 
 ### networking
 
-- **HyNetworks/hysteria** — score=0.933, stars=22960; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
+- **HyNetworks/hysteria** — score=0.934, stars=23332; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
 - **yuhaiin/yuhaiin** — score=0.925, stars=170; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 - **MiChongs/WutherCore** — score=0.905, stars=56; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:wireguard
 - **keminar/anyproxy** — score=0.903, stars=33; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
 - **hedioum/Hedioum-Pool-Tunnel** — score=0.897, stars=143; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
 - **tokyoxpa3/5G-Proxy-Client** — score=0.894, stars=17; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
+- **blue0x1/rosemary** — score=0.886, stars=17; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:network
 - **v2macapp/noleaker** — score=0.886, stars=40; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
-- **SnishaperTeam/Snishaper-Droid** — score=0.871, stars=2; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 
 ### security-sandbox
 
@@ -75,7 +74,7 @@
 
 - **ahmed-alnassif/GKID-Kernels** → android-kernel (score=0.945, license=GPL-3.0)
 - **openlit/openlit** → ai-agents (score=0.935, license=Apache-2.0)
-- **HyNetworks/hysteria** → networking (score=0.933, license=MIT)
+- **HyNetworks/hysteria** → networking (score=0.934, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
 - **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.924, license=GPL-3.0)
