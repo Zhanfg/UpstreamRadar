@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1168000**
-- latest census cursor: **3419026**
+- total census repositories scanned: **1176000**
+- latest census cursor: **3441181**
 - retained candidates: **200**
-- governed fork queue: **52**
+- governed fork queue: **53**
 
 ## Top directions
 
@@ -36,8 +36,8 @@
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **DokaDev/datarig** — score=0.837, stars=178; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **amacneil/dbmate** — score=0.836, stars=7562; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **DokaDev/datarig** — score=0.835, stars=171; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **xo/usql** — score=0.834, stars=10181; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
@@ -47,6 +47,7 @@
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
+- **uptrace/uptrace** — score=0.830, stars=4321; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
