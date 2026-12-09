@@ -1010,6 +1010,30 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "KMI-safe GKI 2.0 kernel (android13-5.15) for the AYN Thor on stock Android 13: KernelSU-Next, NTSync, MGLRU, zstd 1.5.7, zram recompression - tuned for gaming & emulation",
+    "forks": 0,
+    "full_name": "lucker6/ayn-thor-gki",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-09T15:41:13Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.88389888,
+    "source_id": "1482985911",
+    "stars": 1,
+    "url": "https://github.com/lucker6/ayn-thor-gki"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": "DarkniusX — universal GKI Linux 5.10 (android12-5.10 / KMI 9) kernel for Android 12+ devices. Vanilla and KernelSU Next variants.",
     "forks": 0,
     "full_name": "Raffxzr/DarkniusX",
@@ -1054,6 +1078,30 @@
     "source_id": "1434146832",
     "stars": 8,
     "url": "https://github.com/laninenterline/NekoSU"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Custom GKI 2.0 Kernel 6.6.89 for Samsung Galaxy A05 (SM-A055F) One UI 7 / Binary 17 (Kb17) with Built-in KernelSU-Next v3.4.2 & Kali NetHunter Full Arsenal.",
+    "forks": 0,
+    "full_name": "AkiraYotsu/android_kernel_samsung_a05m-nethunter",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-08T16:20:17Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "recently-active",
+      "license:GPL-2.0",
+      "emerging"
+    ],
+    "score": 0.88196449,
+    "source_id": "1487927805",
+    "stars": 1,
+    "url": "https://github.com/AkiraYotsu/android_kernel_samsung_a05m-nethunter"
   },
   {
     "auto_fork_eligible": false,
@@ -1725,6 +1773,28 @@
     "url": "https://github.com/tschk/rotary"
   },
   {
+    "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "no patch kernel Support DroidSpaces.",
+    "forks": 41,
+    "full_name": "Dere3046/_patchHarmony",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-09T11:19:49Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-2.0"
+    ],
+    "score": 0.8712943,
+    "source_id": "1375991451",
+    "stars": 96,
+    "url": "https://github.com/Dere3046/_patchHarmony"
+  },
+  {
     "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "Go agent runtime for tool-using, code-executing, multi-provider agents with MCP support, coding-agent CLI integrations, structured output, summarization, and parallel tool execution.",
@@ -1939,28 +2009,6 @@
     "source_id": "1302213188",
     "stars": 1,
     "url": "https://github.com/kusesad-1122/XinovaSU"
-  },
-  {
-    "auto_fork_eligible": true,
-    "category": "android-kernel",
-    "description": "no patch kernel Support DroidSpaces.",
-    "forks": 41,
-    "full_name": "Dere3046/_patchHarmony",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-24T15:54:36Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-2.0"
-    ],
-    "score": 0.86931256,
-    "source_id": "1375991451",
-    "stars": 73,
-    "url": "https://github.com/Dere3046/_patchHarmony"
   },
   {
     "auto_fork_eligible": false,
@@ -2892,6 +2940,29 @@
     "url": "https://github.com/CyberspaceVii/kernel-a67lg2"
   },
   {
+    "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "reconstruct kallsyms on ARM64 GKI, depends only on sprint_symbol.",
+    "forks": 11,
+    "full_name": "Dere3046/KallRecon",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-09T15:50:42Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-2.0",
+      "emerging"
+    ],
+    "score": 0.86038976,
+    "source_id": "1273660119",
+    "stars": 25,
+    "url": "https://github.com/Dere3046/KallRecon"
+  },
+  {
     "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "Local, tool-using AI agent with web UI, CLI and Telegram: long-term memory, sub-agents, scheduled automations, MCP tools, sandboxed shell with approvals. Runs on free-tier providers.",
@@ -2947,7 +3018,7 @@
     "full_name": "Mhsbrian/OpenBook",
     "license_id": "Apache-2.0",
     "platform": "github",
-    "pushed_at": "2026-12-02T22:17:55Z",
+    "pushed_at": "2026-12-09T16:01:24Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -2957,9 +3028,9 @@
       "license:Apache-2.0",
       "emerging"
     ],
-    "score": 0.85742376,
+    "score": 0.85961232,
     "source_id": "1446999905",
-    "stars": 16,
+    "stars": 18,
     "url": "https://github.com/Mhsbrian/OpenBook"
   },
   {
@@ -3417,29 +3488,6 @@
     "source_id": "1198073711",
     "stars": 0,
     "url": "https://github.com/eggrollofchaos/hpml-assetopsbench-smart-grid-mcp"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "reconstruct kallsyms on ARM64 GKI, depends only on sprint_symbol.",
-    "forks": 8,
-    "full_name": "Dere3046/KallRecon",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-22T06:53:50Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.85618038,
-    "source_id": "1273660119",
-    "stars": 20,
-    "url": "https://github.com/Dere3046/KallRecon"
   },
   {
     "auto_fork_eligible": false,
@@ -4016,6 +4064,29 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
+    "forks": 1,
+    "full_name": "PECABOO/Droidspaces-Xring-O1",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-09T15:23:35Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.84558909,
+    "source_id": "1481643411",
+    "stars": 2,
+    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "The workhorse agent loop you embed. Rust: one dependency, features pick the parts.",
     "forks": 0,
@@ -4061,29 +4132,6 @@
     "source_id": "996785011",
     "stars": 9365,
     "url": "https://github.com/databasus/databasus"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
-    "forks": 1,
-    "full_name": "PECABOO/Droidspaces-Xring-O1",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-07T14:55:47Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.84207724,
-    "source_id": "1481643411",
-    "stars": 1,
-    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
   },
   {
     "auto_fork_eligible": false,
@@ -4535,6 +4583,29 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Automated Telegram bot & GitHub Actions cloud builder for Android kernels (4.14–6.12 GKI, FolkPatch/APatch, KSUN, FinaSU), Smali Patcher + Auto-Deodex, ROM partition extractor, and Samsung LZ4 tools",
+    "forks": 0,
+    "full_name": "Adz1207/aurorax-kernel-builder",
+    "license_id": "AGPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-09T19:10:31Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:AGPL-3.0",
+      "emerging"
+    ],
+    "score": 0.83125098,
+    "source_id": "1484628819",
+    "stars": 0,
+    "url": "https://github.com/Adz1207/aurorax-kernel-builder"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "devops-observability",
     "description": "Main repository for Datadog Agent",
     "forks": 1545,
@@ -4630,6 +4701,29 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Reads a Samsung firmware package and shows Android, One UI, kernel and security patch, and whether kernel exploits like Dirty Frag still work on it (for our root powerusers)",
+    "forks": 0,
+    "full_name": "fthomys/samsung-firmware-analyzer",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-09T08:39:33Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.83037668,
+    "source_id": "1489600118",
+    "stars": 0,
+    "url": "https://github.com/fthomys/samsung-firmware-analyzer"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "databases-storage",
     "description": "SQL query builder and ORM/Factory generator for Go with support for PostgreSQL, MySQL and SQLite",
     "forks": 119,
@@ -4675,100 +4769,5 @@
     "source_id": "1460835528",
     "stars": 119,
     "url": "https://github.com/replit/datacat"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "devops-observability",
-    "description": "Open source APM: OpenTelemetry traces, metrics, and logs",
-    "forks": 222,
-    "full_name": "uptrace/uptrace",
-    "license_id": "AGPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-07T14:36:33Z",
-    "reasons": [
-      "category:devops-observability",
-      "keyword:observability",
-      "keyword:monitoring",
-      "keyword:tracing",
-      "keyword:metrics",
-      "recently-active",
-      "license:AGPL-3.0",
-      "community-signal"
-    ],
-    "score": 0.82957476,
-    "source_id": "440841550",
-    "stars": 4321,
-    "url": "https://github.com/uptrace/uptrace"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Hide active VPN from selected Android apps (kernel module + LSPosed + Zygisk)",
-    "forks": 43,
-    "full_name": "okhsunrog/vpnhide",
-    "license_id": "NOASSERTION",
-    "platform": "github",
-    "pushed_at": "2026-12-01T11:34:04Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:kernel-module",
-      "keyword:magisk",
-      "recently-active"
-    ],
-    "score": 0.82947918,
-    "source_id": "1206392342",
-    "stars": 727,
-    "url": "https://github.com/okhsunrog/vpnhide"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "security-sandbox",
-    "description": "AI-Native Secure Sandbox & Micro-Runtime — kernel-level isolation for AI agents with seccomp-BPF, memory forensics, Ed25519 signing.",
-    "forks": 0,
-    "full_name": "cokovali10-sketch/AegisRuntime",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-15T11:36:25Z",
-    "reasons": [
-      "category:security-sandbox",
-      "keyword:sandbox",
-      "keyword:seccomp",
-      "keyword:isolation",
-      "keyword:security",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.8294604,
-    "source_id": "1358248499",
-    "stars": 0,
-    "url": "https://github.com/cokovali10-sketch/AegisRuntime"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "在安卓手机上编译 AOSP GKI 内核的容器化工具：安装工具链、下载 5.4-6.18 各分支源码、按 Google 标准 GKI 配置编译，并打包 AnyKernel3 刷机包。",
-    "forks": 0,
-    "full_name": "oopnv70-lab/30",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-07T15:14:19Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.82942987,
-    "source_id": "1482506312",
-    "stars": 1,
-    "url": "https://github.com/oopnv70-lab/30"
   }
 ]

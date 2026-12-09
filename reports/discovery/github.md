@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1192000**
-- latest census cursor: **3485642**
+- total census repositories scanned: **1200000**
+- latest census cursor: **3507058**
 - retained candidates: **200**
-- governed fork queue: **53**
+- governed fork queue: **54**
 
 ## Top directions
 
@@ -47,7 +47,6 @@
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **uptrace/uptrace** — score=0.830, stars=4321; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
