@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1200000**
-- latest census cursor: **3507058**
+- total census repositories scanned: **1208000**
+- latest census cursor: **3528722**
 - retained candidates: **200**
-- governed fork queue: **54**
+- governed fork queue: **55**
 
 ## Top directions
 
@@ -15,7 +15,7 @@
 - **context-labs/whip** — score=0.919, stars=1104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **EvannZhongg/Nosis** — score=0.918, stars=206; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:llm
 - **Balanov/uncut** — score=0.917, stars=104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
-- **saigontechnology/AgentCrew** — score=0.917, stars=225; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
+- **saigontechnology/AgentCrew** — score=0.917, stars=228; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
 - **ThreeMoonsLab/agents-shipgate** — score=0.913, stars=87; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
 
 ### android-kernel
@@ -46,7 +46,6 @@
 - **monoscope-tech/monoscope** — score=0.838, stars=2175; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **replit/datacat** — score=0.830, stars=119; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
