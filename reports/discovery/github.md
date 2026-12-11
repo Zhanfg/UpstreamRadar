@@ -1,15 +1,15 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1208000**
-- latest census cursor: **3528722**
+- total census repositories scanned: **1216000**
+- latest census cursor: **3550596**
 - retained candidates: **200**
-- governed fork queue: **55**
+- governed fork queue: **56**
 
 ## Top directions
 
 ### ai-agents
 
-- **openlit/openlit** — score=0.935, stars=3132; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
+- **openlit/openlit** — score=0.936, stars=3151; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
 - **DemonDamon/AgenticX** — score=0.933, stars=238; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:orchestration
 - **wulawulu/learn-claude-code-rs** — score=0.924, stars=144; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **context-labs/whip** — score=0.919, stars=1104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
@@ -36,9 +36,9 @@
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **DokaDev/datarig** — score=0.837, stars=178; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **amacneil/dbmate** — score=0.836, stars=7562; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **xo/usql** — score=0.834, stars=10181; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **DokaDev/datarig** — score=0.837, stars=182; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **amacneil/dbmate** — score=0.836, stars=7595; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **xo/usql** — score=0.834, stars=10197; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
@@ -72,7 +72,7 @@
 ## Fork queue
 
 - **ahmed-alnassif/GKID-Kernels** → android-kernel (score=0.945, license=GPL-3.0)
-- **openlit/openlit** → ai-agents (score=0.935, license=Apache-2.0)
+- **openlit/openlit** → ai-agents (score=0.936, license=Apache-2.0)
 - **HyNetworks/hysteria** → networking (score=0.934, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
