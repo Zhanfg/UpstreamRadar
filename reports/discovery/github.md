@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1216000**
-- latest census cursor: **3550596**
+- total census repositories scanned: **1224000**
+- latest census cursor: **3571745**
 - retained candidates: **200**
 - governed fork queue: **56**
 
@@ -63,7 +63,7 @@
 - **GreyhavenHQ/greywall** — score=0.877, stars=310; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **getkern/kern** — score=0.875, stars=491; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:rootless
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **exein-io/analyzer-scan** — score=0.848, stars=5; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
+- **exein-io/analyzer-scan** — score=0.853, stars=6; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
 - **m62624/cageforge** — score=0.846, stars=2; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **W2k3/py-sandbox-runner** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **Steck43/isolation-layer** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
