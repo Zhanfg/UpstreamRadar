@@ -14,5 +14,5 @@ authors = [
 ]
 dependencies = []
 
-[tool.setuptools]
-packages = ["upstreamradar"]
+[tool.setuptools.packages.find]
+include = ["upstreamradar", "upstreamradar.*"]
