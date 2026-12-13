@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1240000**
-- latest census cursor: **3615252**
+- total census repositories scanned: **1248000**
+- latest census cursor: **3636873**
 - retained candidates: **200**
 - governed fork queue: **57**
 
@@ -37,7 +37,6 @@
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **DokaDev/datarig** — score=0.837, stars=182; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **amacneil/dbmate** — score=0.836, stars=7595; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
