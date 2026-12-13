@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1232000**
-- latest census cursor: **3593626**
+- total census repositories scanned: **1240000**
+- latest census cursor: **3615252**
 - retained candidates: **200**
-- governed fork queue: **56**
+- governed fork queue: **57**
 
 ## Top directions
 
@@ -38,18 +38,16 @@
 - **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **DokaDev/datarig** — score=0.837, stars=182; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **amacneil/dbmate** — score=0.836, stars=7595; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **xo/usql** — score=0.834, stars=10197; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
 - **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **monoscope-tech/monoscope** — score=0.838, stars=2175; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 - **metrico/gigapipe** — score=0.837, stars=1727; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **DataDog/datadog-agent** — score=0.831, stars=3787; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
-- **HyNetworks/hysteria** — score=0.934, stars=23332; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
+- **HyNetworks/hysteria** — score=0.934, stars=23372; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
 - **yuhaiin/yuhaiin** — score=0.925, stars=170; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 - **MiChongs/WutherCore** — score=0.905, stars=56; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:wireguard
 - **keminar/anyproxy** — score=0.903, stars=33; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
@@ -65,9 +63,6 @@
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **exein-io/analyzer-scan** — score=0.853, stars=6; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
 - **m62624/cageforge** — score=0.846, stars=2; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **W2k3/py-sandbox-runner** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **Steck43/isolation-layer** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **whiskeyjimbo/bento** — score=0.835, stars=0; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 
 ## Fork queue
 
