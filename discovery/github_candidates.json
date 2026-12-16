@@ -97,6 +97,30 @@
   },
   {
     "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "Mountless metamodule for KernelSU/Magisk: hides root modules from /proc/mounts. Stock GKI via LKM or built into the kernel",
+    "forks": 10,
+    "full_name": "Bouteillepleine/NoMount-Suite",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-16T05:33:00Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:kernel-module",
+      "keyword:magisk",
+      "recently-active"
+    ],
+    "score": 0.92737784,
+    "source_id": "1348859677",
+    "stars": 44,
+    "url": "https://github.com/Bouteillepleine/NoMount-Suite"
+  },
+  {
+    "auto_fork_eligible": true,
     "category": "networking",
     "description": "Yuhaiin is an open-source, cross-platform networking toolkit that brings enterprise VPN connectivity, encrypted overlay networks, policy-based routing, traffic control, and HTTP application gateways into one extensible engine.",
     "forks": 24,
@@ -118,30 +142,6 @@
     "source_id": "154452483",
     "stars": 170,
     "url": "https://github.com/yuhaiin/yuhaiin"
-  },
-  {
-    "auto_fork_eligible": true,
-    "category": "android-kernel",
-    "description": "Mountless metamodule for KernelSU/Magisk: hides root modules from /proc/mounts. Stock GKI via LKM or built into the kernel",
-    "forks": 7,
-    "full_name": "Bouteillepleine/NoMount-Suite",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-05T08:18:11Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:kernel-module",
-      "keyword:magisk",
-      "recently-active"
-    ],
-    "score": 0.92424931,
-    "source_id": "1348859677",
-    "stars": 39,
-    "url": "https://github.com/Bouteillepleine/NoMount-Suite"
   },
   {
     "auto_fork_eligible": true,
@@ -1510,6 +1510,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Go SDK, CLI and MCP server for building streaming AI agents: tools, memory, RAG and evaluations, with pluggable model providers and durable execution.",
+    "forks": 0,
+    "full_name": "urmzd/humagen-sdk",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-16T16:49:49Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:rag",
+      "recently-active",
+      "license:Apache-2.0"
+    ],
+    "score": 0.875482,
+    "source_id": "1185960398",
+    "stars": 6,
+    "url": "https://github.com/urmzd/humagen-sdk"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "KernelSU on a non-GKI 4.19 kernel for Xiaomi Mi 10 Lite Zoom (vangogh / M2002J9E) on MIUI 13: MIUI vendor drivers built into the kernel to dodge the vendor-module ABI wall. Wi-Fi + root work, audio is the remaining gap.",
     "forks": 0,
@@ -1579,30 +1603,6 @@
     "source_id": "1304895218",
     "stars": 491,
     "url": "https://github.com/getkern/kern"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Go SDK, CLI and MCP server for streaming agents, tools, memory, retrieval and evaluations, with pluggable model providers and durable execution.",
-    "forks": 0,
-    "full_name": "urmzd/humagen-sdk",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-10T09:03:17Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "keyword:rag",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.87540365,
-    "source_id": "1185960398",
-    "stars": 6,
-    "url": "https://github.com/urmzd/humagen-sdk"
   },
   {
     "auto_fork_eligible": true,
@@ -2303,7 +2303,7 @@
     "full_name": "BGMLAI/gate.cat",
     "license_id": "Apache-2.0",
     "platform": "github",
-    "pushed_at": "2026-11-28T14:19:08Z",
+    "pushed_at": "2026-12-16T16:05:56Z",
     "reasons": [
       "category:ai-agents",
       "keyword:agent",
@@ -2314,7 +2314,7 @@
       "license:Apache-2.0",
       "emerging"
     ],
-    "score": 0.86706462,
+    "score": 0.86718433,
     "source_id": "1289130385",
     "stars": 2,
     "url": "https://github.com/BGMLAI/gate.cat"
@@ -2532,6 +2532,29 @@
     "source_id": "1457773783",
     "stars": 0,
     "url": "https://github.com/CptOddball/GKI_KernelSU_SUSFS-Zero"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "A kernel-assisted shared-library injector for Android. Loads any .so into a target process without ptrace, in-process dlopen, or visible traces in /proc/<pid>/maps. ",
+    "forks": 61,
+    "full_name": "aimardcr/KInjector",
+    "license_id": null,
+    "platform": "github",
+    "pushed_at": "2026-12-13T18:14:57Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernel-module",
+      "recently-active",
+      "community-signal"
+    ],
+    "score": 0.86551136,
+    "source_id": "1254634197",
+    "stars": 203,
+    "url": "https://github.com/aimardcr/KInjector"
   },
   {
     "auto_fork_eligible": true,
@@ -2871,6 +2894,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "A benchmark of real rogue-AI incidents: offline replications of LLM-agent failures, each beside a matched control, harm read from the environment's state",
+    "forks": 0,
+    "full_name": "jackson-cmd/rogue-ai-bench",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-16T13:55:15Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.86306126,
+    "source_id": "1475289160",
+    "stars": 1,
+    "url": "https://github.com/jackson-cmd/rogue-ai-bench"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Sanitized n8n AI-agent workflows for HR CV screening, policy RAG, email automation, sales calling, Instagram reel research, MCP tool use, Telegram-powered email handling, and children’s story generation.",
     "forks": 0,
     "full_name": "shubham-61291/AGENTIC-n8n-agents",
@@ -3059,6 +3106,30 @@
     "source_id": "1423235462",
     "stars": 1,
     "url": "https://github.com/SimulationDuTe/ToolSeed"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Action firewall for AI agents: MCP proxy, deterministic policy, human approval, signed receipts. Panel checks what an agent says and does.",
+    "forks": 0,
+    "full_name": "tenthlook/panel-firewall",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-16T01:18:54Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.86201413,
+    "source_id": "1469476179",
+    "stars": 1,
+    "url": "https://github.com/tenthlook/panel-firewall"
   },
   {
     "auto_fork_eligible": true,
@@ -3342,30 +3413,6 @@
     "source_id": "1483838968",
     "stars": 0,
     "url": "https://github.com/Cyruss-top/zero"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "A benchmark of real rogue-AI incidents: offline replications of LLM-agent failures, each beside a matched control, harm read from the environment's state",
-    "forks": 0,
-    "full_name": "jackson-cmd/rogue-ai-bench",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-28T16:35:13Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85657367,
-    "source_id": "1475289160",
-    "stars": 0,
-    "url": "https://github.com/jackson-cmd/rogue-ai-bench"
   },
   {
     "auto_fork_eligible": false,
@@ -3825,6 +3872,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "networking",
+    "description": "Xray-free tunnel library in Go for Android VPN apps: VLESS, VMess, Trojan, Shadowsocks & SSH over TCP/WS/H2/gRPC/QUIC/XHTTP, TUN mode with UDP relay, routing, Mux & gomobile bindings.",
+    "forks": 0,
+    "full_name": "CipherTun/V2-TUN",
+    "license_id": "MPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-16T08:40:02Z",
+    "reasons": [
+      "category:networking",
+      "keyword:proxy",
+      "keyword:tun",
+      "keyword:quic",
+      "keyword:tcp",
+      "keyword:vpn",
+      "recently-active",
+      "license:MPL-2.0"
+    ],
+    "score": 0.85588627,
+    "source_id": "1446126580",
+    "stars": 0,
+    "url": "https://github.com/CipherTun/V2-TUN"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "Einfach Agent (\"simple\" in German): a composable-core framework for Web, Tauri desktop & CLI, with DeepSeek/GLM support",
     "forks": 0,
@@ -4018,6 +4089,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Multilingual hotel-review insights with Claude: personal data masked before the model, validated structured output, offline evals against a keyword baseline, an agent with read-only tools whose evidence is checked by code (also an MCP server), an accessible console and a weekly digest. All data invented.",
+    "forks": 0,
+    "full_name": "stephane-boulanger/guest-feedback-insights",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-16T00:13:54Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.85518607,
+    "source_id": "1497752933",
+    "stars": 0,
+    "url": "https://github.com/stephane-boulanger/guest-feedback-insights"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Pull request reviewer on the Claude Agent SDK and a custom Model Context Protocol (MCP) server: Zod-validated structured findings, tool use, and a measured LLM evaluation suite. Private; synthetic data.",
     "forks": 0,
     "full_name": "juanescobarsv/pr-review-copilot",
@@ -4134,6 +4229,30 @@
     "source_id": "1440142330",
     "stars": 0,
     "url": "https://github.com/nitikasec/agent-heist"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Support agent with state, retries and tool use (LangGraph, 7 nodes) + MCP server — 60 tests, 27/28 live ticket eval",
+    "forks": 0,
+    "full_name": "dwvu0812/langgraph-support-agent",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-16T08:31:06Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "keyword:ai-agent",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.85437364,
+    "source_id": "1476275399",
+    "stars": 0,
+    "url": "https://github.com/dwvu0812/langgraph-support-agent"
   },
   {
     "auto_fork_eligible": false,
@@ -4329,6 +4448,29 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
+    "forks": 1,
+    "full_name": "PECABOO/Droidspaces-Xring-O1",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-14T13:27:36Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.85131132,
+    "source_id": "1481643411",
+    "stars": 7,
+    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": "Arch Linux + XFCE on the Moto Pad 2026 (XT2575-4, Lenovo Idea Tab, MT6835): GKI kernel, Wi-Fi/BT/audio via Android helpers, GPU-composited Wayland via libhybris",
     "forks": 1,
     "full_name": "Mattcabrices/moto-pad-2026-arch-linux",
@@ -4494,29 +4636,6 @@
   },
   {
     "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
-    "forks": 1,
-    "full_name": "PECABOO/Droidspaces-Xring-O1",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-09T15:23:35Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.84558909,
-    "source_id": "1481643411",
-    "stars": 2,
-    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
-  },
-  {
-    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "The workhorse agent loop you embed. Rust: one dependency, features pick the parts.",
     "forks": 0,
@@ -4562,6 +4681,29 @@
     "source_id": "996785011",
     "stars": 9365,
     "url": "https://github.com/databasus/databasus"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Reads a Samsung firmware package and shows Android, One UI, kernel and security patch, and whether kernel exploits like Dirty Frag still work on it (for our root powerusers)",
+    "forks": 0,
+    "full_name": "fthomys/samsung-firmware-analyzer",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-16T14:29:33Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.84185115,
+    "source_id": "1489600118",
+    "stars": 2,
+    "url": "https://github.com/fthomys/samsung-firmware-analyzer"
   },
   {
     "auto_fork_eligible": false,
@@ -4632,147 +4774,5 @@
     "source_id": "1469333913",
     "stars": 2,
     "url": "https://github.com/oopnv70-lab/AAK-AN00-NovaKernel"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "Xray-free tunnel library in Go for Android VPN apps: VLESS, VMess, Trojan, Shadowsocks & SSH over TCP/WS/H2/gRPC/QUIC/XHTTP, TUN mode with UDP relay, routing, Mux & gomobile bindings.",
-    "forks": 0,
-    "full_name": "CipherTun/V2-TUN",
-    "license_id": "MPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-11T04:22:00Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:tcp",
-      "keyword:vpn",
-      "recently-active",
-      "license:MPL-2.0"
-    ],
-    "score": 0.83985818,
-    "source_id": "1446126580",
-    "stars": 0,
-    "url": "https://github.com/CipherTun/V2-TUN"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "Secure, fast, and highly stealthy tunnel for censored networks.",
-    "forks": 1,
-    "full_name": "bigunmd/leshiy",
-    "license_id": "AGPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-11-10T12:05:56Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:vpn",
-      "recently-active",
-      "license:AGPL-3.0",
-      "emerging"
-    ],
-    "score": 0.83895025,
-    "source_id": "1263266393",
-    "stars": 3,
-    "url": "https://github.com/bigunmd/leshiy"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "devops-observability",
-    "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
-    "forks": 93,
-    "full_name": "monoscope-tech/monoscope",
-    "license_id": "AGPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-14T13:43:32Z",
-    "reasons": [
-      "category:devops-observability",
-      "keyword:observability",
-      "keyword:monitoring",
-      "keyword:tracing",
-      "keyword:metrics",
-      "keyword:sre",
-      "keyword:logging",
-      "recently-active"
-    ],
-    "score": 0.83852778,
-    "source_id": "445620962",
-    "stars": 2221,
-    "url": "https://github.com/monoscope-tech/monoscope"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "一加 Ace5 (PKG110) 自编译 GKI 内核 · SukiSU Nova 内置 + SUSFS + KPM | ColorOS 16.0.9.400 / Android 16 / 6.1.141-android14-11 | AI 参与构建与验证，刷机风险自负",
-    "forks": 0,
-    "full_name": "oopnv70-lab/Ace5-NovaKernel",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-03T15:28:53Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:susfs",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.83804673,
-    "source_id": "1467089604",
-    "stars": 1,
-    "url": "https://github.com/oopnv70-lab/Ace5-NovaKernel"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "databases-storage",
-    "description": "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default.",
-    "forks": 11,
-    "full_name": "DokaDev/datarig",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-11T05:45:52Z",
-    "reasons": [
-      "category:databases-storage",
-      "keyword:database",
-      "keyword:postgresql",
-      "keyword:postgres",
-      "keyword:mysql",
-      "recently-active",
-      "license:Apache-2.0",
-      "community-signal"
-    ],
-    "score": 0.83747538,
-    "source_id": "1395635970",
-    "stars": 182,
-    "url": "https://github.com/DokaDev/datarig"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Clean-room Linux 6.18 GKI kernel implementation of Xiaomi HyperOS Millet background freezer monitor via Vendor Hooks & Netlink",
-    "forks": 0,
-    "full_name": "lhf1a/cmillet",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-07T06:01:41Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.8373636,
-    "source_id": "1486611404",
-    "stars": 1,
-    "url": "https://github.com/lhf1a/cmillet"
   }
 ]

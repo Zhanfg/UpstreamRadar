@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1272000**
-- latest census cursor: **3702143**
+- total census repositories scanned: **1280000**
+- latest census cursor: **3723671**
 - retained candidates: **200**
 - governed fork queue: **57**
 
@@ -21,7 +21,7 @@
 ### android-kernel
 
 - **ahmed-alnassif/GKID-Kernels** — score=0.945, stars=94; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
-- **Bouteillepleine/NoMount-Suite** — score=0.924, stars=39; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
+- **Bouteillepleine/NoMount-Suite** — score=0.927, stars=44; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **Spring-bulid/MakoSU** — score=0.907, stars=18; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **sysretq0/android-kernel-builder** — score=0.906, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **ZxAlif-ID/Flavenz-Kernel-Peridot** — score=0.897, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
@@ -37,12 +37,10 @@
 - **David-Crty/databasement** — score=0.847, stars=2660; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **DokaDev/datarig** — score=0.837, stars=182; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
 - **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
-- **monoscope-tech/monoscope** — score=0.839, stars=2221; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
@@ -69,8 +67,8 @@
 - **openlit/openlit** → ai-agents (score=0.936, license=Apache-2.0)
 - **HyNetworks/hysteria** → networking (score=0.934, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
+- **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.927, license=GPL-3.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
-- **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.924, license=GPL-3.0)
 - **wulawulu/learn-claude-code-rs** → ai-agents (score=0.924, license=MIT)
 - **context-labs/whip** → ai-agents (score=0.919, license=Apache-2.0)
 - **EvannZhongg/Nosis** → ai-agents (score=0.918, license=MIT)
