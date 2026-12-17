@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1312000**
-- latest census cursor: **3811224**
+- total census repositories scanned: **1320000**
+- latest census cursor: **3832650**
 - retained candidates: **200**
-- governed fork queue: **57**
+- governed fork queue: **58**
 
 ## Top directions
 
@@ -21,7 +21,7 @@
 ### android-kernel
 
 - **ahmed-alnassif/GKID-Kernels** — score=0.945, stars=94; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
-- **Bouteillepleine/NoMount-Suite** — score=0.927, stars=44; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
+- **Bouteillepleine/NoMount-Suite** — score=0.928, stars=46; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **Spring-bulid/MakoSU** — score=0.907, stars=18; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **sysretq0/android-kernel-builder** — score=0.906, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
 - **ZxAlif-ID/Flavenz-Kernel-Peridot** — score=0.897, stars=5; category:android-kernel, keyword:android, keyword:gki, keyword:kernel, keyword:kernelsu
@@ -67,7 +67,7 @@
 - **openlit/openlit** → ai-agents (score=0.936, license=Apache-2.0)
 - **HyNetworks/hysteria** → networking (score=0.934, license=MIT)
 - **DemonDamon/AgenticX** → ai-agents (score=0.933, license=Apache-2.0)
-- **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.927, license=GPL-3.0)
+- **Bouteillepleine/NoMount-Suite** → android-kernel (score=0.928, license=GPL-3.0)
 - **yuhaiin/yuhaiin** → networking (score=0.925, license=MIT)
 - **wulawulu/learn-claude-code-rs** → ai-agents (score=0.924, license=MIT)
 - **context-labs/whip** → ai-agents (score=0.919, license=Apache-2.0)

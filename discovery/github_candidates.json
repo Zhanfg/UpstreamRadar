@@ -99,11 +99,11 @@
     "auto_fork_eligible": true,
     "category": "android-kernel",
     "description": "Mountless metamodule for KernelSU/Magisk: hides root modules from /proc/mounts. Stock GKI via LKM or built into the kernel",
-    "forks": 10,
+    "forks": 9,
     "full_name": "Bouteillepleine/NoMount-Suite",
     "license_id": "GPL-3.0",
     "platform": "github",
-    "pushed_at": "2026-12-16T05:33:00Z",
+    "pushed_at": "2026-12-17T21:11:43Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -114,9 +114,9 @@
       "keyword:magisk",
       "recently-active"
     ],
-    "score": 0.92737784,
+    "score": 0.9280232,
     "source_id": "1348859677",
-    "stars": 44,
+    "stars": 46,
     "url": "https://github.com/Bouteillepleine/NoMount-Suite"
   },
   {
@@ -1803,7 +1803,7 @@
     "full_name": "Only7rb-coder/android_kernel_nubia_NX729J_KernelSU-Next_SUSFS",
     "license_id": "GPL-2.0",
     "platform": "github",
-    "pushed_at": "2026-12-12T18:45:36Z",
+    "pushed_at": "2026-12-17T19:54:04Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -1814,7 +1814,7 @@
       "recently-active",
       "license:GPL-2.0"
     ],
-    "score": 0.87242958,
+    "score": 0.87308899,
     "source_id": "1494204757",
     "stars": 0,
     "url": "https://github.com/Only7rb-coder/android_kernel_nubia_NX729J_KernelSU-Next_SUSFS"
@@ -2224,6 +2224,30 @@
     "url": "https://github.com/kusesad-1122/XinovaSU"
   },
   {
+    "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "Multi-Manager Kernel Builds for All OnePlus Devices (GKI 2.0), Supporting SukiSU-Nova/KernelSU/KernelSU-Next/BakaSU/FinaSU, with SUSFS, KPM, ZRAM and More.",
+    "forks": 4308,
+    "full_name": "Numbersf/Action-Build",
+    "license_id": "NOASSERTION",
+    "platform": "github",
+    "pushed_at": "2026-12-17T00:43:29Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "community-signal"
+    ],
+    "score": 0.8694088,
+    "source_id": "960198770",
+    "stars": 1441,
+    "url": "https://github.com/Numbersf/Action-Build"
+  },
+  {
     "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "Artic Kernel — miatoll/joyeuse Android 12-17 non-GKI 4.14 kernel, KSU/SUSFS, per-ROM variants",
@@ -2255,7 +2279,7 @@
     "full_name": "Aut520/GKI_KernelSU_SUSFS",
     "license_id": "GPL-2.0",
     "platform": "github",
-    "pushed_at": "2026-12-02T05:18:58Z",
+    "pushed_at": "2026-12-16T18:36:13Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -2266,10 +2290,34 @@
       "recently-active",
       "license:GPL-2.0"
     ],
-    "score": 0.86867912,
+    "score": 0.86919271,
     "source_id": "1390669096",
     "stars": 0,
     "url": "https://github.com/Aut520/GKI_KernelSU_SUSFS"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Generic Android GKI 5.10 and 6.6 kernels with KernelSU-Next, SUSFS, NoMount, and Full LTO.",
+    "forks": 0,
+    "full_name": "ivangotoy/GKI_KERNELSU",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-17T10:46:51Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:GPL-2.0",
+      "emerging"
+    ],
+    "score": 0.86753111,
+    "source_id": "1500527882",
+    "stars": 0,
+    "url": "https://github.com/ivangotoy/GKI_KERNELSU"
   },
   {
     "auto_fork_eligible": false,
@@ -2917,6 +2965,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "xsi is an independent publisher of pay-per-result data tools for AI agents, RAG pipelines and growth teams, available as Actors on the Apify Store. Every xsi tool uses public or official data sources, charges only for results (errors are free, no start fee) and works over MCP, the Apify API, Zapier, Make and n8n.",
+    "forks": 0,
+    "full_name": "xsi-hq/xsi-agent-tools",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-17T20:24:17Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.86306868,
+    "source_id": "1475586907",
+    "stars": 1,
+    "url": "https://github.com/xsi-hq/xsi-agent-tools"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "A benchmark of real rogue-AI incidents: offline replications of LLM-agent failures, each beside a matched control, harm read from the environment's state",
     "forks": 0,
     "full_name": "jackson-cmd/rogue-ai-bench",
@@ -3437,30 +3509,6 @@
     "source_id": "1421610809",
     "stars": 0,
     "url": "https://github.com/mnmal-ai/substrate"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "xsi is an independent publisher of pay-per-result data tools for AI agents, RAG pipelines and growth teams, available as Actors on the Apify Store. Every xsi tool uses public or official data sources, charges only for results (errors are free, no start fee) and works over MCP, the Apify API, Zapier, Make and n8n.",
-    "forks": 0,
-    "full_name": "xsi-hq/xsi-agent-tools",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-04T09:09:47Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:llm",
-      "keyword:rag",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85655687,
-    "source_id": "1475586907",
-    "stars": 0,
-    "url": "https://github.com/xsi-hq/xsi-agent-tools"
   },
   {
     "auto_fork_eligible": false,
@@ -3993,6 +4041,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "OpenAI Agents SDK + Gemini client for MCP servers over Streamable HTTP. Runtime prompts, MCP tool use, and context-aware tool filtering.",
+    "forks": 0,
+    "full_name": "Sohail-AI-Architect/connect_agent_mcp_server",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-17T14:09:04Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.8558103,
+    "source_id": "1077028005",
+    "stars": 0,
+    "url": "https://github.com/Sohail-AI-Architect/connect_agent_mcp_server"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "RV dealer portal with an embedded Claude assistant: Next.js and ASP.NET Core portal, Python RAG and tool-using agent with an eval suite gating CI, MCP servers for the portal and Microsoft 365, Fabric reporting, Azure via Bicep",
     "forks": 0,
     "full_name": "methos237/dealer-assistant",
@@ -4160,6 +4232,29 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
+    "forks": 1,
+    "full_name": "PECABOO/Droidspaces-Xring-O1",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-17T04:19:38Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.85512914,
+    "source_id": "1481643411",
+    "stars": 8,
+    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "devops-observability",
     "description": "Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections.",
     "forks": 421,
@@ -4276,6 +4371,30 @@
     "source_id": "1220627301",
     "stars": 24,
     "url": "https://github.com/Rightbracket/peeroxide"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Statistical regression harness for MCP tool descriptions: did a change help agents? Bootstrap CIs, replay demo.",
+    "forks": 0,
+    "full_name": "gaurav-gandhi-2411/agentgauge",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-17T16:22:58Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active",
+      "license:Apache-2.0"
+    ],
+    "score": 0.85329575,
+    "source_id": "1253706855",
+    "stars": 0,
+    "url": "https://github.com/gaurav-gandhi-2411/agentgauge"
   },
   {
     "auto_fork_eligible": false,
@@ -4444,29 +4563,6 @@
     "source_id": "908746124",
     "stars": 1825,
     "url": "https://github.com/WildKernels/GKI_KernelSU_SUSFS"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
-    "forks": 1,
-    "full_name": "PECABOO/Droidspaces-Xring-O1",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-14T13:27:36Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.85131132,
-    "source_id": "1481643411",
-    "stars": 7,
-    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
   },
   {
     "auto_fork_eligible": false,
@@ -4681,98 +4777,5 @@
     "source_id": "996785011",
     "stars": 9365,
     "url": "https://github.com/databasus/databasus"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Reads a Samsung firmware package and shows Android, One UI, kernel and security patch, and whether kernel exploits like Dirty Frag still work on it (for our root powerusers)",
-    "forks": 0,
-    "full_name": "fthomys/samsung-firmware-analyzer",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-16T14:29:33Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.84185115,
-    "source_id": "1489600118",
-    "stars": 2,
-    "url": "https://github.com/fthomys/samsung-firmware-analyzer"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Source-available agent platform for Global × China enterprises — wire every system through one agent core. Self-hosted, any LLM.",
-    "forks": 183,
-    "full_name": "fim-ai/fim-one",
-    "license_id": "NOASSERTION",
-    "platform": "github",
-    "pushed_at": "2026-12-13T20:33:56Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "keyword:rag",
-      "keyword:ai-agent",
-      "recently-active"
-    ],
-    "score": 0.84129532,
-    "source_id": "1164059777",
-    "stars": 1591,
-    "url": "https://github.com/fim-ai/fim-one"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Local-first AI agent observability, tool-call tracing, memory analytics, and security monitoring for Codex, Claude Code, Gemini CLI, and Cursor.",
-    "forks": 3,
-    "full_name": "qdevmahesh/chakshu",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-10T19:30:29Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:ai-agent",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.84115187,
-    "source_id": "1476328087",
-    "stars": 8,
-    "url": "https://github.com/qdevmahesh/chakshu"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "荣耀 WIN RT（AAK-AN00）自编译 GKI 内核 · SukiSU-Nova 内置 + SUSFS（可选）+ KPM（KernelPatch） | MagicOS 10.0 / Android 15 / 6.6.56 | AnyKernel3 / boot-only 双刷机包 | AI 参与构建与验证，刷机风险自负",
-    "forks": 0,
-    "full_name": "oopnv70-lab/AAK-AN00-NovaKernel",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-25T21:23:42Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:susfs",
-      "recently-active",
-      "license:GPL-2.0",
-      "emerging"
-    ],
-    "score": 0.84007775,
-    "source_id": "1469333913",
-    "stars": 2,
-    "url": "https://github.com/oopnv70-lab/AAK-AN00-NovaKernel"
   }
 ]
