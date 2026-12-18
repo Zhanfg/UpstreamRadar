@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1328000**
-- latest census cursor: **3854644**
+- total census repositories scanned: **1336000**
+- latest census cursor: **3875819**
 - retained candidates: **200**
 - governed fork queue: **58**
 
@@ -36,7 +36,6 @@
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **David-Crty/databasement** — score=0.847, stars=2660; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **databasus/databasus** — score=0.843, stars=9365; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
