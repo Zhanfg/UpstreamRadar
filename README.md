@@ -27,7 +27,7 @@ The name is intentionally coined from Greek **skopos / skopein** (to observe, in
 - signal-seeded dependency and ecosystem graph diffusion;
 - submodular-style portfolio coverage;
 - diversity, redundancy, and dependency-overlap shaping;
-- state-specific fractional-knapsack bounds inside constrained beam search.
+- fractional-knapsack-inspired ranking inside constrained beam search (no optimality guarantee).
 
 The implementation remains dependency-free Python so the mathematical structure stays visible rather than being hidden behind ML libraries.
 
@@ -75,7 +75,7 @@ A fuller executable example is available in [`examples/skopraed_demo.py`](exampl
 
 ## Learn the algorithm
 
-The original derivation is in docs/SKOPRÆD.md, v2 is preserved in docs/SKOPRÆD_V2.md, and v3 is specified in docs/SKOPRÆD_V3.md, and the current v4 museum architecture is documented in docs/ALGORITHM_MUSEUM.md.
+See [SKOPRÆD](docs/SKOPRAED.md), [historical derivations](docs/archive/), and [Algorithm Museum](docs/ALGORITHM_MUSEUM.md).
 
 The document explains why each layer exists and derives:
 
@@ -117,9 +117,9 @@ UpstreamRadar/
 │   ├── test_collector.py
 │   └── test_reviewer.py
 ├── examples/
-│   └── harmony_demo.py
+│   └── skopraed_demo.py
 ├── docs/
-│   ├── SKOPRÆD.md
+│   ├── SKOPRAED.md
 │   ├── AUTOMATION.md
 │   └── CODE_REVIEW.md
 ├── .github/workflows/
@@ -164,7 +164,7 @@ Discovery Garden combines:
 - bounded candidate registries and evidence reports;
 - a governed fork queue with deduplication, daily/weekly caps, and explicit namespace gating.
 
-Discovery forks are organized into GitHub `yuezhou-build` and GitLab `axymorrsen-labs`. GitHub fork writes remain gated behind a dedicated `UPSTREAMRADAR_FORK_PAT`; GitLab uses its verified public namespace. Daily/weekly caps, license checks, and deduplication remain enforced.
+Fork writes require explicitly configured namespaces and authorization. Daily/weekly caps, license checks, and deduplication remain enforced.
 
 See docs/DISCOVERY_GARDEN.md.
 
@@ -212,16 +212,12 @@ CI currently validates the algorithm on Python 3.10, 3.11, 3.12, and 3.13.
 The test suite covers SKOPRÆD scoring and constraints, resilient scheduling,
 collector semantics, and automated code-review rules.
 
-## Direction
+## Research evidence
 
-SKOPRÆD is only the scheduling core. The next layers will connect it to real upstream telemetry:
-
-- GitHub repository activity;
-- releases and tags;
-- security advisories;
-- dependency relationships;
-- historical change-hit/miss feedback;
-- adaptive scan costs;
-- daily and weekly radar reports.
-
-The long-term goal is a reproducible dataset and decision engine rather than a passive list of repository links.
+The [P0 research protocol](docs/P0_RESEARCH.md) describes the production Python
+scheduler, paired synthetic holdout evaluation, configuration ablations,
+traditional scheduling baselines and implementation complexity. The
+[P0 workflow](../../actions/workflows/p0-evidence.yml) produces the dataset,
+raw results, clean-install wheel and checksums. Synthetic results do not
+establish live production performance; scheduled radar releases are
+operational reports, not research certifications.
