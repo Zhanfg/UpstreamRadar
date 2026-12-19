@@ -60,6 +60,11 @@ jobs:
             python -m upstreamradar.collector
           fi
 
+      - name: Update upstream intelligence
+        env:
+          UPSTREAMRADAR_PAT: ${{ github.token }}
+        run: python -m scripts.contribution_feeds radar
+
       - name: Commit semantic radar transition atomically
         shell: bash
         run: |
@@ -75,7 +80,8 @@ jobs:
           changed="$(jq '.summary.changed | length' .radar/manifest.json)"
           errors="$(jq '.summary.errors | length' .radar/manifest.json)"
 
-          if [[ "$changed" -eq 0 && "$errors" -eq 0 ]]; then
+          if [[ -f feeds/radar.json ]]; then git add -- feeds/radar.json; fi
+          if [[ "$changed" -eq 0 && "$errors" -eq 0 ]] && git diff --cached --quiet; then
             echo "No semantic upstream transition; polling leaves no commit."
             exit 0
           fi
@@ -105,6 +111,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$(git rev-list --count origin/main..HEAD)" -gt 0 ]]; then
+            git pull --rebase origin main
             git push origin HEAD:main
           else
             echo "Nothing to push."

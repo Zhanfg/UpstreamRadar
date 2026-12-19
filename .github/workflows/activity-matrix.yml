@@ -74,6 +74,11 @@ jobs:
           UPSTREAMRADAR_PAT: ${{ github.token }}
         run: python -m scripts.engineering_health_github
 
+      - name: Update upstream intelligence
+        env:
+          UPSTREAMRADAR_PAT: ${{ github.token }}
+        run: python -m scripts.contribution_feeds activity
+
       - name: Run Activity Matrix maintenance intelligence
         env:
           UPSTREAMRADAR_PAT: ${{ github.token }}
@@ -129,6 +134,9 @@ jobs:
           # the incident state commit after the issues had already been opened.
           paths=()
           for path in \
+            feeds/releases.json \
+            state/upstream_releases.json \
+            reports/weekly \
             state/activity_github.json \
             state/benchmark_github.json \
             state/engineering_health_github.json \
