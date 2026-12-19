@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1352000**
-- latest census cursor: **3924555**
+- total census repositories scanned: **1360000**
+- latest census cursor: **3946143**
 - retained candidates: **200**
 - governed fork queue: **58**
 
@@ -16,7 +16,7 @@
 - **EvannZhongg/Nosis** — score=0.918, stars=206; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:llm
 - **Balanov/uncut** — score=0.917, stars=104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **saigontechnology/AgentCrew** — score=0.917, stars=228; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
-- **ThreeMoonsLab/agents-shipgate** — score=0.913, stars=87; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
+- **Haozhe-Xing/agent_learning** — score=0.915, stars=858; category:ai-agents, keyword:agent, keyword:mcp, keyword:llm, keyword:rag
 
 ### android-kernel
 
@@ -58,7 +58,6 @@
 - **getkern/kern** — score=0.875, stars=491; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:rootless
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **exein-io/analyzer-scan** — score=0.853, stars=6; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
-- **m62624/cageforge** — score=0.846, stars=2; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 
 ## Fork queue
 
@@ -73,6 +72,7 @@
 - **EvannZhongg/Nosis** → ai-agents (score=0.918, license=MIT)
 - **Balanov/uncut** → ai-agents (score=0.917, license=MIT)
 - **saigontechnology/AgentCrew** → ai-agents (score=0.917, license=Apache-2.0)
+- **Haozhe-Xing/agent_learning** → ai-agents (score=0.915, license=MIT)
 - **ThreeMoonsLab/agents-shipgate** → ai-agents (score=0.913, license=Apache-2.0)
 - **ashishsinha1602/schemagate** → ai-agents (score=0.913, license=Apache-2.0)
 - **mikehasa/agentacct** → ai-agents (score=0.911, license=MIT)
@@ -81,6 +81,5 @@
 - **MiChongs/WutherCore** → networking (score=0.905, license=MIT)
 - **keminar/anyproxy** → networking (score=0.903, license=MIT)
 - **Agent-One-Lab/AgentFly** → ai-agents (score=0.901, license=Apache-2.0)
-- **nibor1896/Crow** → ai-agents (score=0.898, license=MIT)
 
 Fork execution is intentionally separated from discovery so namespace, permissions, deduplication, and daily/weekly caps can be enforced safely.
