@@ -922,46 +922,9 @@
       "scanned": 74
     },
     "2026-12-19": {
-      "changed": 133,
+      "changed": 170,
       "errors": 0,
       "recent_changed": [
-        "ossf/scorecard",
-        "haproxy/haproxy",
-        "neovim/neovim",
-        "openai/openai-agents-python",
-        "openai/openai-python",
-        "vllm-project/vllm",
-        "rust-lang/rust",
-        "modelcontextprotocol/python-sdk",
-        "anthropics/anthropic-sdk-python",
-        "openssl/openssl",
-        "git/git",
-        "SagerNet/sing-box",
-        "astral-sh/uv",
-        "cloudflare/cloudflared",
-        "huggingface/transformers",
-        "nodejs/node",
-        "kubernetes/kubernetes",
-        "torvalds/linux",
-        "systemd/systemd",
-        "google/osv-scanner",
-        "aquasecurity/trivy",
-        "ollama/ollama",
-        "vitejs/vite",
-        "llvm/llvm-project",
-        "astral-sh/ruff",
-        "pnpm/pnpm",
-        "ggml-org/llama.cpp",
-        "denoland/deno",
-        "python/cpython",
-        "microsoft/autogen",
-        "jax-ml/jax",
-        "WireGuard/wireguard-go",
-        "golang/go",
-        "haproxy/haproxy",
-        "openai/openai-python",
-        "openai/openai-agents-python",
-        "modelcontextprotocol/python-sdk",
         "vllm-project/vllm",
         "SagerNet/sing-box",
         "MetaCubeX/mihomo",
@@ -1024,10 +987,47 @@
         "neovim/neovim",
         "golang/go",
         "ossf/scorecard",
-        "microsoft/autogen"
+        "microsoft/autogen",
+        "pytorch/pytorch",
+        "openai/openai-agents-python",
+        "vllm-project/vllm",
+        "rust-lang/rust",
+        "modelcontextprotocol/python-sdk",
+        "torvalds/linux",
+        "openai/openai-python",
+        "google/osv-scanner",
+        "huggingface/transformers",
+        "tailscale/tailscale",
+        "git/git",
+        "astral-sh/uv",
+        "systemd/systemd",
+        "kubernetes/kubernetes",
+        "SagerNet/sing-box",
+        "nodejs/node",
+        "nginx/nginx",
+        "anthropics/anthropic-sdk-python",
+        "curl/curl",
+        "astral-sh/ruff",
+        "openssl/openssl",
+        "llvm/llvm-project",
+        "aquasecurity/trivy",
+        "huggingface/diffusers",
+        "pnpm/pnpm",
+        "ollama/ollama",
+        "MetaCubeX/mihomo",
+        "python/cpython",
+        "WireGuard/wireguard-go",
+        "jax-ml/jax",
+        "golang/go",
+        "denoland/deno",
+        "ggml-org/llama.cpp",
+        "vitejs/vite",
+        "neovim/neovim",
+        "microsoft/autogen",
+        "ossf/scorecard"
       ],
-      "runs": 4,
-      "scanned": 139
+      "runs": 5,
+      "scanned": 176
     }
   },
   "repositories": {
@@ -1083,14 +1083,13 @@
         1,
         1
       ],
-      "checks": 80,
+      "checks": 81,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 2.86990231,
-      "ewma_issue_delta": 6.36502783,
-      "ewma_release": 0.07910753,
+      "ewma_impact": 2.63992673,
+      "ewma_issue_delta": 5.02377087,
+      "ewma_release": 0.05933065,
       "impact_window": [
-        1.95,
         1.95,
         0.95,
         0.95,
@@ -1137,15 +1136,18 @@
         4.55,
         4.55,
         1.95,
-        0.35
+        0.35,
+        1.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-16T00:16:26Z",
       "last_semantic_delta": [
+        "open_issues",
+        "forks",
         "stars"
       ],
-      "last_semantic_impact": 0.35,
+      "last_semantic_impact": 1.95,
       "release_window": [
         0,
         0,
@@ -1156,7 +1158,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -1191,12 +1192,13 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 80
+      "successful_checks": 81
     },
     "SagerNet/sing-box": {
       "breakage_risk": 0.0,
@@ -1215,8 +1217,8 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1,
         1,
         1,
@@ -1250,14 +1252,13 @@
         1,
         1
       ],
-      "checks": 106,
+      "checks": 107,
       "error_streak": 0,
-      "ewma_change": 0.99997488,
-      "ewma_impact": 4.00243376,
-      "ewma_issue_delta": 5.70252314,
-      "ewma_release": 0.22304716,
+      "ewma_change": 0.99998116,
+      "ewma_impact": 4.13932532,
+      "ewma_issue_delta": 4.52689236,
+      "ewma_release": 0.16728537,
       "impact_window": [
-        1.95,
         0.95,
         4.55,
         1.95,
@@ -1304,16 +1305,20 @@
         3.95,
         4.55,
         8.55,
-        0.95
+        0.95,
+        4.55
       ],
-      "last_change_at": "2026-12-19T02:20:53Z",
-      "last_checked_at": "2026-12-19T02:20:53Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T23:13:58Z",
       "last_semantic_delta": [
+        "pushed_at",
+        "open_issues",
         "forks",
-        "stars"
+        "stars",
+        "size_kb"
       ],
-      "last_semantic_impact": 0.95,
+      "last_semantic_impact": 4.55,
       "release_window": [
         0,
         0,
@@ -1339,7 +1344,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         1,
@@ -1362,14 +1366,14 @@
         0,
         0,
         1,
+        0,
         0
       ],
-      "successful_checks": 106
+      "successful_checks": 107
     },
     "WireGuard/wireguard-go": {
       "breakage_risk": 0.0,
       "change_window": [
-        1,
         0,
         1,
         1,
@@ -1415,17 +1419,17 @@
         1,
         1,
         0,
+        1,
         1,
         1
       ],
-      "checks": 129,
+      "checks": 130,
       "error_streak": 0,
-      "ewma_change": 0.85937441,
-      "ewma_impact": 0.67883272,
-      "ewma_issue_delta": 0.01932755,
+      "ewma_change": 0.89453081,
+      "ewma_impact": 0.74662454,
+      "ewma_issue_delta": 0.01449566,
       "ewma_release": 2e-08,
       "impact_window": [
-        0.95,
         0.0,
         0.95,
         0.95,
@@ -1472,14 +1476,16 @@
         0.6,
         0.0,
         0.95,
-        0.6
+        0.6,
+        0.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_semantic_delta": [
-        "forks"
+        "forks",
+        "stars"
       ],
-      "last_semantic_impact": 0.6,
+      "last_semantic_impact": 0.95,
       "release_window": [
         0,
         0,
@@ -1530,7 +1536,7 @@
         0,
         0
       ],
-      "successful_checks": 129
+      "successful_checks": 130
     },
     "anthropics/anthropic-sdk-python": {
       "breakage_risk": 0.0,
@@ -1543,11 +1549,11 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
@@ -1584,14 +1590,13 @@
         1,
         1
       ],
-      "checks": 140,
+      "checks": 141,
       "error_streak": 0,
-      "ewma_change": 0.99998469,
-      "ewma_impact": 2.02048797,
-      "ewma_issue_delta": 1.86543213,
-      "ewma_release": 0.14638357,
+      "ewma_change": 0.99998852,
+      "ewma_impact": 1.76536598,
+      "ewma_issue_delta": 1.8990741,
+      "ewma_release": 0.10978768,
       "impact_window": [
-        7.95,
         0.35,
         8.2,
         1.95,
@@ -1638,18 +1643,17 @@
         6.95,
         0.6,
         0.35,
-        1.35
+        1.35,
+        1.0
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T19:51:19Z",
       "last_semantic_delta": [
-        "open_issues",
-        "stars"
+        "open_issues"
       ],
-      "last_semantic_impact": 1.35,
+      "last_semantic_impact": 1.0,
       "release_window": [
-        1,
         0,
         1,
         0,
@@ -1694,11 +1698,12 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0
       ],
-      "successful_checks": 140
+      "successful_checks": 141
     },
     "aquasecurity/trivy": {
       "breakage_risk": 0.0,
@@ -1752,14 +1757,13 @@
         1,
         1
       ],
-      "checks": 128,
+      "checks": 129,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 2.13436422,
-      "ewma_issue_delta": 1.12952891,
-      "ewma_release": 3.348e-05,
+      "ewma_impact": 1.92577317,
+      "ewma_issue_delta": 0.84714668,
+      "ewma_release": 2.511e-05,
       "impact_window": [
-        4.9,
         4.55,
         1.95,
         1.95,
@@ -1806,18 +1810,19 @@
         1.3,
         1.95,
         1.95,
-        0.95
+        0.95,
+        1.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-01T12:22:04Z",
       "last_semantic_delta": [
         "forks",
-        "stars"
+        "stars",
+        "watchers"
       ],
-      "last_semantic_impact": 0.95,
+      "last_semantic_impact": 1.3,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -1864,9 +1869,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 128
+      "successful_checks": 129
     },
     "astral-sh/ruff": {
       "breakage_risk": 0.0,
@@ -1920,14 +1926,13 @@
         1,
         1
       ],
-      "checks": 138,
+      "checks": 139,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.5656592,
-      "ewma_issue_delta": 4.62444639,
-      "ewma_release": 0.06378068,
+      "ewma_impact": 4.2492444,
+      "ewma_issue_delta": 3.46833479,
+      "ewma_release": 0.04783551,
       "impact_window": [
-        4.9,
         4.55,
         4.9,
         4.55,
@@ -1974,18 +1979,19 @@
         4.55,
         4.55,
         4.55,
-        3.55
+        3.55,
+        3.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
         "pushed_at",
-        "forks",
         "stars",
+        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 3.55,
+      "last_semantic_impact": 3.3,
       "release_window": [
         0,
         0,
@@ -2019,7 +2025,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -2030,13 +2035,14 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 138
+      "successful_checks": 139
     },
     "astral-sh/uv": {
       "breakage_risk": 0.0,
@@ -2090,14 +2096,13 @@
         1,
         1
       ],
-      "checks": 140,
+      "checks": 141,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.35860476,
-      "ewma_issue_delta": 7.6994275,
-      "ewma_release": 0.11028776,
+      "ewma_impact": 4.25645357,
+      "ewma_issue_delta": 7.02457062,
+      "ewma_release": 0.08271582,
       "impact_window": [
-        1.95,
         1.3,
         4.9,
         4.3,
@@ -2144,23 +2149,24 @@
         4.3,
         4.55,
         3.95,
-        2.95
+        2.95,
+        3.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
         "pushed_at",
+        "open_issues",
         "stars",
         "size_kb"
       ],
-      "last_semantic_impact": 2.95,
+      "last_semantic_impact": 3.95,
       "release_window": [
         0,
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -2199,13 +2205,14 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 140
+      "successful_checks": 141
     },
     "cilium/cilium": {
       "breakage_risk": 0.0,
@@ -2556,14 +2563,13 @@
         1,
         1
       ],
-      "checks": 106,
+      "checks": 107,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.38657057,
-      "ewma_issue_delta": 3.62218828,
-      "ewma_release": 0.00187923,
+      "ewma_impact": 3.02742793,
+      "ewma_issue_delta": 3.21664121,
+      "ewma_release": 0.00140942,
       "impact_window": [
-        4.9,
         4.55,
         0.35,
         4.55,
@@ -2610,17 +2616,19 @@
         4.3,
         4.55,
         4.55,
-        0.35
+        0.35,
+        1.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-09T08:00:36Z",
       "last_semantic_delta": [
+        "open_issues",
+        "forks",
         "stars"
       ],
-      "last_semantic_impact": 0.35,
+      "last_semantic_impact": 1.95,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -2667,9 +2675,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 106
+      "successful_checks": 107
     },
     "denoland/deno": {
       "breakage_risk": 0.0,
@@ -2723,14 +2732,13 @@
         1,
         1
       ],
-      "checks": 136,
+      "checks": 137,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 1.19425746,
-      "ewma_issue_delta": 1.17891439,
-      "ewma_release": 0.00187923,
+      "ewma_impact": 0.98319309,
+      "ewma_issue_delta": 0.88418579,
+      "ewma_release": 0.00140942,
       "impact_window": [
-        1.3,
         1.95,
         1.95,
         1.95,
@@ -2777,18 +2785,17 @@
         0.35,
         0.35,
         0.7,
-        1.35
+        1.35,
+        0.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-10T11:31:24Z",
       "last_semantic_delta": [
-        "open_issues",
         "stars"
       ],
-      "last_semantic_impact": 1.35,
+      "last_semantic_impact": 0.35,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -2835,9 +2842,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 136
+      "successful_checks": 137
     },
     "envoyproxy/envoy": {
       "breakage_risk": 0.0,
@@ -2949,14 +2957,13 @@
         1,
         1
       ],
-      "checks": 136,
+      "checks": 137,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.79359064,
-      "ewma_issue_delta": 8.38417395,
-      "ewma_release": 0.01887842,
+      "ewma_impact": 4.73269298,
+      "ewma_issue_delta": 8.28813046,
+      "ewma_release": 0.01415881,
       "impact_window": [
-        4.9,
         4.9,
         4.55,
         4.9,
@@ -3003,26 +3010,25 @@
         4.55,
         4.55,
         4.55,
-        4.9
+        4.9,
+        4.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-16T11:48:22Z",
       "last_semantic_delta": [
         "pushed_at",
         "open_issues",
         "forks",
         "stars",
-        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 4.9,
+      "last_semantic_impact": 4.55,
       "release_window": [
         0,
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -3057,6 +3063,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -3067,7 +3074,7 @@
         0,
         0
       ],
-      "successful_checks": 136
+      "successful_checks": 137
     },
     "git/git": {
       "breakage_risk": 0.0,
@@ -3121,14 +3128,13 @@
         1,
         1
       ],
-      "checks": 120,
+      "checks": 121,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 1.64565542,
-      "ewma_issue_delta": 0.43035255,
+      "ewma_impact": 1.80924156,
+      "ewma_issue_delta": 0.57276441,
       "ewma_release": 2e-08,
       "impact_window": [
-        2.3,
         3.3,
         4.9,
         3.55,
@@ -3175,14 +3181,18 @@
         0.95,
         1.95,
         0.95,
-        0.35
+        0.35,
+        2.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_semantic_delta": [
-        "stars"
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers"
       ],
-      "last_semantic_impact": 0.35,
+      "last_semantic_impact": 2.3,
       "release_window": [
         0,
         0,
@@ -3233,7 +3243,7 @@
         0,
         0
       ],
-      "successful_checks": 120
+      "successful_checks": 121
     },
     "golang/go": {
       "breakage_risk": 0.0,
@@ -3287,14 +3297,13 @@
         1,
         1
       ],
-      "checks": 136,
+      "checks": 137,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 2.5579559,
-      "ewma_issue_delta": 7.67596549,
+      "ewma_impact": 2.40596692,
+      "ewma_issue_delta": 7.75697412,
       "ewma_release": 2e-08,
       "impact_window": [
-        4.9,
         4.9,
         4.55,
         4.9,
@@ -3341,15 +3350,17 @@
         4.55,
         1.95,
         2.3,
-        1.35
+        1.35,
+        1.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_semantic_delta": [
         "open_issues",
+        "forks",
         "stars"
       ],
-      "last_semantic_impact": 1.35,
+      "last_semantic_impact": 1.95,
       "release_window": [
         0,
         0,
@@ -3400,7 +3411,7 @@
         0,
         0
       ],
-      "successful_checks": 136
+      "successful_checks": 137
     },
     "google/osv-scanner": {
       "breakage_risk": 0.0,
@@ -3454,14 +3465,13 @@
         1,
         1
       ],
-      "checks": 143,
+      "checks": 144,
       "error_streak": 0,
-      "ewma_change": 0.99999974,
-      "ewma_impact": 2.53776355,
-      "ewma_issue_delta": 0.6348486,
-      "ewma_release": 0.03337097,
+      "ewma_change": 0.99999981,
+      "ewma_impact": 1.90332266,
+      "ewma_issue_delta": 0.47613645,
+      "ewma_release": 0.02502823,
       "impact_window": [
-        4.55,
         4.55,
         4.55,
         1.95,
@@ -3508,17 +3518,15 @@
         2.75,
         3.55,
         3.95,
-        0.35
+        0.35,
+        0.0
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-17T07:44:37Z",
-      "last_semantic_delta": [
-        "stars"
-      ],
-      "last_semantic_impact": 0.35,
+      "last_semantic_delta": [],
+      "last_semantic_impact": 0,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -3565,9 +3573,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 143
+      "successful_checks": 144
     },
     "haproxy/haproxy": {
       "breakage_risk": 0.0,
@@ -3781,18 +3790,17 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1
       ],
-      "checks": 126,
+      "checks": 127,
       "error_streak": 0,
-      "ewma_change": 0.81249998,
-      "ewma_impact": 3.30396208,
-      "ewma_issue_delta": 1.91680998,
+      "ewma_change": 0.85937498,
+      "ewma_impact": 3.61547156,
+      "ewma_issue_delta": 1.93760749,
       "ewma_release": 2e-08,
       "impact_window": [
-        0.35,
         1.95,
         4.9,
         2.75,
@@ -3839,18 +3847,20 @@
         3.95,
         4.2,
         0.0,
-        3.95
+        3.95,
+        4.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-11-12T07:51:38Z",
       "last_semantic_delta": [
         "pushed_at",
         "open_issues",
+        "forks",
         "stars",
         "size_kb"
       ],
-      "last_semantic_impact": 3.95,
+      "last_semantic_impact": 4.55,
       "release_window": [
         0,
         0,
@@ -3901,178 +3911,9 @@
         0,
         0
       ],
-      "successful_checks": 126
+      "successful_checks": 127
     },
     "huggingface/transformers": {
-      "breakage_risk": 0.0,
-      "change_window": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "checks": 133,
-      "error_streak": 0,
-      "ewma_change": 0.99999998,
-      "ewma_impact": 3.54006612,
-      "ewma_issue_delta": 5.09822952,
-      "ewma_release": 0.00431772,
-      "impact_window": [
-        4.9,
-        8.9,
-        4.9,
-        4.55,
-        4.55,
-        4.55,
-        4.55,
-        4.55,
-        4.9,
-        2.5,
-        4.9,
-        4.9,
-        4.55,
-        4.9,
-        4.55,
-        4.55,
-        4.9,
-        8.9,
-        8.9,
-        8.55,
-        4.9,
-        4.55,
-        4.9,
-        2.3,
-        1.95,
-        4.55,
-        4.55,
-        8.9,
-        4.55,
-        4.55,
-        4.9,
-        4.9,
-        8.9,
-        4.55,
-        4.9,
-        4.9,
-        4.9,
-        4.9,
-        4.55,
-        3.9,
-        4.55,
-        4.55,
-        4.9,
-        4.55,
-        4.55,
-        4.55,
-        3.3,
-        1.3
-      ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
-      "last_release_change_at": "2026-12-11T21:30:28Z",
-      "last_semantic_delta": [
-        "forks",
-        "stars",
-        "watchers"
-      ],
-      "last_semantic_impact": 1.3,
-      "release_window": [
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "successful_checks": 133
-    },
-    "jax-ml/jax": {
       "breakage_risk": 0.0,
       "change_window": [
         1,
@@ -4127,11 +3968,182 @@
       "checks": 134,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.87289649,
-      "ewma_issue_delta": 4.25486633,
+      "ewma_impact": 3.88004959,
+      "ewma_issue_delta": 4.32367214,
+      "ewma_release": 0.00323829,
+      "impact_window": [
+        8.9,
+        4.9,
+        4.55,
+        4.55,
+        4.55,
+        4.55,
+        4.55,
+        4.9,
+        2.5,
+        4.9,
+        4.9,
+        4.55,
+        4.9,
+        4.55,
+        4.55,
+        4.9,
+        8.9,
+        8.9,
+        8.55,
+        4.9,
+        4.55,
+        4.9,
+        2.3,
+        1.95,
+        4.55,
+        4.55,
+        8.9,
+        4.55,
+        4.55,
+        4.9,
+        4.9,
+        8.9,
+        4.55,
+        4.9,
+        4.9,
+        4.9,
+        4.9,
+        4.55,
+        3.9,
+        4.55,
+        4.55,
+        4.9,
+        4.55,
+        4.55,
+        4.55,
+        3.3,
+        1.3,
+        4.9
+      ],
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
+      "last_release_change_at": "2026-12-11T21:30:28Z",
+      "last_semantic_delta": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "last_semantic_impact": 4.9,
+      "release_window": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "successful_checks": 134
+    },
+    "jax-ml/jax": {
+      "breakage_risk": 0.0,
+      "change_window": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checks": 135,
+      "error_streak": 0,
+      "ewma_change": 0.99999998,
+      "ewma_impact": 3.80467237,
+      "ewma_issue_delta": 3.44114975,
       "ewma_release": 2e-08,
       "impact_window": [
-        4.55,
         4.55,
         4.55,
         4.2,
@@ -4178,17 +4190,18 @@
         3.95,
         3.2,
         4.55,
-        3.2
+        3.2,
+        3.6
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-11-19T04:15:59Z",
       "last_semantic_delta": [
         "pushed_at",
-        "forks",
+        "open_issues",
         "size_kb"
       ],
-      "last_semantic_impact": 3.2,
+      "last_semantic_impact": 3.6,
       "release_window": [
         0,
         0,
@@ -4239,7 +4252,7 @@
         0,
         0
       ],
-      "successful_checks": 134
+      "successful_checks": 135
     },
     "kubernetes/kubernetes": {
       "breakage_risk": 0.0,
@@ -4293,14 +4306,13 @@
         1,
         1
       ],
-      "checks": 130,
+      "checks": 131,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.82463565,
-      "ewma_issue_delta": 11.10032214,
-      "ewma_release": 0.02643872,
+      "ewma_impact": 3.44347674,
+      "ewma_issue_delta": 9.5752416,
+      "ewma_release": 0.01982904,
       "impact_window": [
-        4.9,
         4.9,
         4.55,
         4.9,
@@ -4347,24 +4359,23 @@
         3.95,
         4.55,
         1.95,
-        4.55
+        4.55,
+        2.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-17T01:34:59Z",
       "last_semantic_delta": [
-        "pushed_at",
         "open_issues",
         "forks",
         "stars",
-        "size_kb"
+        "watchers"
       ],
-      "last_semantic_impact": 4.55,
+      "last_semantic_impact": 2.3,
       "release_window": [
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -4401,6 +4412,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -4410,7 +4422,7 @@
         0,
         0
       ],
-      "successful_checks": 130
+      "successful_checks": 131
     },
     "langchain-ai/langchain": {
       "breakage_risk": 0.0,
@@ -4567,14 +4579,13 @@
         1,
         1
       ],
-      "checks": 128,
+      "checks": 129,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.67735518,
-      "ewma_issue_delta": 24.06031537,
-      "ewma_release": 0.01412303,
+      "ewma_impact": 4.73301639,
+      "ewma_issue_delta": 22.29523653,
+      "ewma_release": 0.01059227,
       "impact_window": [
-        4.55,
         3.55,
         4.55,
         4.55,
@@ -4621,19 +4632,21 @@
         4.55,
         4.55,
         4.9,
-        4.55
+        4.55,
+        4.9
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-16T00:16:26Z",
       "last_semantic_delta": [
         "pushed_at",
         "open_issues",
         "forks",
         "stars",
+        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 4.55,
+      "last_semantic_impact": 4.9,
       "release_window": [
         0,
         0,
@@ -4651,7 +4664,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -4673,6 +4685,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -4684,12 +4697,11 @@
         0,
         0
       ],
-      "successful_checks": 128
+      "successful_checks": 129
     },
     "microsoft/autogen": {
       "breakage_risk": 7.0,
       "change_window": [
-        0,
         1,
         1,
         1,
@@ -4736,16 +4748,16 @@
         1,
         1,
         0,
+        1,
         1
       ],
-      "checks": 127,
+      "checks": 128,
       "error_streak": 0,
-      "ewma_change": 0.81249966,
-      "ewma_impact": 0.39701539,
-      "ewma_issue_delta": 0.07575298,
+      "ewma_change": 0.85937474,
+      "ewma_impact": 0.38526154,
+      "ewma_issue_delta": 0.05681473,
       "ewma_release": 2e-08,
       "impact_window": [
-        0.0,
         2.3,
         1.95,
         1.95,
@@ -4792,12 +4804,15 @@
         0.95,
         0.35,
         0.0,
-        0.0
+        0.0,
+        0.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
-      "last_semantic_delta": [],
-      "last_semantic_impact": 0,
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
+      "last_semantic_delta": [
+        "stars"
+      ],
+      "last_semantic_impact": 0.35,
       "release_window": [
         0,
         0,
@@ -4848,7 +4863,7 @@
         0,
         0
       ],
-      "successful_checks": 127
+      "successful_checks": 128
     },
     "microsoft/semantic-kernel": {
       "breakage_risk": 0.0,
@@ -5143,14 +5158,13 @@
         1,
         1
       ],
-      "checks": 141,
+      "checks": 142,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.45872043,
-      "ewma_issue_delta": 4.1570191,
-      "ewma_release": 0.18750001,
+      "ewma_impact": 4.73154032,
+      "ewma_issue_delta": 4.11776433,
+      "ewma_release": 0.14062501,
       "impact_window": [
-        0.35,
         0.95,
         1.95,
         0.35,
@@ -5197,15 +5211,21 @@
         4.55,
         4.2,
         6.95,
-        0.35
+        0.35,
+        8.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-19T02:20:53Z",
       "last_semantic_delta": [
-        "stars"
+        "latest_release",
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
       ],
-      "last_semantic_impact": 0.35,
+      "last_semantic_impact": 8.55,
       "release_window": [
         0,
         0,
@@ -5252,11 +5272,11 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0
       ],
-      "successful_checks": 141
+      "successful_checks": 142
     },
     "neovim/neovim": {
       "breakage_risk": 0.0,
@@ -5310,14 +5330,13 @@
         1,
         1
       ],
-      "checks": 99,
+      "checks": 100,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.5209145,
-      "ewma_issue_delta": 3.3735863,
-      "ewma_release": 0.00638527,
+      "ewma_impact": 3.47818587,
+      "ewma_issue_delta": 2.53018973,
+      "ewma_release": 0.00478895,
       "impact_window": [
-        3.95,
         4.9,
         4.9,
         4.55,
@@ -5364,19 +5383,16 @@
         4.9,
         4.55,
         3.95,
-        4.55
+        4.55,
+        0.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-10T11:31:24Z",
       "last_semantic_delta": [
-        "pushed_at",
-        "open_issues",
-        "forks",
-        "stars",
-        "size_kb"
+        "stars"
       ],
-      "last_semantic_impact": 4.55,
+      "last_semantic_impact": 0.35,
       "release_window": [
         0,
         0,
@@ -5402,7 +5418,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -5413,6 +5428,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -5427,7 +5443,7 @@
         0,
         0
       ],
-      "successful_checks": 99
+      "successful_checks": 100
     },
     "nginx/nginx": {
       "breakage_risk": 0.0,
@@ -5481,14 +5497,13 @@
         1,
         1
       ],
-      "checks": 77,
+      "checks": 78,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.96164336,
-      "ewma_issue_delta": 5.22866181,
-      "ewma_release": 0.05955895,
+      "ewma_impact": 3.20873252,
+      "ewma_issue_delta": 3.92149636,
+      "ewma_release": 0.04466921,
       "impact_window": [
-        1.95,
         1.95,
         4.55,
         4.55,
@@ -5535,20 +5550,17 @@
         2.3,
         3.75,
         4.9,
-        4.9
+        4.9,
+        0.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-11T04:42:13Z",
       "last_semantic_delta": [
-        "pushed_at",
-        "open_issues",
         "forks",
-        "stars",
-        "watchers",
-        "size_kb"
+        "stars"
       ],
-      "last_semantic_impact": 4.9,
+      "last_semantic_impact": 0.95,
       "release_window": [
         0,
         0,
@@ -5566,7 +5578,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -5593,13 +5604,14 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 77
+      "successful_checks": 78
     },
     "nodejs/node": {
       "breakage_risk": 0.0,
@@ -5653,14 +5665,13 @@
         1,
         1
       ],
-      "checks": 142,
+      "checks": 143,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.47712893,
-      "ewma_issue_delta": 5.0248883,
-      "ewma_release": 0.06120683,
+      "ewma_impact": 3.8953467,
+      "ewma_issue_delta": 4.01866622,
+      "ewma_release": 0.04590512,
       "impact_window": [
-        4.3,
         4.9,
         4.9,
         4.9,
@@ -5707,25 +5718,24 @@
         4.55,
         3.55,
         4.3,
-        3.9
+        3.9,
+        2.15
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
-        "pushed_at",
+        "open_issues",
         "forks",
         "stars",
-        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 3.9,
+      "last_semantic_impact": 2.15,
       "release_window": [
         0,
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -5764,13 +5774,14 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 142
+      "successful_checks": 143
     },
     "ollama/ollama": {
       "breakage_risk": 0.0,
@@ -5824,14 +5835,13 @@
         1,
         1
       ],
-      "checks": 133,
+      "checks": 134,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 5.07156394,
-      "ewma_issue_delta": 4.6149373,
-      "ewma_release": 0.08777848,
+      "ewma_impact": 4.37867295,
+      "ewma_issue_delta": 4.71120297,
+      "ewma_release": 0.06583386,
       "impact_window": [
-        4.9,
         8.9,
         2.15,
         1.95,
@@ -5878,22 +5888,20 @@
         4.9,
         4.55,
         4.55,
-        4.9
+        4.9,
+        2.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
-        "pushed_at",
         "open_issues",
         "forks",
         "stars",
-        "watchers",
-        "size_kb"
+        "watchers"
       ],
-      "last_semantic_impact": 4.9,
+      "last_semantic_impact": 2.3,
       "release_window": [
-        0,
         1,
         0,
         0,
@@ -5936,13 +5944,14 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 133
+      "successful_checks": 134
     },
     "openai/openai-agents-python": {
       "breakage_risk": 0.0,
@@ -5996,14 +6005,13 @@
         1,
         1
       ],
-      "checks": 143,
+      "checks": 144,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.64399488,
-      "ewma_issue_delta": 2.29886933,
-      "ewma_release": 0.1074182,
+      "ewma_impact": 3.72049616,
+      "ewma_issue_delta": 1.724152,
+      "ewma_release": 0.08056365,
       "impact_window": [
-        4.55,
         8.9,
         4.9,
         4.55,
@@ -6050,21 +6058,18 @@
         8.55,
         3.95,
         4.55,
-        3.9
+        3.9,
+        0.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T19:51:19Z",
       "last_semantic_delta": [
-        "pushed_at",
         "forks",
-        "stars",
-        "watchers",
-        "size_kb"
+        "stars"
       ],
-      "last_semantic_impact": 3.9,
+      "last_semantic_impact": 0.95,
       "release_window": [
-        0,
         1,
         0,
         0,
@@ -6109,11 +6114,12 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0
       ],
-      "successful_checks": 143
+      "successful_checks": 144
     },
     "openai/openai-python": {
       "breakage_risk": 0.0,
@@ -6167,14 +6173,13 @@
         1,
         1
       ],
-      "checks": 143,
+      "checks": 144,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 5.24592858,
-      "ewma_issue_delta": 1.94501951,
-      "ewma_release": 0.36860363,
+      "ewma_impact": 4.92194643,
+      "ewma_issue_delta": 2.45876463,
+      "ewma_release": 0.27645272,
       "impact_window": [
-        8.9,
         8.9,
         4.55,
         2.95,
@@ -6221,22 +6226,21 @@
         8.55,
         8.55,
         1.3,
-        4.3
+        4.3,
+        3.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T23:13:58Z",
       "last_semantic_delta": [
         "pushed_at",
         "open_issues",
         "stars",
-        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 4.3,
+      "last_semantic_impact": 3.95,
       "release_window": [
         1,
-        1,
         0,
         0,
         0,
@@ -6281,10 +6285,11 @@
         0,
         1,
         1,
+        0,
         0,
         0
       ],
-      "successful_checks": 143
+      "successful_checks": 144
     },
     "openssl/openssl": {
       "breakage_risk": 0.0,
@@ -6334,18 +6339,17 @@
         1,
         1,
         1,
-        1,
         0,
+        1,
         1
       ],
-      "checks": 122,
+      "checks": 123,
       "error_streak": 0,
-      "ewma_change": 0.81249998,
-      "ewma_impact": 2.45025956,
-      "ewma_issue_delta": 5.5980883,
-      "ewma_release": 4.464e-05,
+      "ewma_change": 0.85937498,
+      "ewma_impact": 2.32519467,
+      "ewma_issue_delta": 4.94856622,
+      "ewma_release": 3.348e-05,
       "impact_window": [
-        4.55,
         4.55,
         4.55,
         3.55,
@@ -6392,17 +6396,18 @@
         4.2,
         1.95,
         0.0,
-        1.7
+        1.7,
+        1.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-02T11:03:01Z",
       "last_semantic_delta": [
         "open_issues",
-        "stars",
-        "watchers"
+        "forks",
+        "stars"
       ],
-      "last_semantic_impact": 1.7,
+      "last_semantic_impact": 1.95,
       "release_window": [
         0,
         0,
@@ -6420,8 +6425,8 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -6453,7 +6458,7 @@
         0,
         0
       ],
-      "successful_checks": 122
+      "successful_checks": 123
     },
     "ossf/scorecard": {
       "breakage_risk": 0.0,
@@ -6471,7 +6476,6 @@
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -6504,17 +6508,17 @@
         1,
         1,
         0,
+        1,
         1,
         1
       ],
-      "checks": 138,
+      "checks": 139,
       "error_streak": 0,
-      "ewma_change": 0.82485763,
-      "ewma_impact": 1.08549205,
-      "ewma_issue_delta": 0.61758733,
+      "ewma_change": 0.86864322,
+      "ewma_impact": 0.90161904,
+      "ewma_issue_delta": 0.4631905,
       "ewma_release": 2e-08,
       "impact_window": [
-        3.55,
         0.95,
         1.0,
         1.35,
@@ -6561,16 +6565,16 @@
         0.35,
         0.0,
         0.35,
-        1.35
+        1.35,
+        0.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-11-19T04:15:59Z",
       "last_semantic_delta": [
-        "open_issues",
         "stars"
       ],
-      "last_semantic_impact": 1.35,
+      "last_semantic_impact": 0.35,
       "release_window": [
         0,
         0,
@@ -6621,7 +6625,7 @@
         0,
         0
       ],
-      "successful_checks": 138
+      "successful_checks": 139
     },
     "pnpm/pnpm": {
       "breakage_risk": 0.0,
@@ -6675,14 +6679,13 @@
         1,
         1
       ],
-      "checks": 139,
+      "checks": 140,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.99260868,
-      "ewma_issue_delta": 4.36429937,
-      "ewma_release": 0.08275809,
+      "ewma_impact": 3.98195651,
+      "ewma_issue_delta": 3.52322453,
+      "ewma_release": 0.06206857,
       "impact_window": [
-        3.55,
         4.9,
         4.55,
         7.9,
@@ -6729,10 +6732,11 @@
         0.55,
         3.6,
         3.95,
+        3.95,
         3.95
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T15:16:51Z",
       "last_semantic_delta": [
         "pushed_at",
@@ -6744,7 +6748,6 @@
       "release_window": [
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -6786,12 +6789,13 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
         0
       ],
-      "successful_checks": 139
+      "successful_checks": 140
     },
     "python/cpython": {
       "breakage_risk": 0.0,
@@ -6845,14 +6849,13 @@
         1,
         1
       ],
-      "checks": 136,
+      "checks": 137,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 3.85138158,
-      "ewma_issue_delta": 8.9115199,
+      "ewma_impact": 4.02603618,
+      "ewma_issue_delta": 7.43363992,
       "ewma_release": 2e-08,
       "impact_window": [
-        4.9,
         4.55,
         4.55,
         3.95,
@@ -6899,16 +6902,19 @@
         3.95,
         4.55,
         4.55,
-        1.95
+        1.95,
+        4.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_semantic_delta": [
+        "pushed_at",
         "open_issues",
         "forks",
-        "stars"
+        "stars",
+        "size_kb"
       ],
-      "last_semantic_impact": 1.95,
+      "last_semantic_impact": 4.55,
       "release_window": [
         0,
         0,
@@ -6959,7 +6965,7 @@
         0,
         0
       ],
-      "successful_checks": 136
+      "successful_checks": 137
     },
     "pytorch/pytorch": {
       "breakage_risk": 0.0,
@@ -7013,14 +7019,13 @@
         1,
         1
       ],
-      "checks": 61,
+      "checks": 62,
       "error_streak": 0,
-      "ewma_change": 0.99999996,
-      "ewma_impact": 5.00648037,
-      "ewma_issue_delta": 31.99970536,
-      "ewma_release": 0.10546895,
+      "ewma_change": 0.99999997,
+      "ewma_impact": 4.89236028,
+      "ewma_issue_delta": 27.99977902,
+      "ewma_release": 0.07910171,
       "impact_window": [
-        4.55,
         4.55,
         4.9,
         4.55,
@@ -7067,10 +7072,11 @@
         8.55,
         4.55,
         4.55,
+        4.55,
         4.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
         "pushed_at",
@@ -7124,13 +7130,13 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0
       ],
-      "successful_checks": 61
+      "successful_checks": 62
     },
     "rust-lang/rust": {
       "breakage_risk": 0.0,
@@ -7184,14 +7190,13 @@
         1,
         1
       ],
-      "checks": 115,
+      "checks": 116,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.70010536,
-      "ewma_issue_delta": 7.52585216,
-      "ewma_release": 7.94e-06,
+      "ewma_impact": 4.75007902,
+      "ewma_issue_delta": 7.64438912,
+      "ewma_release": 5.95e-06,
       "impact_window": [
-        3.95,
         4.55,
         3.95,
         4.9,
@@ -7238,10 +7243,11 @@
         4.9,
         4.55,
         4.3,
+        4.9,
         4.9
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-11-27T23:34:58Z",
       "last_semantic_delta": [
         "pushed_at",
@@ -7253,7 +7259,6 @@
       ],
       "last_semantic_impact": 4.9,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -7300,9 +7305,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 115
+      "successful_checks": 116
     },
     "systemd/systemd": {
       "breakage_risk": 0.0,
@@ -7356,14 +7362,13 @@
         1,
         1
       ],
-      "checks": 136,
+      "checks": 137,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.15922092,
-      "ewma_issue_delta": 2.91985508,
-      "ewma_release": 0.05932618,
+      "ewma_impact": 4.25691569,
+      "ewma_issue_delta": 2.68989131,
+      "ewma_release": 0.04449463,
       "impact_window": [
-        4.2,
         4.2,
         4.55,
         4.55,
@@ -7410,19 +7415,21 @@
         4.55,
         4.2,
         3.95,
-        3.2
+        3.2,
+        4.55
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-18T08:29:09Z",
       "last_semantic_delta": [
         "pushed_at",
+        "open_issues",
         "forks",
+        "stars",
         "size_kb"
       ],
-      "last_semantic_impact": 3.2,
+      "last_semantic_impact": 4.55,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -7469,9 +7476,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 136
+      "successful_checks": 137
     },
     "tailscale/tailscale": {
       "breakage_risk": 0.0,
@@ -7525,14 +7533,13 @@
         1,
         1
       ],
-      "checks": 127,
+      "checks": 128,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.87370026,
-      "ewma_issue_delta": 4.69367265,
-      "ewma_release": 0.07768888,
+      "ewma_impact": 3.99277519,
+      "ewma_issue_delta": 4.77025449,
+      "ewma_release": 0.05826666,
       "impact_window": [
-        3.95,
         4.55,
         4.9,
         4.55,
@@ -7579,19 +7586,17 @@
         4.9,
         4.35,
         4.55,
-        4.55
+        4.55,
+        1.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-17T01:34:59Z",
       "last_semantic_delta": [
-        "pushed_at",
         "open_issues",
-        "forks",
-        "stars",
-        "size_kb"
+        "stars"
       ],
-      "last_semantic_impact": 4.55,
+      "last_semantic_impact": 1.35,
       "release_window": [
         0,
         0,
@@ -7612,7 +7617,6 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         0,
@@ -7635,6 +7639,7 @@
         1,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -7642,7 +7647,7 @@
         0,
         0
       ],
-      "successful_checks": 127
+      "successful_checks": 128
     },
     "tensorflow/tensorflow": {
       "breakage_risk": 0.0,
@@ -7867,14 +7872,13 @@
         1,
         1
       ],
-      "checks": 138,
+      "checks": 139,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 2.25927239,
+      "ewma_impact": 2.01945429,
       "ewma_issue_delta": 0.0,
       "ewma_release": 2e-08,
       "impact_window": [
-        0.95,
         3.9,
         3.35,
         1.15,
@@ -7921,17 +7925,17 @@
         3.9,
         0.95,
         3.1,
-        1.5
+        1.5,
+        1.3
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_semantic_delta": [
         "forks",
         "stars",
-        "watchers",
-        "size_kb"
+        "watchers"
       ],
-      "last_semantic_impact": 1.5,
+      "last_semantic_impact": 1.3,
       "release_window": [
         0,
         0,
@@ -7982,7 +7986,7 @@
         0,
         0
       ],
-      "successful_checks": 138
+      "successful_checks": 139
     },
     "vitejs/vite": {
       "breakage_risk": 0.0,
@@ -8036,14 +8040,13 @@
         1,
         1
       ],
-      "checks": 133,
+      "checks": 134,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 2.07634537,
-      "ewma_issue_delta": 1.7223158,
-      "ewma_release": 0.02575711,
+      "ewma_impact": 1.89475903,
+      "ewma_issue_delta": 1.54173685,
+      "ewma_release": 0.01931783,
       "impact_window": [
-        1.95,
         1.35,
         1.95,
         4.9,
@@ -8090,16 +8093,17 @@
         2.3,
         1.3,
         0.7,
-        0.95
+        0.95,
+        1.35
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-16T00:16:26Z",
       "last_semantic_delta": [
-        "forks",
+        "open_issues",
         "stars"
       ],
-      "last_semantic_impact": 0.95,
+      "last_semantic_impact": 1.35,
       "release_window": [
         0,
         0,
@@ -8108,7 +8112,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -8139,6 +8142,7 @@
         0,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -8150,7 +8154,7 @@
         0,
         0
       ],
-      "successful_checks": 133
+      "successful_checks": 134
     },
     "vllm-project/vllm": {
       "breakage_risk": 0.0,
@@ -8204,14 +8208,13 @@
         1,
         1
       ],
-      "checks": 140,
+      "checks": 141,
       "error_streak": 0,
       "ewma_change": 0.99999998,
-      "ewma_impact": 4.57549602,
-      "ewma_issue_delta": 33.88077321,
-      "ewma_release": 0.00105707,
+      "ewma_impact": 4.65662201,
+      "ewma_issue_delta": 36.16057991,
+      "ewma_release": 0.0007928,
       "impact_window": [
-        4.9,
         4.55,
         4.55,
         4.55,
@@ -8258,21 +8261,22 @@
         4.55,
         4.55,
         4.55,
-        4.55
+        4.55,
+        4.9
       ],
-      "last_change_at": "2026-12-19T08:13:31Z",
-      "last_checked_at": "2026-12-19T08:13:31Z",
+      "last_change_at": "2026-12-19T14:22:19Z",
+      "last_checked_at": "2026-12-19T14:22:19Z",
       "last_release_change_at": "2026-12-08T23:45:32Z",
       "last_semantic_delta": [
         "pushed_at",
         "open_issues",
         "forks",
         "stars",
+        "watchers",
         "size_kb"
       ],
-      "last_semantic_impact": 4.55,
+      "last_semantic_impact": 4.9,
       "release_window": [
-        0,
         0,
         0,
         0,
@@ -8319,15 +8323,16 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "successful_checks": 140
+      "successful_checks": 141
     }
   },
   "scheduler": {
     "last_catch_up_multiplier": 2.5,
-    "last_elapsed_hours": 5.8773,
-    "last_run_at": "2026-12-19T08:13:31Z"
+    "last_elapsed_hours": 6.1468,
+    "last_run_at": "2026-12-19T14:22:19Z"
   },
   "version": 3
 }
