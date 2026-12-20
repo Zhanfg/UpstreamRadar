@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1392000**
-- latest census cursor: **4030480**
+- total census repositories scanned: **1400000**
+- latest census cursor: **4051657**
 - retained candidates: **200**
-- governed fork queue: **58**
+- governed fork queue: **59**
 
 ## Top directions
 
@@ -34,8 +34,6 @@
 - **prisma/orm** — score=0.860, stars=47770; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **digoal/blog** — score=0.853, stars=8616; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **David-Crty/databasement** — score=0.847, stars=2660; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **bytebase/dbhub** — score=0.847, stars=3890; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
@@ -57,6 +55,7 @@
 - **GreyhavenHQ/greywall** — score=0.877, stars=310; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **getkern/kern** — score=0.875, stars=491; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:rootless
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
+- **sys-dissect/meta-muse-sandbox-architecture** — score=0.862, stars=9; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **exein-io/analyzer-scan** — score=0.853, stars=6; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
 
 ## Fork queue
