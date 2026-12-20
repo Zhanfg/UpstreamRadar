@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1400000**
-- latest census cursor: **4051657**
+- total census repositories scanned: **1408000**
+- latest census cursor: **4073055**
 - retained candidates: **200**
 - governed fork queue: **59**
 
@@ -32,7 +32,7 @@
 ### databases-storage
 
 - **prisma/orm** — score=0.860, stars=47770; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-- **digoal/blog** — score=0.853, stars=8616; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **digoal/blog** — score=0.853, stars=8625; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 - **prest/prest** — score=0.853, stars=4642; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
