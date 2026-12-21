@@ -99,11 +99,11 @@
     "auto_fork_eligible": true,
     "category": "android-kernel",
     "description": "Mountless metamodule for KernelSU/Magisk: hides root modules from /proc/mounts. Stock GKI via LKM or built into the kernel",
-    "forks": 9,
+    "forks": 10,
     "full_name": "Bouteillepleine/NoMount-Suite",
     "license_id": "GPL-3.0",
     "platform": "github",
-    "pushed_at": "2026-12-17T21:11:43Z",
+    "pushed_at": "2026-12-21T05:27:07Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -114,7 +114,7 @@
       "keyword:magisk",
       "recently-active"
     ],
-    "score": 0.9280232,
+    "score": 0.92875514,
     "source_id": "1348859677",
     "stars": 46,
     "url": "https://github.com/Bouteillepleine/NoMount-Suite"
@@ -1463,6 +1463,30 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "Build ARM64 kernels for Android 12 to 16. Choose a preset in GitHub Actions and download the AnyKernel3 ZIP, build report and checksums. The Android 16 preset tests Wi-Fi, Bluetooth and NFC in QEMU.",
+    "forks": 0,
+    "full_name": "femmynuppu/android-gki-build",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-20T23:54:18Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:GPL-2.0"
+    ],
+    "score": 0.87712061,
+    "source_id": "1500484206",
+    "stars": 0,
+    "url": "https://github.com/femmynuppu/android-gki-build"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": "Estoy buscando un Kernel GKI, ANYKERNEL, KERNEL SU.(KSU) . Que sea compatible con mi versión de kernel (4.14.199) AYUDA POR FAVOR 🙏 ",
     "forks": 0,
     "full_name": "Aaron-2012/KERNEL-SAMSUNG-A035M---ANDROID-13",
@@ -1555,6 +1579,30 @@
     "source_id": "1172933443",
     "stars": 310,
     "url": "https://github.com/GreyhavenHQ/greywall"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "March r18 GKI kernel for the Foxxd A67L Gen 2, with KernelSU Next, SUSFS and NoMount.",
+    "forks": 1,
+    "full_name": "CyberspaceVii/kernel-a67lg2",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-20T13:21:37Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:GPL-3.0"
+    ],
+    "score": 0.87645646,
+    "source_id": "1459193547",
+    "stars": 1,
+    "url": "https://github.com/CyberspaceVii/kernel-a67lg2"
   },
   {
     "auto_fork_eligible": false,
@@ -3206,6 +3254,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "An agent for long, tool-using work on your own machine: coding, research and automation, with the model of your choice.",
+    "forks": 0,
+    "full_name": "digital-grease/oath-agent",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-21T00:02:19Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:coding-agent",
+      "keyword:llm",
+      "keyword:ai-agent",
+      "recently-active",
+      "license:Apache-2.0"
+    ],
+    "score": 0.86256942,
+    "source_id": "1475938058",
+    "stars": 1,
+    "url": "https://github.com/digital-grease/oath-agent"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Encre Agent — a cross-platform agentic AI client. One Rust native engine, one Python agent library, one Python runtime with 28 chat-platform integrations, 53 LLM providers, 256 plugin packages, and an Electron desktop. Coding, research, desktop automation, scheduled jobs and multi-agent work run on the same turn loop.",
     "forks": 0,
     "full_name": "Dunimd/encre-agent",
@@ -3418,30 +3490,6 @@
     "url": "https://github.com/soumik183/bitacode"
   },
   {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "March r18 GKI kernel for the Foxxd A67L Gen 2, with KernelSU Next, SUSFS and NoMount.",
-    "forks": 0,
-    "full_name": "CyberspaceVii/kernel-a67lg2",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-11-15T20:03:25Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:susfs",
-      "recently-active",
-      "license:GPL-3.0"
-    ],
-    "score": 0.86041272,
-    "source_id": "1459193547",
-    "stars": 1,
-    "url": "https://github.com/CyberspaceVii/kernel-a67lg2"
-  },
-  {
     "auto_fork_eligible": true,
     "category": "android-kernel",
     "description": "reconstruct kallsyms on ARM64 GKI, depends only on sprint_symbol.",
@@ -3585,6 +3633,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "networking",
+    "description": "A lightweight, clean-room Rust proxy kernel — Clash/Mihomo-compatible, featuring zero-copy mmap GeoData (.fgd), Smart routing, and Wintun TUN.",
+    "forks": 0,
+    "full_name": "blakebill/fletch",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-21T05:19:25Z",
+    "reasons": [
+      "category:networking",
+      "keyword:proxy",
+      "keyword:tun",
+      "keyword:quic",
+      "keyword:mihomo",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.85657144,
+    "source_id": "1477503727",
+    "stars": 0,
+    "url": "https://github.com/blakebill/fletch"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "Substrate - AI native, strongly-typed, real-time extensible data-substrate for agents and meat popsicles alike. Plugins declare typed namespaces; every type gets query, mutate and subscribe over HTTP, MCP, WebSocket and SSE with no handler code. Postgres + pgvector, semantic recall, runtime schema proposals.",
     "forks": 0,
@@ -3606,30 +3678,6 @@
     "source_id": "1421610809",
     "stars": 0,
     "url": "https://github.com/mnmal-ai/substrate"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "A lightweight, clean-room Rust proxy kernel — Clash/Mihomo-compatible, featuring zero-copy mmap GeoData (.fgd), Smart routing, and Wintun TUN.",
-    "forks": 0,
-    "full_name": "blakebill/fletch",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-19T04:42:29Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:mihomo",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85655948,
-    "source_id": "1477503727",
-    "stars": 0,
-    "url": "https://github.com/blakebill/fletch"
   },
   {
     "auto_fork_eligible": false,
@@ -3870,6 +3918,30 @@
     "source_id": "1475586907",
     "stars": 0,
     "url": "https://github.com/Bilal10B/xsi-agent-tools"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "A terminal AI coding agent in Rust, shipped as one binary. It runs Claude or local models through a tool-use loop to read, edit and run code, and it asks before risky actions. Supports MCP tools, saved sessions and a headless mode for scripts, and is meant to be the base for multi-agent pipelines.",
+    "forks": 0,
+    "full_name": "wltu/agent-capy",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-21T01:52:01Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.85628329,
+    "source_id": "1450911511",
+    "stars": 0,
+    "url": "https://github.com/wltu/agent-capy"
   },
   {
     "auto_fork_eligible": false,
@@ -4282,6 +4354,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Pre-registered benchmark + MCP server: LLM-only vs RAG vs tool-using agent on frozen Open Targets, GWAS, DepMap and Perturb-seq data",
+    "forks": 0,
+    "full_name": "gioalvari/targetbench-agent",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-20T19:50:35Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.85578239,
+    "source_id": "1490111185",
+    "stars": 0,
+    "url": "https://github.com/gioalvari/targetbench-agent"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "Guardrails for LLM agents in .NET: attribute-defined tools with strict schemas, host-bound identity, human approval for writes, audit, evals. Adapters for Claude (Anthropic SDK) and MCP.",
     "forks": 0,
     "full_name": "budaevb/agent-guardrails-dotnet",
@@ -4329,6 +4425,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Offline UPI payments over a simulated Bluetooth mesh. Java/Spring Boot microservices with JWT, Redis, PostgreSQL, RabbitMQ queues and WebSockets; Docker, Kubernetes autoscaling, CI/CD, Prometheus/Grafana; AI assistant with RAG, a tool-using agent, an MCP server and a QLoRA fine-tuned model.",
+    "forks": 0,
+    "full_name": "Monalisakondpan/offline-upi-mesh",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-20T17:33:27Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "keyword:fine-tuning",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.85559263,
+    "source_id": "1499027592",
+    "stars": 0,
+    "url": "https://github.com/Monalisakondpan/offline-upi-mesh"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
     "forks": 1,
@@ -4349,6 +4469,54 @@
     "source_id": "1481643411",
     "stars": 8,
     "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Autonomous AI agent platform for enterprise data and operations. Turns natural-language intents into verified plans and runs them across SQL, REST, GraphQL, Prometheus and MCP connectors, with human approval gates, self-correcting re-planning, RAG, dashboards and a full audit trail. LangGraph + FastAPI, works with Claude and GPT-5.",
+    "forks": 0,
+    "full_name": "ShreyashDarade/praxis-ai-agent-platform",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-20T15:14:42Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:orchestration",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active"
+    ],
+    "score": 0.85540077,
+    "source_id": "1376658646",
+    "stars": 0,
+    "url": "https://github.com/ShreyashDarade/praxis-ai-agent-platform"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "A minimal tool-calling AI agent in Python on the Anthropic SDK, no framework. Spec-first and test-first: file and Python tools with a macOS sandbox, MCP client, retries, per-step cost logs, and an eval script (9/10 on Haiku 5.5 and Sonnet 5.5).",
+    "forks": 0,
+    "full_name": "arsh-dang/agent-from-scratch",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-20T13:58:30Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "keyword:ai-agent",
+      "recently-active"
+    ],
+    "score": 0.85529547,
+    "source_id": "1501796000",
+    "stars": 0,
+    "url": "https://github.com/arsh-dang/agent-from-scratch"
   },
   {
     "auto_fork_eligible": false,
@@ -4612,172 +4780,5 @@
     "source_id": "1164886473",
     "stars": 6,
     "url": "https://github.com/exein-io/analyzer-scan"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "databases-storage",
-    "description": "AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog",
-    "forks": 1923,
-    "full_name": "digoal/blog",
-    "license_id": "GPL-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-20T14:32:16Z",
-    "reasons": [
-      "category:databases-storage",
-      "keyword:database",
-      "keyword:postgresql",
-      "keyword:postgres",
-      "keyword:mysql",
-      "recently-active",
-      "license:GPL-2.0",
-      "community-signal"
-    ],
-    "score": 0.85309965,
-    "source_id": "40081991",
-    "stars": 8625,
-    "url": "https://github.com/digoal/blog"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "Send a VPS's traffic out through a home exit node. Layer-3 IP tunneling over QUIC and TLS 1.3 with TUN, NAT and nftables, written in Rust.",
-    "forks": 0,
-    "full_name": "PapaDanielVi/otailrouter",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-11T08:46:44Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:wireguard",
-      "keyword:vpn",
-      "keyword:nat",
-      "recently-active"
-    ],
-    "score": 0.85282562,
-    "source_id": "1491789979",
-    "stars": 0,
-    "url": "https://github.com/PapaDanielVi/otailrouter"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "databases-storage",
-    "description": "Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL support since v2.5",
-    "forks": 327,
-    "full_name": "prest/prest",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-27T02:18:42Z",
-    "reasons": [
-      "category:databases-storage",
-      "keyword:database",
-      "keyword:postgresql",
-      "keyword:postgres",
-      "keyword:mysql",
-      "recently-active",
-      "license:MIT",
-      "community-signal"
-    ],
-    "score": 0.85271983,
-    "source_id": "74436942",
-    "stars": 4642,
-    "url": "https://github.com/prest/prest"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Local RAG and tool-using Agent application with hybrid retrieval, MCP integration, and streaming responses.",
-    "forks": 0,
-    "full_name": "CaydenZheng/RAG",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-04T01:22:31Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:llm",
-      "keyword:rag",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85200881,
-    "source_id": "1291708381",
-    "stars": 0,
-    "url": "https://github.com/CaydenZheng/RAG"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "GKI2 5.10+ Kernels built with KernelSU & SUSFS",
-    "forks": 6432,
-    "full_name": "WildKernels/GKI_KernelSU_SUSFS",
-    "license_id": "NOASSERTION",
-    "platform": "github",
-    "pushed_at": "2026-12-20T00:27:56Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:susfs",
-      "recently-active",
-      "community-signal"
-    ],
-    "score": 0.85141794,
-    "source_id": "908746124",
-    "stars": 1835,
-    "url": "https://github.com/WildKernels/GKI_KernelSU_SUSFS"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "Arch Linux + XFCE on the Moto Pad 2026 (XT2575-4, Lenovo Idea Tab, MT6835): GKI kernel, Wi-Fi/BT/audio via Android helpers, GPU-composited Wayland via libhybris",
-    "forks": 1,
-    "full_name": "Mattcabrices/moto-pad-2026-arch-linux",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-12T17:59:49Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.84998507,
-    "source_id": "1451730192",
-    "stars": 4,
-    "url": "https://github.com/Mattcabrices/moto-pad-2026-arch-linux"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "R-TRACE: Stateful agent evaluation and release reliability with reproducible Windows GPU evidence.",
-    "forks": 0,
-    "full_name": "ReviveCoding/rtrace-agent-reliability",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-20T01:21:17Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.8494335,
-    "source_id": "1292763455",
-    "stars": 0,
-    "url": "https://github.com/ReviveCoding/rtrace-agent-reliability"
   }
 ]
