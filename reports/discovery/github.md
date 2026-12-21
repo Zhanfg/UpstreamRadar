@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1432000**
-- latest census cursor: **4138052**
+- total census repositories scanned: **1440000**
+- latest census cursor: **4160227**
 - retained candidates: **200**
-- governed fork queue: **59**
+- governed fork queue: **60**
 
 ## Top directions
 
@@ -54,7 +54,6 @@
 - **getkern/kern** — score=0.875, stars=491; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:rootless
 - **Erio-Harrison/nanosandbox** — score=0.863, stars=8; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
 - **sys-dissect/meta-muse-sandbox-architecture** — score=0.862, stars=9; category:security-sandbox, keyword:sandbox, keyword:seccomp, keyword:isolation, keyword:security
-- **exein-io/analyzer-scan** — score=0.853, stars=6; category:security-sandbox, keyword:security, keyword:container, keyword:vulnerability, keyword:sbom
 
 ## Fork queue
 
