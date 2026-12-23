@@ -1,0 +1,138 @@
+{
+  "active_count": 1,
+  "fork_comparisons": [],
+  "observed_at": "2026-12-23T06:34:25+00:00",
+  "platform": "github",
+  "platform_actions": 1,
+  "signals": [
+    {
+      "active": false,
+      "evidence": {
+        "completed_runs": 29,
+        "consecutive_failures": 0,
+        "failure_count": 2,
+        "failure_rate": 0.068966,
+        "failure_run_ids": [
+          51009760976,
+          50772607105
+        ]
+      },
+      "key": "ci-reliability",
+      "severity": "medium",
+      "title": "[ci] Workflow reliability regression"
+    },
+    {
+      "active": false,
+      "evidence": {
+        "affected_count": 0,
+        "forks": [],
+        "threshold": 20
+      },
+      "key": "fork-sync",
+      "severity": "medium",
+      "title": "[fork] Discovery forks behind upstream"
+    },
+    {
+      "active": true,
+      "evidence": {
+        "items": [
+          {
+            "age_days": 61.54,
+            "id": 5984439950,
+            "kind": "issue",
+            "title": "[benchmark] SKOPRÆD engineering health regression",
+            "updated_at": "2026-10-22T17:39:05+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/249"
+          },
+          {
+            "age_days": 61.54,
+            "id": 5984441781,
+            "kind": "issue",
+            "title": "[ci] Workflow reliability regression",
+            "updated_at": "2026-10-22T17:39:13+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/250"
+          },
+          {
+            "age_days": 61.54,
+            "id": 5984442834,
+            "kind": "issue",
+            "title": "[governance] GitHub/GitLab shared-core drift",
+            "updated_at": "2026-10-22T17:39:17+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/252"
+          },
+          {
+            "age_days": 61.54,
+            "id": 5984442721,
+            "kind": "issue",
+            "title": "[governance] Radar state data-quality regression",
+            "updated_at": "2026-10-22T17:39:17+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/251"
+          },
+          {
+            "age_days": 61.36,
+            "id": 5988085796,
+            "kind": "issue",
+            "title": "[benchmark] SKOPRÆD engineering health regression",
+            "updated_at": "2026-10-22T21:56:24+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/253"
+          },
+          {
+            "age_days": 61.36,
+            "id": 5988088087,
+            "kind": "issue",
+            "title": "[ci] Workflow reliability regression",
+            "updated_at": "2026-10-22T21:56:36+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/254"
+          },
+          {
+            "age_days": 61.36,
+            "id": 5988089281,
+            "kind": "issue",
+            "title": "[governance] GitHub/GitLab shared-core drift",
+            "updated_at": "2026-10-22T21:56:42+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/256"
+          },
+          {
+            "age_days": 61.36,
+            "id": 5988089195,
+            "kind": "issue",
+            "title": "[governance] Radar state data-quality regression",
+            "updated_at": "2026-10-22T21:56:42+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/255"
+          },
+          {
+            "age_days": 61.05,
+            "id": 5992412654,
+            "kind": "issue",
+            "title": "[benchmark] SKOPRÆD engineering health regression",
+            "updated_at": "2026-10-23T05:24:12+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/257"
+          },
+          {
+            "age_days": 61.05,
+            "id": 5992414279,
+            "kind": "issue",
+            "title": "[ci] Workflow reliability regression",
+            "updated_at": "2026-10-23T05:24:22+00:00",
+            "url": "https://github.com/Zhanfg/UpstreamRadar/issues/258"
+          }
+        ],
+        "stale_count": 89,
+        "threshold": 3
+      },
+      "key": "stale-work",
+      "severity": "medium",
+      "title": "[maintenance] Stale engineering work items"
+    },
+    {
+      "active": false,
+      "evidence": {
+        "finding_count": 0,
+        "findings": []
+      },
+      "key": "workflow-refs",
+      "severity": "high",
+      "title": "[maintenance] Floating workflow action references"
+    }
+  ]
+}
