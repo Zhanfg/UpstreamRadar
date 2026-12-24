@@ -720,6 +720,30 @@
     "url": "https://github.com/leemikepop/avd-kernelsu-x86_64"
   },
   {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "对名单内应用隐藏 ADB 状态与 adbd 端口（Android 12–16）| Hides ADB state and adbd ports from listed apps (Android 12–16).",
+    "forks": 1,
+    "full_name": "SampleBlazkness/AdbHide-Kernel",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-23T05:24:18Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:kernel-module",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.89291687,
+    "source_id": "1423417892",
+    "stars": 5,
+    "url": "https://github.com/SampleBlazkness/AdbHide-Kernel"
+  },
+  {
     "auto_fork_eligible": true,
     "category": "ai-agents",
     "description": "Litestar plugin for Model Context Protocol (MCP) — expose route handlers as MCP tools and resources for AI agents.",
@@ -814,30 +838,6 @@
     "source_id": "1164572621",
     "stars": 13,
     "url": "https://github.com/substructureai/subs"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "对名单内应用隐藏 ADB 状态与 adbd 端口（Android 12–16）| Hides ADB state and adbd ports from listed apps (Android 12–16).",
-    "forks": 0,
-    "full_name": "SampleBlazkness/AdbHide-Kernel",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-11-15T00:40:39Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.88978329,
-    "source_id": "1423417892",
-    "stars": 5,
-    "url": "https://github.com/SampleBlazkness/AdbHide-Kernel"
   },
   {
     "auto_fork_eligible": true,
@@ -1101,6 +1101,30 @@
     "source_id": "1482985911",
     "stars": 1,
     "url": "https://github.com/lucker6/ayn-thor-gki"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "Custom Android GKI 6.6 / 6.12 Kernel (OnePlus, Realme, Redmi) | KernelSU/BakaSU + SuSFS v2.4.0 + BBG + ADIOS + Unicode_bypass_Fix | 輕颺定制内核 (适配 ColorOS / OxygenOS / HyperOS)",
+    "forks": 0,
+    "full_name": "ChingYangcloud/ChinyangKernel",
+    "license_id": "GPL-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-23T12:53:39Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:GPL-2.0"
+    ],
+    "score": 0.88338477,
+    "source_id": "1451363097",
+    "stars": 1,
+    "url": "https://github.com/ChingYangcloud/ChinyangKernel"
   },
   {
     "auto_fork_eligible": false,
@@ -2035,6 +2059,29 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "A kernel-assisted shared-library injector for Android. Loads any .so into a target process without ptrace, in-process dlopen, or visible traces in /proc/<pid>/maps. ",
+    "forks": 64,
+    "full_name": "aimardcr/KInjector",
+    "license_id": null,
+    "platform": "github",
+    "pushed_at": "2026-12-23T22:05:19Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernel-module",
+      "recently-active",
+      "community-signal"
+    ],
+    "score": 0.87199256,
+    "source_id": "1254634197",
+    "stars": 215,
+    "url": "https://github.com/aimardcr/KInjector"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": " Generic Kernel with KernelSU/SukiSU/BakaSU/FinaSU + SUSFS Forked From Bernstein94/AnyKernel3_FinaSu_SUSFS",
     "forks": 0,
     "full_name": "DrRoot85/GKI_Android_FinaSU",
@@ -2726,29 +2773,6 @@
     "source_id": "1457773783",
     "stars": 0,
     "url": "https://github.com/CptOddball/GKI_KernelSU_SUSFS-Zero"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "A kernel-assisted shared-library injector for Android. Loads any .so into a target process without ptrace, in-process dlopen, or visible traces in /proc/<pid>/maps. ",
-    "forks": 61,
-    "full_name": "aimardcr/KInjector",
-    "license_id": null,
-    "platform": "github",
-    "pushed_at": "2026-12-13T18:14:57Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernel-module",
-      "recently-active",
-      "community-signal"
-    ],
-    "score": 0.86551136,
-    "source_id": "1254634197",
-    "stars": 203,
-    "url": "https://github.com/aimardcr/KInjector"
   },
   {
     "auto_fork_eligible": true,
@@ -3682,6 +3706,29 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "android-kernel",
+    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
+    "forks": 1,
+    "full_name": "PECABOO/Droidspaces-Xring-O1",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-23T16:38:59Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.85711555,
+    "source_id": "1481643411",
+    "stars": 9,
+    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "networking",
     "description": "A lightweight, clean-room Rust proxy kernel — Clash/Mihomo-compatible, featuring zero-copy mmap GeoData (.fgd), Smart routing, and Wintun TUN.",
     "forks": 0,
@@ -4546,29 +4593,6 @@
   },
   {
     "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "XRING O1 (Mali-G925) Droidspaces stack: GKI 6.18 kABI-safe kernel + Ubuntu 26.04 GPU desktop + 3-arch Wine. Built on Droidspaces-OSS, dijunkernel CI, anland, PanVK — see ACKNOWLEDGEMENTS.md",
-    "forks": 1,
-    "full_name": "PECABOO/Droidspaces-Xring-O1",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-19T09:51:44Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.85547825,
-    "source_id": "1481643411",
-    "stars": 8,
-    "url": "https://github.com/PECABOO/Droidspaces-Xring-O1"
-  },
-  {
-    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "A minimal tool-calling AI agent in Python on the Anthropic SDK, no framework. Spec-first and test-first: file and Python tools with a macOS sandbox, MCP client, retries, per-step cost logs, and an eval script (9/10 on Haiku 5.5 and Sonnet 5.5).",
     "forks": 0,
@@ -4758,28 +4782,5 @@
     "source_id": "1503994058",
     "stars": 0,
     "url": "https://github.com/sujan88/hotel-ai-agent"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "Rust implementation of the Hyperswarm P2P networking stack — wire-compatible with the existing Node.js network. Includes Kademlia DHT, Noise handshakes, UDP hole-punching, and BBR congestion control. Pure Rust, no C dependencies.",
-    "forks": 5,
-    "full_name": "Rightbracket/peeroxide",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-11-22T07:59:58Z",
-    "reasons": [
-      "category:networking",
-      "keyword:bbr",
-      "keyword:network",
-      "keyword:nat",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.85411993,
-    "source_id": "1220627301",
-    "stars": 24,
-    "url": "https://github.com/Rightbracket/peeroxide"
   }
 ]
