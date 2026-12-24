@@ -57,11 +57,17 @@ jobs:
           UPSTREAMRADAR_FORK_PAT: ${{ secrets.UPSTREAMRADAR_FORK_PAT }}
         run: python -m scripts.apply_github_forks
 
+      - name: Update upstream intelligence
+        env:
+          UPSTREAMRADAR_PAT: ${{ github.token }}
+        run: python -m scripts.contribution_feeds discovery
+
       - name: Commit discovery evidence
         shell: bash
         run: |
           set -euo pipefail
           git add -A state discovery reports/discovery
+          if [[ -f feeds/discovery.json ]]; then git add -- feeds/discovery.json; fi
 
           if git diff --cached --quiet; then
             echo "No discovery changes."
