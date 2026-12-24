@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1512000**
-- latest census cursor: **4353823**
+- total census repositories scanned: **1520000**
+- latest census cursor: **4375137**
 - retained candidates: **200**
 - governed fork queue: **61**
 
@@ -9,7 +9,7 @@
 
 ### ai-agents
 
-- **openlit/openlit** — score=0.936, stars=3151; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
+- **openlit/openlit** — score=0.936, stars=3180; category:ai-agents, keyword:agent, keyword:coding-agent, keyword:llm, keyword:llmops
 - **DemonDamon/AgenticX** — score=0.933, stars=238; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:orchestration
 - **wulawulu/learn-claude-code-rs** — score=0.924, stars=144; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **context-labs/whip** — score=0.919, stars=1104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
@@ -31,7 +31,7 @@
 
 ### databases-storage
 
-- **prisma/orm** — score=0.860, stars=47770; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
+- **prisma/orm** — score=0.860, stars=47749; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
 
 ### devops-observability
 
