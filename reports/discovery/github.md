@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1536000**
-- latest census cursor: **4418198**
+- total census repositories scanned: **1544000**
+- latest census cursor: **4440072**
 - retained candidates: **200**
 - governed fork queue: **61**
 
@@ -39,7 +39,7 @@
 
 ### networking
 
-- **HyNetworks/hysteria** — score=0.934, stars=23372; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
+- **HyNetworks/hysteria** — score=0.934, stars=23448; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
 - **yuhaiin/yuhaiin** — score=0.925, stars=170; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 - **MiChongs/WutherCore** — score=0.905, stars=56; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:wireguard
 - **keminar/anyproxy** — score=0.903, stars=33; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
