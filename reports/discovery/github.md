@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1544000**
-- latest census cursor: **4440072**
+- total census repositories scanned: **1552000**
+- latest census cursor: **4461801**
 - retained candidates: **200**
 - governed fork queue: **61**
 
@@ -32,10 +32,6 @@
 ### databases-storage
 
 - **prisma/orm** — score=0.860, stars=47749; category:databases-storage, keyword:database, keyword:postgresql, keyword:postgres, keyword:mysql
-
-### devops-observability
-
-- **coroot/coroot** — score=0.855, stars=8024; category:devops-observability, keyword:observability, keyword:monitoring, keyword:tracing, keyword:metrics
 
 ### networking
 
@@ -72,7 +68,7 @@
 - **ThreeMoonsLab/agents-shipgate** → ai-agents (score=0.913, license=Apache-2.0)
 - **ashishsinha1602/schemagate** → ai-agents (score=0.913, license=Apache-2.0)
 - **mikehasa/agentacct** → ai-agents (score=0.911, license=MIT)
-- **MerkyorLynn/Lynn** → ai-agents (score=0.908, license=Apache-2.0)
+- **MerkyorLynn/Lynn** → ai-agents (score=0.909, license=Apache-2.0)
 - **Spring-bulid/MakoSU** → android-kernel (score=0.907, license=GPL-3.0)
 - **MiChongs/WutherCore** → networking (score=0.905, license=MIT)
 - **keminar/anyproxy** → networking (score=0.903, license=MIT)
