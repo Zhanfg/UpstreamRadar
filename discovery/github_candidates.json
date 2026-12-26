@@ -103,7 +103,7 @@
     "full_name": "Bouteillepleine/NoMount-Suite",
     "license_id": "GPL-3.0",
     "platform": "github",
-    "pushed_at": "2026-12-21T05:27:07Z",
+    "pushed_at": "2026-12-26T12:42:11Z",
     "reasons": [
       "category:android-kernel",
       "keyword:android",
@@ -114,9 +114,9 @@
       "keyword:magisk",
       "recently-active"
     ],
-    "score": 0.92875514,
+    "score": 0.92972864,
     "source_id": "1348859677",
-    "stars": 46,
+    "stars": 51,
     "url": "https://github.com/Bouteillepleine/NoMount-Suite"
   },
   {
@@ -649,6 +649,30 @@
   },
   {
     "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "KernelSU LKM for Android Studio AVDs (x86_64)",
+    "forks": 28,
+    "full_name": "leemikepop/avd-kernelsu-x86_64",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-25T14:19:02Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "license:Apache-2.0",
+      "emerging"
+    ],
+    "score": 0.89387561,
+    "source_id": "1289147962",
+    "stars": 8,
+    "url": "https://github.com/leemikepop/avd-kernelsu-x86_64"
+  },
+  {
+    "auto_fork_eligible": true,
     "category": "networking",
     "description": "Android SOCKS5 TUN tunnel client — routes the device's entire traffic through a remote SOCKS5 server. Native C (epoll) engine + JNI + Kotlin UI, TCP/UDP/DNS/QUIC support, no root required.",
     "forks": 5,
@@ -694,30 +718,6 @@
     "source_id": "1183666171",
     "stars": 22,
     "url": "https://github.com/footprintjs/agentfootprint"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "android-kernel",
-    "description": "KernelSU LKM for Android Studio AVDs (x86_64)",
-    "forks": 27,
-    "full_name": "leemikepop/avd-kernelsu-x86_64",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-07T14:33:27Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernelsu",
-      "keyword:susfs",
-      "recently-active",
-      "license:Apache-2.0",
-      "emerging"
-    ],
-    "score": 0.89305139,
-    "source_id": "1289147962",
-    "stars": 6,
-    "url": "https://github.com/leemikepop/avd-kernelsu-x86_64"
   },
   {
     "auto_fork_eligible": false,
@@ -818,6 +818,30 @@
   {
     "auto_fork_eligible": true,
     "category": "ai-agents",
+    "description": "Security-first agentic harness for LLMs, built for long-horizon research in math, computer science and the domain sciences: tool-using chat plus a ten-pass pipeline that fact-checks and scores its own claims.",
+    "forks": 6,
+    "full_name": "YahyaHammad/Venastine-Research-Harness",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-26T12:17:35Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active",
+      "license:Apache-2.0"
+    ],
+    "score": 0.89007626,
+    "source_id": "1295369149",
+    "stars": 9,
+    "url": "https://github.com/YahyaHammad/Venastine-Research-Harness"
+  },
+  {
+    "auto_fork_eligible": true,
+    "category": "ai-agents",
     "description": "subs is an agent harness for the cloud. It runs an unprivileged agent loop and uses MCP servers for executing tools. Use it locally, remotely and with your team. You can customize everything.",
     "forks": 3,
     "full_name": "substructureai/subs",
@@ -886,30 +910,6 @@
     "source_id": "1242736120",
     "stars": 25,
     "url": "https://github.com/patil-shubham-dev/AgenticOS"
-  },
-  {
-    "auto_fork_eligible": true,
-    "category": "ai-agents",
-    "description": "Security-first agentic harness for LLMs, built for long-horizon research in math, computer science and the domain sciences: tool-using chat plus a ten-pass pipeline that fact-checks and scores its own claims.",
-    "forks": 4,
-    "full_name": "YahyaHammad/Venastine-Research-Harness",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-25T09:21:05Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "keyword:model-context-protocol",
-      "recently-active",
-      "license:Apache-2.0"
-    ],
-    "score": 0.88784141,
-    "source_id": "1295369149",
-    "stars": 9,
-    "url": "https://github.com/YahyaHammad/Venastine-Research-Harness"
   },
   {
     "auto_fork_eligible": false,
@@ -1916,6 +1916,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Rust framework and CLI for building AI agents with tool calling, MCP, and structured output. Use OpenAI, Anthropic, or Ollama. Run the agent loop on an ESP32 with inference on a host.",
+    "forks": 0,
+    "full_name": "Govcraft/acton-ai",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-26T11:37:58Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:inference",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "recently-active"
+    ],
+    "score": 0.87390168,
+    "source_id": "985084961",
+    "stars": 5,
+    "url": "https://github.com/Govcraft/acton-ai"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "An open-source AI coding agent designed to unlock the full potential of LLMs through intelligent context management, adaptive memory, and efficient tool use.",
     "forks": 1,
     "full_name": "yuuichieguchi/MomongaCode",
@@ -1960,30 +1984,6 @@
     "source_id": "1351404407",
     "stars": 0,
     "url": "https://github.com/Alfnnnnyy/GKI_KernelSU_SUSFS"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Rust framework and CLI for building AI agents with tool calling, MCP, and structured output. Use OpenAI, Anthropic, or Ollama. Run the agent loop on an ESP32 with inference on a host.",
-    "forks": 0,
-    "full_name": "Govcraft/acton-ai",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-25T08:54:31Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:inference",
-      "keyword:llm",
-      "keyword:model-context-protocol",
-      "recently-active"
-    ],
-    "score": 0.87361359,
-    "source_id": "985084961",
-    "stars": 5,
-    "url": "https://github.com/Govcraft/acton-ai"
   },
   {
     "auto_fork_eligible": false,
@@ -2223,6 +2223,30 @@
     "source_id": "1494196871",
     "stars": 0,
     "url": "https://github.com/Only7rb-coder/android_kernel_nubia_NX769J_KernelSU-Next_SUSFS"
+  },
+  {
+    "auto_fork_eligible": true,
+    "category": "android-kernel",
+    "description": "Multi-Manager Kernel Builds for All OnePlus Devices (GKI 2.0), Supporting SukiSU-Nova/KernelSU/KernelSU-Next/BakaSU/FinaSU, with SUSFS, KPM, ZRAM and More.",
+    "forks": 4319,
+    "full_name": "Numbersf/Action-Build",
+    "license_id": "NOASSERTION",
+    "platform": "github",
+    "pushed_at": "2026-12-26T05:30:30Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernelsu",
+      "keyword:susfs",
+      "recently-active",
+      "community-signal"
+    ],
+    "score": 0.870752,
+    "source_id": "960198770",
+    "stars": 1451,
+    "url": "https://github.com/Numbersf/Action-Build"
   },
   {
     "auto_fork_eligible": false,
@@ -2465,30 +2489,6 @@
     "url": "https://github.com/kusesad-1122/XinovaSU"
   },
   {
-    "auto_fork_eligible": true,
-    "category": "android-kernel",
-    "description": "Multi-Manager Kernel Builds for All OnePlus Devices (GKI 2.0), Supporting SukiSU-Nova/KernelSU/KernelSU-Next/BakaSU/FinaSU, with SUSFS, KPM, ZRAM and More.",
-    "forks": 4308,
-    "full_name": "Numbersf/Action-Build",
-    "license_id": "NOASSERTION",
-    "platform": "github",
-    "pushed_at": "2026-12-17T00:43:29Z",
-    "reasons": [
-      "category:android-kernel",
-      "keyword:android",
-      "keyword:gki",
-      "keyword:kernel",
-      "keyword:kernelsu",
-      "keyword:susfs",
-      "recently-active",
-      "community-signal"
-    ],
-    "score": 0.8694088,
-    "source_id": "960198770",
-    "stars": 1441,
-    "url": "https://github.com/Numbersf/Action-Build"
-  },
-  {
     "auto_fork_eligible": false,
     "category": "android-kernel",
     "description": "Artic Kernel — miatoll/joyeuse Android 12-17 non-GKI 4.14 kernel, KSU/SUSFS, per-ROM variants",
@@ -2583,6 +2583,30 @@
     "source_id": "1400464105",
     "stars": 1,
     "url": "https://github.com/limetry/limetry"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
+    "description": "Local document search with an agentic LLM loop (SQLite FTS5, no embeddings). Answers cite the page. MCP server, Windows & Linux desktop app.",
+    "forks": 0,
+    "full_name": "cgaeking/rootmind",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-26T12:57:30Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:mcp",
+      "keyword:tool-use",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "keyword:rag",
+      "keyword:embeddings",
+      "recently-active"
+    ],
+    "score": 0.86727387,
+    "source_id": "1414266133",
+    "stars": 2,
+    "url": "https://github.com/cgaeking/rootmind"
   },
   {
     "auto_fork_eligible": false,
@@ -2917,30 +2941,6 @@
     "source_id": "1431664491",
     "stars": 1,
     "url": "https://github.com/cardohso/rail-compliance-agent"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Local document search with an agentic LLM loop (SQLite FTS5, no embeddings). Answers cite the page. MCP server, Windows & Linux desktop app.",
-    "forks": 0,
-    "full_name": "cgaeking/rootmind",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-10-21T23:17:06Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "keyword:model-context-protocol",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.86333601,
-    "source_id": "1414266133",
-    "stars": 1,
-    "url": "https://github.com/cgaeking/rootmind"
   },
   {
     "auto_fork_eligible": false,
@@ -4043,6 +4043,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Agentic RAG in Python: retrieval-augmented generation, a tool-using agent loop, MCP tool integration, and an evaluation suite that gates on quality.",
+    "forks": 0,
+    "full_name": "santosxxdev/agentic-rag-assistant",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-26T10:35:34Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:model-context-protocol",
+      "keyword:rag",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.85639685,
+    "source_id": "1512381790",
+    "stars": 0,
+    "url": "https://github.com/santosxxdev/agentic-rag-assistant"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "A terminal AI coding agent in Rust, shipped as one binary. It runs Claude or local models through a tool-use loop to read, edit and run code, and it asks before risky actions. Supports MCP tools, saved sessions and a headless mode for scripts, and is meant to be the base for multi-agent pipelines.",
     "forks": 0,
     "full_name": "wltu/agent-capy",
@@ -4759,29 +4783,5 @@
     "source_id": "1501796000",
     "stars": 0,
     "url": "https://github.com/arsh-dang/agent-from-scratch"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Provider-neutral TypeScript AI-harness kernel — LLM adapters, tool-use loop, MCP connectors, pluggable agent engines.",
-    "forks": 0,
-    "full_name": "rarebit-one/harness-kernel",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-24T03:18:31Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:tool-use",
-      "keyword:llm",
-      "recently-active",
-      "license:MIT",
-      "emerging"
-    ],
-    "score": 0.85523775,
-    "source_id": "1311787094",
-    "stars": 0,
-    "url": "https://github.com/rarebit-one/harness-kernel"
   }
 ]
