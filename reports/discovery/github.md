@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1616000**
-- latest census cursor: **4636023**
+- total census repositories scanned: **1624000**
+- latest census cursor: **4657087**
 - retained candidates: **200**
 - governed fork queue: **62**
 
@@ -16,7 +16,7 @@
 - **EvannZhongg/Nosis** — score=0.918, stars=206; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:llm
 - **Balanov/uncut** — score=0.917, stars=104; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:coding-agent
 - **saigontechnology/AgentCrew** — score=0.917, stars=228; category:ai-agents, keyword:agent, keyword:mcp, keyword:tool-use, keyword:model-context-protocol
-- **Haozhe-Xing/agent_learning** — score=0.915, stars=858; category:ai-agents, keyword:agent, keyword:mcp, keyword:llm, keyword:rag
+- **Haozhe-Xing/agent_learning** — score=0.915, stars=872; category:ai-agents, keyword:agent, keyword:mcp, keyword:llm, keyword:rag
 
 ### android-kernel
 
@@ -39,8 +39,8 @@
 - **yuhaiin/yuhaiin** — score=0.925, stars=170; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 - **MiChongs/WutherCore** — score=0.905, stars=56; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:wireguard
 - **keminar/anyproxy** — score=0.903, stars=33; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
+- **tokyoxpa3/5G-Proxy-Client** — score=0.897, stars=24; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
 - **hedioum/Hedioum-Pool-Tunnel** — score=0.897, stars=143; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
-- **tokyoxpa3/5G-Proxy-Client** — score=0.894, stars=17; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
 - **blue0x1/rosemary** — score=0.886, stars=17; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:network
 - **v2macapp/noleaker** — score=0.886, stars=40; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 
