@@ -1,0 +1,38 @@
+{
+  "action": {
+    "body": "changed=35\nerrors=0\ncoverage=0.9033\ncontent=0.6814\nfork_queue=62\n",
+    "key": "benchmark:2026-12-27:0",
+    "kind": "benchmark",
+    "priority": 1.0,
+    "reason": "real radar changes available for scheduler-quality measurement",
+    "title": "Activity Matrix benchmark snapshot"
+  },
+  "created_at": "2026-12-27T06:35:45+00:00",
+  "evidence": {
+    "changed_count": 35,
+    "content_opportunities": 8,
+    "content_score": 0.68142979,
+    "coverage_score": 0.90330434,
+    "error_count": 0,
+    "fork_queue_count": 62,
+    "observed_at": "2026-12-27T01:41:47Z",
+    "platform": "github",
+    "top_fields": [
+      "pushed_at",
+      "open_issues",
+      "forks",
+      "stars",
+      "watchers",
+      "size_kb"
+    ],
+    "top_impact": 4.9,
+    "top_name": "vllm-project/vllm",
+    "top_reasons": [
+      "high-content-yield",
+      "security-focus",
+      "uncertainty-exploration",
+      "likely-change",
+      "algorithm-disagreement"
+    ]
+  }
+}
