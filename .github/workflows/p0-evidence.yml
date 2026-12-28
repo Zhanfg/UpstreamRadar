@@ -1,0 +1,51 @@
+name: P0 research evidence
+on:
+  pull_request:
+    paths:
+      - 'scripts/p0_evaluate.py'
+      - 'tests/test_p0_evaluate.py'
+      - 'upstreamradar/**'
+      - 'pyproject.toml'
+      - '.github/workflows/p0-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit and integration regressions
+        run: |
+          set -o pipefail
+          mkdir -p evidence
+          python -m unittest discover -s tests -v 2>&1 | tee evidence/tests.log
+      - name: Paired evaluation and deterministic replay
+        run: |
+          python -m scripts.p0_evaluate --output evidence
+          python -m scripts.p0_evaluate --dataset evidence/dataset.json --output replay
+          cmp evidence/deterministic-results.json replay/deterministic-results.json
+          cmp evidence/dataset.json replay/dataset.json
+      - name: Package and verify clean install
+        run: |
+          python -m pip wheel --no-deps . -w evidence
+          python -m venv /tmp/radar-wheel
+          /tmp/radar-wheel/bin/pip install --no-deps evidence/*.whl
+          (cd /tmp && /tmp/radar-wheel/bin/python -c 'from upstreamradar import SkopraedScheduler, RepositorySignal; assert SkopraedScheduler().schedule([RepositorySignal("smoke","test",1,1)],1).total_cost==1')
+      - name: Build provenance and checksums
+        run: |
+          git rev-parse HEAD > evidence/commit.txt
+          git rev-parse HEAD^{tree} > evidence/tree.txt
+          python --version > evidence/environment.txt
+          uname -sm >> evidence/environment.txt
+          echo "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> evidence/environment.txt
+          (cd evidence && sha256sum dataset.json results.json summary.json deterministic-results.json tests.log commit.txt tree.txt environment.txt *.whl > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p0-research-evidence
+          path: evidence/
+
