@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1664000**
-- latest census cursor: **4769109**
+- total census repositories scanned: **1672000**
+- latest census cursor: **4790216**
 - retained candidates: **200**
 - governed fork queue: **63**
 
