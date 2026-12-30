@@ -1129,6 +1129,30 @@
   {
     "auto_fork_eligible": false,
     "category": "android-kernel",
+    "description": "Rebuild Android kernels, vendor modules, and device trees from donor sources. Compare against stock firmware and prepare split repositories with Kleaf or Kbuild.",
+    "forks": 0,
+    "full_name": "deadman96385/kernel-rebuild-tool",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-30T11:51:45Z",
+    "reasons": [
+      "category:android-kernel",
+      "keyword:android",
+      "keyword:gki",
+      "keyword:kernel",
+      "keyword:kernel-module",
+      "keyword:device-tree",
+      "recently-active",
+      "license:MIT"
+    ],
+    "score": 0.88370005,
+    "source_id": "1514636952",
+    "stars": 1,
+    "url": "https://github.com/deadman96385/kernel-rebuild-tool"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "android-kernel",
     "description": "Custom Android GKI 6.6 / 6.12 Kernel (OnePlus, Realme, Redmi) | KernelSU/BakaSU + SuSFS v2.4.0 + BBG + ADIOS + Unicode_bypass_Fix | 輕颺定制内核 (适配 ColorOS / OxygenOS / HyperOS)",
     "forks": 0,
     "full_name": "ChingYangcloud/ChinyangKernel",
@@ -2394,6 +2418,30 @@
   },
   {
     "auto_fork_eligible": false,
+    "category": "networking",
+    "description": "Android client for Aetheria with an in-process gVisor TUN stack and RFC 7983 WebRTC (STUN/DTLS 1.2/SRTP) transport.",
+    "forks": 1,
+    "full_name": "nxvr443/Aetheria-Client-A",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-27T16:41:35Z",
+    "reasons": [
+      "category:networking",
+      "keyword:proxy",
+      "keyword:tun",
+      "keyword:quic",
+      "keyword:vpn",
+      "recently-active",
+      "license:GPL-3.0",
+      "emerging"
+    ],
+    "score": 0.87033471,
+    "source_id": "1510513428",
+    "stars": 5,
+    "url": "https://github.com/nxvr443/Aetheria-Client-A"
+  },
+  {
+    "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "One bash tool for your LLM agent, backed by a completely fake - simulated, sandboxed Linux machine. For .NET, Python and TypeScript.",
     "forks": 0,
@@ -2559,30 +2607,6 @@
     "source_id": "1390669096",
     "stars": 0,
     "url": "https://github.com/Aut520/GKI_KernelSU_SUSFS"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "networking",
-    "description": "Android client for Aetheria with an in-process gVisor TUN stack and RFC 7983 WebRTC (STUN/DTLS 1.2/SRTP) transport.",
-    "forks": 0,
-    "full_name": "nxvr443/Aetheria-Client-A",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-27T16:41:35Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:vpn",
-      "recently-active",
-      "license:GPL-3.0",
-      "emerging"
-    ],
-    "score": 0.86889162,
-    "source_id": "1510513428",
-    "stars": 5,
-    "url": "https://github.com/nxvr443/Aetheria-Client-A"
   },
   {
     "auto_fork_eligible": false,
@@ -2943,6 +2967,30 @@
     "url": "https://github.com/secureagentics/Adrian"
   },
   {
+    "auto_fork_eligible": true,
+    "category": "networking",
+    "description": "Cross-platform, rule-based proxy core in Rust",
+    "forks": 0,
+    "full_name": "jadrens/calibox-core",
+    "license_id": "GPL-3.0",
+    "platform": "github",
+    "pushed_at": "2026-12-30T18:29:08Z",
+    "reasons": [
+      "category:networking",
+      "keyword:proxy",
+      "keyword:tun",
+      "keyword:quic",
+      "keyword:bbr",
+      "keyword:wireguard",
+      "recently-active",
+      "license:GPL-3.0"
+    ],
+    "score": 0.86406149,
+    "source_id": "1498720213",
+    "stars": 21,
+    "url": "https://github.com/jadrens/calibox-core"
+  },
+  {
     "auto_fork_eligible": false,
     "category": "ai-agents",
     "description": "A modern, plugin-driven TypeScript AI Agent framework. 44 core files, strict TS, zero boilerplate.",
@@ -2965,30 +3013,6 @@
     "source_id": "1299230346",
     "stars": 2,
     "url": "https://github.com/narrastory/mochikit"
-  },
-  {
-    "auto_fork_eligible": true,
-    "category": "networking",
-    "description": "Cross-platform, rule-based proxy core in Rust",
-    "forks": 0,
-    "full_name": "jadrens/calibox-core",
-    "license_id": "GPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-12-29T12:25:57Z",
-    "reasons": [
-      "category:networking",
-      "keyword:proxy",
-      "keyword:tun",
-      "keyword:quic",
-      "keyword:bbr",
-      "keyword:wireguard",
-      "recently-active",
-      "license:GPL-3.0"
-    ],
-    "score": 0.86368742,
-    "source_id": "1498720213",
-    "stars": 20,
-    "url": "https://github.com/jadrens/calibox-core"
   },
   {
     "auto_fork_eligible": false,
@@ -4759,29 +4783,5 @@
     "source_id": "1472980959",
     "stars": 0,
     "url": "https://github.com/budaevb/agent-guardrails-dotnet"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "Safe, auditable tool-using AI agent for access governance: MCP tools, human approval gate, prompt-injection defense, audit log and eval harness.",
-    "forks": 0,
-    "full_name": "ommundada16/Sentinel_Agent_Project",
-    "license_id": "MIT",
-    "platform": "github",
-    "pushed_at": "2026-12-05T10:57:20Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:llm",
-      "keyword:rag",
-      "keyword:ai-agent",
-      "recently-active",
-      "license:MIT"
-    ],
-    "score": 0.85568934,
-    "source_id": "1460223570",
-    "stars": 0,
-    "url": "https://github.com/ommundada16/Sentinel_Agent_Project"
   }
 ]
