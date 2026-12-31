@@ -1,9 +1,9 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1696000**
-- latest census cursor: **4855276**
+- total census repositories scanned: **1704000**
+- latest census cursor: **4877891**
 - retained candidates: **200**
-- governed fork queue: **63**
+- governed fork queue: **64**
 
 ## Top directions
 
@@ -72,6 +72,6 @@
 - **Spring-bulid/MakoSU** → android-kernel (score=0.907, license=GPL-3.0)
 - **MiChongs/WutherCore** → networking (score=0.905, license=MIT)
 - **keminar/anyproxy** → networking (score=0.903, license=MIT)
-- **Agent-One-Lab/AgentFly** → ai-agents (score=0.901, license=Apache-2.0)
+- **cognisrun/intaris** → ai-agents (score=0.901, license=Apache-2.0)
 
 Fork execution is intentionally separated from discovery so namespace, permissions, deduplication, and daily/weekly caps can be enforced safely.
