@@ -1,0 +1,5296 @@
+{
+  "catch_up_multiplier": 2.5,
+  "changed": [
+    "vllm-project/vllm",
+    "pytorch/pytorch",
+    "rust-lang/rust",
+    "openai/openai-agents-python",
+    "openai/openai-python",
+    "tensorflow/tensorflow",
+    "nodejs/node",
+    "MetaCubeX/mihomo",
+    "curl/curl",
+    "vitejs/vite",
+    "pnpm/pnpm",
+    "openssl/openssl",
+    "huggingface/diffusers",
+    "huggingface/transformers",
+    "tailscale/tailscale",
+    "modelcontextprotocol/python-sdk",
+    "kubernetes/kubernetes",
+    "google/osv-scanner",
+    "torvalds/linux",
+    "systemd/systemd",
+    "astral-sh/ruff",
+    "astral-sh/uv",
+    "aquasecurity/trivy",
+    "llvm/llvm-project",
+    "ossf/scorecard",
+    "ggml-org/llama.cpp",
+    "SagerNet/sing-box",
+    "denoland/deno",
+    "microsoft/autogen",
+    "ollama/ollama",
+    "anthropics/anthropic-sdk-python",
+    "python/cpython",
+    "golang/go",
+    "neovim/neovim",
+    "jax-ml/jax"
+  ],
+  "changed_details": [
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "full_name": "ollama/ollama",
+      "semantic_impact": 4.9
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "full_name": "pytorch/pytorch",
+      "semantic_impact": 4.9
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "full_name": "vllm-project/vllm",
+      "semantic_impact": 4.9
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "MetaCubeX/mihomo",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "curl/curl",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "ggml-org/llama.cpp",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "golang/go",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "huggingface/transformers",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "llvm/llvm-project",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "nodejs/node",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "openai/openai-agents-python",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "openai/openai-python",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "python/cpython",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "systemd/systemd",
+      "semantic_impact": 4.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "full_name": "rust-lang/rust",
+      "semantic_impact": 4.3
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "neovim/neovim",
+      "semantic_impact": 3.95
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "pnpm/pnpm",
+      "semantic_impact": 3.95
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "open_issues",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "tensorflow/tensorflow",
+      "semantic_impact": 3.95
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "vitejs/vite",
+      "semantic_impact": 3.55
+    },
+    {
+      "fields": [
+        "pushed_at",
+        "size_kb"
+      ],
+      "full_name": "jax-ml/jax",
+      "semantic_impact": 2.6
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars",
+        "watchers",
+        "size_kb"
+      ],
+      "full_name": "astral-sh/uv",
+      "semantic_impact": 2.5
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars",
+        "size_kb"
+      ],
+      "full_name": "openssl/openssl",
+      "semantic_impact": 2.15
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars"
+      ],
+      "full_name": "astral-sh/ruff",
+      "semantic_impact": 1.95
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars"
+      ],
+      "full_name": "denoland/deno",
+      "semantic_impact": 1.95
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars"
+      ],
+      "full_name": "google/osv-scanner",
+      "semantic_impact": 1.95
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars"
+      ],
+      "full_name": "kubernetes/kubernetes",
+      "semantic_impact": 1.95
+    },
+    {
+      "fields": [
+        "open_issues",
+        "forks",
+        "stars"
+      ],
+      "full_name": "tailscale/tailscale",
+      "semantic_impact": 1.95
+    },
+    {
+      "fields": [
+        "open_issues",
+        "stars"
+      ],
+      "full_name": "aquasecurity/trivy",
+      "semantic_impact": 1.35
+    },
+    {
+      "fields": [
+        "forks",
+        "stars",
+        "watchers"
+      ],
+      "full_name": "microsoft/autogen",
+      "semantic_impact": 1.3
+    },
+    {
+      "fields": [
+        "forks",
+        "stars",
+        "watchers"
+      ],
+      "full_name": "modelcontextprotocol/python-sdk",
+      "semantic_impact": 1.3
+    },
+    {
+      "fields": [
+        "forks",
+        "stars"
+      ],
+      "full_name": "torvalds/linux",
+      "semantic_impact": 0.95
+    },
+    {
+      "fields": [
+        "stars"
+      ],
+      "full_name": "SagerNet/sing-box",
+      "semantic_impact": 0.35
+    },
+    {
+      "fields": [
+        "stars"
+      ],
+      "full_name": "anthropics/anthropic-sdk-python",
+      "semantic_impact": 0.35
+    },
+    {
+      "fields": [
+        "stars"
+      ],
+      "full_name": "huggingface/diffusers",
+      "semantic_impact": 0.35
+    },
+    {
+      "fields": [
+        "stars"
+      ],
+      "full_name": "ossf/scorecard",
+      "semantic_impact": 0.35
+    }
+  ],
+  "content_plan": [
+    {
+      "angle": "Security-relevant upstream movement with elevated change probability",
+      "evidence": [
+        "reliability=1.000",
+        "change-probability=0.833",
+        "structural-novelty=0.751",
+        "content-yield=0.727"
+      ],
+      "name": "openai/openai-agents-python",
+      "priority": 0.6487947151038146,
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "structural-novelty",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Security-relevant upstream movement with elevated change probability",
+      "evidence": [
+        "reliability=1.000",
+        "change-probability=0.851",
+        "content-yield=0.774",
+        "bandit-index=0.683"
+      ],
+      "name": "vllm-project/vllm",
+      "priority": 0.6370236797486428,
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Security-relevant upstream movement with elevated change probability",
+      "evidence": [
+        "reliability=1.000",
+        "change-probability=0.801",
+        "content-yield=0.789",
+        "bandit-index=0.680"
+      ],
+      "name": "openai/openai-python",
+      "priority": 0.6300285983277883,
+      "reasons": [
+        "accelerating",
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change"
+      ]
+    },
+    {
+      "angle": "Exploration candidate where a new observation can reduce scheduler uncertainty",
+      "evidence": [
+        "reliability=1.000",
+        "change-probability=0.851",
+        "structural-novelty=0.752",
+        "content-yield=0.741"
+      ],
+      "name": "rust-lang/rust",
+      "priority": 0.6286834561013233,
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous",
+        "structural-novelty",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Security-relevant upstream movement with elevated change probability",
+      "evidence": [
+        "reliability=1.000",
+        "content-yield=0.813",
+        "change-probability=0.712",
+        "bandit-index=0.687"
+      ],
+      "name": "curl/curl",
+      "priority": 0.6234361590036273,
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "high-surprise",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Exploration candidate where a new observation can reduce scheduler uncertainty",
+      "evidence": [
+        "reliability=1.000",
+        "bayesian-surprise=0.859",
+        "content-yield=0.712",
+        "bandit-index=0.695"
+      ],
+      "name": "pytorch/pytorch",
+      "priority": 0.6197285096957701,
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "high-surprise",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Exploration candidate where a new observation can reduce scheduler uncertainty",
+      "evidence": [
+        "reliability=1.000",
+        "content-yield=0.822",
+        "change-probability=0.712",
+        "bandit-index=0.690"
+      ],
+      "name": "MetaCubeX/mihomo",
+      "priority": 0.5988100003219566,
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "high-surprise",
+        "algorithm-disagreement"
+      ]
+    },
+    {
+      "angle": "Exploration candidate where a new observation can reduce scheduler uncertainty",
+      "evidence": [
+        "reliability=1.000",
+        "change-probability=0.834",
+        "anomaly=0.808",
+        "bandit-index=0.684"
+      ],
+      "name": "huggingface/diffusers",
+      "priority": 0.5935860942431498,
+      "reasons": [
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ]
+    }
+  ],
+  "content_score": 0.67777265,
+  "coverage_score": 0.92126803,
+  "elapsed_since_previous_run_hours": 4.577,
+  "errors": [],
+  "gate_probability": 0.95,
+  "gate_sample": 0.2890990946248909,
+  "local_time": "2026-12-31T11:00:06+08:00",
+  "observed_at": "2026-12-31T03:00:06Z",
+  "scores": [
+    {
+      "anomaly": 0.59423786,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.3138369,
+      "change_probability": 0.85069321,
+      "content_yield": 0.77425861,
+      "cost": 2,
+      "ecosystem": "ai-runtime",
+      "entropy": 0.0,
+      "exploration": 0.39002042,
+      "full_name": "vllm-project/vllm",
+      "graph_influence": 0.26785027,
+      "momentum": 0.50617779,
+      "museum": {
+        "bandit_index": 0.68346964,
+        "change_consensus": 0.15706557,
+        "consensus": 0.2593273,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.55676405,
+        "graph_consensus": 0.26785027,
+        "information_gain": 0.02547432,
+        "robust_activity": 0.66208409,
+        "trace": [
+          [
+            "page-hinkley",
+            0.25412705
+          ],
+          [
+            "cusum",
+            0.60839437
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0211531
+          ],
+          [
+            "wasserstein-1",
+            0.01666667
+          ],
+          [
+            "mmd-rbf",
+            0.04166667
+          ],
+          [
+            "pagerank",
+            0.34379059
+          ],
+          [
+            "hits-hub",
+            0.70710678
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999922
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0751646
+          ],
+          [
+            "huber",
+            0.66208409
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.46883042,
+      "security_focus": 0.88323915,
+      "structural_novelty": 0.15944574,
+      "tail_risk": 0.36073333,
+      "uncertainty": 0.01858212,
+      "utility": 0.48213703
+    },
+    {
+      "anomaly": 0.52816145,
+      "bayesian_surprise": 0.85852437,
+      "change_point": 0.19158634,
+      "change_probability": 0.47622301,
+      "content_yield": 0.7122855,
+      "cost": 3,
+      "ecosystem": "ai",
+      "entropy": 0.0,
+      "exploration": 0.40002845,
+      "full_name": "pytorch/pytorch",
+      "graph_influence": 0.48,
+      "momentum": 0.48445864,
+      "museum": {
+        "bandit_index": 0.69481409,
+        "change_consensus": 0.14865905,
+        "consensus": 0.28469102,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.55320144,
+        "graph_consensus": 0.48,
+        "information_gain": 0.03884021,
+        "robust_activity": 0.60734043,
+        "trace": [
+          [
+            "page-hinkley",
+            0.23108068
+          ],
+          [
+            "cusum",
+            0.57588473
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0211531
+          ],
+          [
+            "wasserstein-1",
+            0.02020833
+          ],
+          [
+            "mmd-rbf",
+            0.08644498
+          ],
+          [
+            "pagerank",
+            1.0
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            1.0
+          ],
+          [
+            "katz",
+            1.0
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            1.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.11111111
+          ],
+          [
+            "huber",
+            0.60734043
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "high-surprise",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.46955346,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.01466667,
+      "tail_risk": 0.35939167,
+      "uncertainty": 0.01888406,
+      "utility": 0.47900921
+    },
+    {
+      "anomaly": 0.69757797,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.31311911,
+      "change_probability": 0.85069321,
+      "content_yield": 0.74149235,
+      "cost": 3,
+      "ecosystem": "language",
+      "entropy": 0.0,
+      "exploration": 0.39179126,
+      "full_name": "rust-lang/rust",
+      "graph_influence": 0.17971892,
+      "momentum": 0.48123523,
+      "museum": {
+        "bandit_index": 0.68551063,
+        "change_consensus": 0.15703414,
+        "consensus": 0.36765863,
+        "dependency_novelty": 1.0,
+        "disagreement": 0.67783976,
+        "graph_consensus": 0.17971892,
+        "information_gain": 0.04955009,
+        "robust_activity": 0.56272959,
+        "trace": [
+          [
+            "page-hinkley",
+            0.25184332
+          ],
+          [
+            "cusum",
+            0.61112604
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0211531
+          ],
+          [
+            "wasserstein-1",
+            0.02666667
+          ],
+          [
+            "mmd-rbf",
+            0.11876087
+          ],
+          [
+            "pagerank",
+            0.3193915
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999977
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.08164966
+          ],
+          [
+            "huber",
+            0.56272959
+          ],
+          [
+            "hampel",
+            0.66666667
+          ],
+          [
+            "minhash",
+            1.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous",
+        "structural-novelty",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.46218873,
+      "security_focus": 0.5,
+      "structural_novelty": 0.75222395,
+      "tail_risk": 0.36073333,
+      "uncertainty": 0.01858212,
+      "utility": 0.47149617
+    },
+    {
+      "anomaly": 0.43065518,
+      "bayesian_surprise": 0.24137661,
+      "change_point": 0.34766434,
+      "change_probability": 0.83327856,
+      "content_yield": 0.72748852,
+      "cost": 1,
+      "ecosystem": "ai-agents",
+      "entropy": 0.14609425,
+      "exploration": 0.39262416,
+      "full_name": "openai/openai-agents-python",
+      "graph_influence": 0.17984544,
+      "momentum": 0.387674,
+      "museum": {
+        "bandit_index": 0.68296376,
+        "change_consensus": 0.20382554,
+        "consensus": 0.37334778,
+        "dependency_novelty": 1.0,
+        "disagreement": 0.65049587,
+        "graph_consensus": 0.17984544,
+        "information_gain": 0.07485494,
+        "robust_activity": 0.51301579,
+        "trace": [
+          [
+            "page-hinkley",
+            0.29968037
+          ],
+          [
+            "cusum",
+            0.94006532
+          ],
+          [
+            "bocpd-beta",
+            0.04510829
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.04021965
+          ],
+          [
+            "wasserstein-1",
+            0.075625
+          ],
+          [
+            "mmd-rbf",
+            0.12885694
+          ],
+          [
+            "pagerank",
+            0.32036486
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99926816
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.07432941
+          ],
+          [
+            "huber",
+            0.51301579
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            1.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "structural-novelty",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.44301143,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.75134552,
+      "tail_risk": 0.38066667,
+      "uncertainty": 0.02624547,
+      "utility": 0.46450648
+    },
+    {
+      "anomaly": 0.42635722,
+      "bayesian_surprise": 0.31733644,
+      "change_point": 0.31825448,
+      "change_probability": 0.80114918,
+      "content_yield": 0.7889414,
+      "cost": 1,
+      "ecosystem": "ai-agents",
+      "entropy": 0.33729007,
+      "exploration": 0.39462483,
+      "full_name": "openai/openai-python",
+      "graph_influence": 0.2238698,
+      "momentum": 0.67207582,
+      "museum": {
+        "bandit_index": 0.6799043,
+        "change_consensus": 0.20574928,
+        "consensus": 0.27473109,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.43437469,
+        "graph_consensus": 0.2238698,
+        "information_gain": 0.25190009,
+        "robust_activity": 0.47880696,
+        "trace": [
+          [
+            "page-hinkley",
+            0.24729608
+          ],
+          [
+            "cusum",
+            0.99943007
+          ],
+          [
+            "bocpd-beta",
+            0.04646754
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0255
+          ],
+          [
+            "jsd",
+            0.21115659
+          ],
+          [
+            "wasserstein-1",
+            0.24729167
+          ],
+          [
+            "mmd-rbf",
+            0.33108964
+          ],
+          [
+            "pagerank",
+            0.56605609
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.69806981
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99060828
+          ],
+          [
+            "bayes-ucb",
+            0.99452618
+          ],
+          [
+            "information-deficit",
+            0.07432941
+          ],
+          [
+            "huber",
+            0.47880696
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "accelerating",
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.43009841,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.00981148,
+      "tail_risk": 0.44123333,
+      "uncertainty": 0.03583526,
+      "utility": 0.45096691
+    },
+    {
+      "anomaly": 0.70573897,
+      "bayesian_surprise": 0.20126493,
+      "change_point": 0.18569309,
+      "change_probability": 0.85013132,
+      "content_yield": 0.73285178,
+      "cost": 3,
+      "ecosystem": "ai",
+      "entropy": 0.0,
+      "exploration": 0.39556738,
+      "full_name": "tensorflow/tensorflow",
+      "graph_influence": 0.11063907,
+      "momentum": 0.50467722,
+      "museum": {
+        "bandit_index": 0.68969344,
+        "change_consensus": 0.19665084,
+        "consensus": 0.24766143,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.5551779,
+        "graph_consensus": 0.11063907,
+        "information_gain": 0.06865474,
+        "robust_activity": 0.64876177,
+        "trace": [
+          [
+            "page-hinkley",
+            0.35385024
+          ],
+          [
+            "cusum",
+            0.79304419
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.04297387
+          ],
+          [
+            "wasserstein-1",
+            0.04604167
+          ],
+          [
+            "mmd-rbf",
+            0.13411571
+          ],
+          [
+            "pagerank",
+            0.28793874
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0949158
+          ],
+          [
+            "huber",
+            0.64876177
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.42608648,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.01252889,
+      "tail_risk": 0.37606667,
+      "uncertainty": 0.01888406,
+      "utility": 0.4346669
+    },
+    {
+      "anomaly": 0.53045635,
+      "bayesian_surprise": 0.20123777,
+      "change_point": 0.31528451,
+      "change_probability": 0.85014276,
+      "content_yield": 0.79797312,
+      "cost": 2,
+      "ecosystem": "runtime",
+      "entropy": 0.0,
+      "exploration": 0.39002069,
+      "full_name": "nodejs/node",
+      "graph_influence": 0.11376844,
+      "momentum": 0.53114051,
+      "museum": {
+        "bandit_index": 0.68333719,
+        "change_consensus": 0.18186571,
+        "consensus": 0.23614117,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.54062436,
+        "graph_consensus": 0.11376844,
+        "information_gain": 0.04478725,
+        "robust_activity": 0.60433307,
+        "trace": [
+          [
+            "page-hinkley",
+            0.26677148
+          ],
+          [
+            "cusum",
+            0.78954849
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.01164481
+          ],
+          [
+            "wasserstein-1",
+            0.03583333
+          ],
+          [
+            "mmd-rbf",
+            0.10592477
+          ],
+          [
+            "pagerank",
+            0.31201396
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999914
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07474351
+          ],
+          [
+            "huber",
+            0.60433307
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.42110093,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.00986614,
+      "tail_risk": 0.41405833,
+      "uncertainty": 0.01887797,
+      "utility": 0.43305285
+    },
+    {
+      "anomaly": 0.56901739,
+      "bayesian_surprise": 0.51316426,
+      "change_point": 0.36367357,
+      "change_probability": 0.71179598,
+      "content_yield": 0.82186037,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.0,
+      "exploration": 0.39586044,
+      "full_name": "MetaCubeX/mihomo",
+      "graph_influence": 0.11180871,
+      "momentum": 0.60908216,
+      "museum": {
+        "bandit_index": 0.68982934,
+        "change_consensus": 0.22842849,
+        "consensus": 0.23399977,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.50225349,
+        "graph_consensus": 0.11180871,
+        "information_gain": 0.05710479,
+        "robust_activity": 0.50926282,
+        "trace": [
+          [
+            "page-hinkley",
+            0.4631119
+          ],
+          [
+            "cusum",
+            0.92777724
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.02105616
+          ],
+          [
+            "wasserstein-1",
+            0.0575
+          ],
+          [
+            "mmd-rbf",
+            0.11303035
+          ],
+          [
+            "pagerank",
+            0.29693714
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.09534626
+          ],
+          [
+            "huber",
+            0.50926282
+          ],
+          [
+            "hampel",
+            0.66666667
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "high-surprise",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.42090557,
+      "security_focus": 0.33749202,
+      "structural_novelty": 0.01258571,
+      "tail_risk": 0.4141,
+      "uncertainty": 0.01923553,
+      "utility": 0.43285195
+    },
+    {
+      "anomaly": 0.431317,
+      "bayesian_surprise": 0.51316426,
+      "change_point": 0.37557782,
+      "change_probability": 0.71179598,
+      "content_yield": 0.81283121,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.0,
+      "exploration": 0.39365198,
+      "full_name": "curl/curl",
+      "graph_influence": 0.11423099,
+      "momentum": 0.52369869,
+      "museum": {
+        "bandit_index": 0.68731311,
+        "change_consensus": 0.21060183,
+        "consensus": 0.23253085,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.50670907,
+        "graph_consensus": 0.11423099,
+        "information_gain": 0.05379081,
+        "robust_activity": 0.52240716,
+        "trace": [
+          [
+            "page-hinkley",
+            0.38881304
+          ],
+          [
+            "cusum",
+            0.86889412
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.05084363
+          ],
+          [
+            "wasserstein-1",
+            0.03979167
+          ],
+          [
+            "mmd-rbf",
+            0.07400258
+          ],
+          [
+            "pagerank",
+            0.31557252
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.08737041
+          ],
+          [
+            "huber",
+            0.52240716
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "high-surprise",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.42055774,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.01153289,
+      "tail_risk": 0.42525833,
+      "uncertainty": 0.01923553,
+      "utility": 0.43249424
+    },
+    {
+      "anomaly": 0.54001727,
+      "bayesian_surprise": 0.19954011,
+      "change_point": 0.37853152,
+      "change_probability": 0.85085781,
+      "content_yield": 0.73729343,
+      "cost": 1,
+      "ecosystem": "developer-tools",
+      "entropy": 0.0,
+      "exploration": 0.39052691,
+      "full_name": "vitejs/vite",
+      "graph_influence": 0.11173305,
+      "momentum": 0.54612198,
+      "museum": {
+        "bandit_index": 0.68409476,
+        "change_consensus": 0.26365106,
+        "consensus": 0.24091367,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.48363385,
+        "graph_consensus": 0.11173305,
+        "information_gain": 0.08692629,
+        "robust_activity": 0.48888889,
+        "trace": [
+          [
+            "page-hinkley",
+            0.6451825
+          ],
+          [
+            "cusum",
+            0.98851255
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00675439
+          ],
+          [
+            "jsd",
+            0.03913521
+          ],
+          [
+            "wasserstein-1",
+            0.10645833
+          ],
+          [
+            "mmd-rbf",
+            0.14154849
+          ],
+          [
+            "pagerank",
+            0.29635502
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999946
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07715167
+          ],
+          [
+            "huber",
+            0.48888889
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41215185,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01018402,
+      "tail_risk": 0.39538333,
+      "uncertainty": 0.01849265,
+      "utility": 0.43214958
+    },
+    {
+      "anomaly": 0.62303135,
+      "bayesian_surprise": 0.19954011,
+      "change_point": 0.23629986,
+      "change_probability": 0.85085781,
+      "content_yield": 0.78984327,
+      "cost": 1,
+      "ecosystem": "developer-tools",
+      "entropy": 0.0,
+      "exploration": 0.39004348,
+      "full_name": "pnpm/pnpm",
+      "graph_influence": 0.11030039,
+      "momentum": 0.51487308,
+      "museum": {
+        "bandit_index": 0.6835367,
+        "change_consensus": 0.17665828,
+        "consensus": 0.22880718,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.53035427,
+        "graph_consensus": 0.11030039,
+        "information_gain": 0.03464845,
+        "robust_activity": 0.56792773,
+        "trace": [
+          [
+            "page-hinkley",
+            0.25844059
+          ],
+          [
+            "cusum",
+            0.75725651
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0
+          ],
+          [
+            "wasserstein-1",
+            0.02020833
+          ],
+          [
+            "mmd-rbf",
+            0.1036512
+          ],
+          [
+            "pagerank",
+            0.28533319
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999922
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07537784
+          ],
+          [
+            "huber",
+            0.56792773
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41052865,
+      "security_focus": 0.5,
+      "structural_novelty": 0.00994987,
+      "tail_risk": 0.34574167,
+      "uncertainty": 0.01849265,
+      "utility": 0.43044763
+    },
+    {
+      "anomaly": 0.58335033,
+      "bayesian_surprise": 0.24200646,
+      "change_point": 0.27257737,
+      "change_probability": 0.83301406,
+      "content_yield": 0.81321386,
+      "cost": 2,
+      "ecosystem": "security",
+      "entropy": 0.14609425,
+      "exploration": 0.39425089,
+      "full_name": "openssl/openssl",
+      "graph_influence": 0.11142973,
+      "momentum": 0.55938708,
+      "museum": {
+        "bandit_index": 0.68458196,
+        "change_consensus": 0.22529865,
+        "consensus": 0.25416386,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.56288727,
+        "graph_consensus": 0.11142973,
+        "information_gain": 0.06565913,
+        "robust_activity": 0.67620626,
+        "trace": [
+          [
+            "page-hinkley",
+            0.42303741
+          ],
+          [
+            "cusum",
+            0.96050179
+          ],
+          [
+            "bocpd-beta",
+            0.04477082
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.02072084
+          ],
+          [
+            "wasserstein-1",
+            0.06166667
+          ],
+          [
+            "mmd-rbf",
+            0.14077177
+          ],
+          [
+            "pagerank",
+            0.29402153
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99950627
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.07930516
+          ],
+          [
+            "huber",
+            0.67620626
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41840029,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01046828,
+      "tail_risk": 0.45524167,
+      "uncertainty": 0.02634254,
+      "utility": 0.43027556
+    },
+    {
+      "anomaly": 0.80775134,
+      "bayesian_surprise": 0.23949989,
+      "change_point": 0.43121657,
+      "change_probability": 0.83406663,
+      "content_yield": 0.50145385,
+      "cost": 2,
+      "ecosystem": "ai",
+      "entropy": 0.14609425,
+      "exploration": 0.39378019,
+      "full_name": "huggingface/diffusers",
+      "graph_influence": 0.33725375,
+      "momentum": 0.3958486,
+      "museum": {
+        "bandit_index": 0.68426477,
+        "change_consensus": 0.24500861,
+        "consensus": 0.337348,
+        "dependency_novelty": 0.515625,
+        "disagreement": 0.35385385,
+        "graph_consensus": 0.33725375,
+        "information_gain": 0.1758496,
+        "robust_activity": 0.2539348,
+        "trace": [
+          [
+            "page-hinkley",
+            0.52871153
+          ],
+          [
+            "cusum",
+            0.98759617
+          ],
+          [
+            "bocpd-beta",
+            0.04477082
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00401401
+          ],
+          [
+            "jsd",
+            0.1424166
+          ],
+          [
+            "wasserstein-1",
+            0.129375
+          ],
+          [
+            "mmd-rbf",
+            0.28797821
+          ],
+          [
+            "pagerank",
+            0.24720578
+          ],
+          [
+            "hits-hub",
+            1.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            1.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99946551
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.07832604
+          ],
+          [
+            "huber",
+            0.2539348
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.515625
+          ]
+        ]
+      },
+      "reasons": [
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41579867,
+      "security_focus": 0.33749202,
+      "structural_novelty": 0.50107304,
+      "tail_risk": 0.30736667,
+      "uncertainty": 0.02595372,
+      "utility": 0.4276001
+    },
+    {
+      "anomaly": 0.37498035,
+      "bayesian_surprise": 0.20126493,
+      "change_point": 0.24294935,
+      "change_probability": 0.85013132,
+      "content_yield": 0.66827634,
+      "cost": 2,
+      "ecosystem": "ai",
+      "entropy": 0.0,
+      "exploration": 0.39055927,
+      "full_name": "huggingface/transformers",
+      "graph_influence": 0.38238629,
+      "momentum": 0.55232768,
+      "museum": {
+        "bandit_index": 0.68395156,
+        "change_consensus": 0.1975646,
+        "consensus": 0.27374337,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.46950281,
+        "graph_consensus": 0.38238629,
+        "information_gain": 0.09824489,
+        "robust_activity": 0.48888889,
+        "trace": [
+          [
+            "page-hinkley",
+            0.2491799
+          ],
+          [
+            "cusum",
+            0.95841434
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0622789
+          ],
+          [
+            "wasserstein-1",
+            0.06666667
+          ],
+          [
+            "mmd-rbf",
+            0.19155668
+          ],
+          [
+            "pagerank",
+            0.36716224
+          ],
+          [
+            "hits-hub",
+            0.70710678
+          ],
+          [
+            "hits-authority",
+            0.41421356
+          ],
+          [
+            "katz",
+            0.69806981
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            1.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999946
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0766965
+          ],
+          [
+            "huber",
+            0.48888889
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41452217,
+      "security_focus": 0.5,
+      "structural_novelty": 0.15962957,
+      "tail_risk": 0.3214,
+      "uncertainty": 0.01888406,
+      "utility": 0.42628737
+    },
+    {
+      "anomaly": 0.5212011,
+      "bayesian_surprise": 0.20284769,
+      "change_point": 0.35661662,
+      "change_probability": 0.8494649,
+      "content_yield": 0.68971385,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.0,
+      "exploration": 0.39149019,
+      "full_name": "tailscale/tailscale",
+      "graph_influence": 0.1126544,
+      "momentum": 0.44858905,
+      "museum": {
+        "bandit_index": 0.68485137,
+        "change_consensus": 0.21407006,
+        "consensus": 0.27753517,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.46918765,
+        "graph_consensus": 0.1126544,
+        "information_gain": 0.34445951,
+        "robust_activity": 0.52048088,
+        "trace": [
+          [
+            "page-hinkley",
+            0.30686277
+          ],
+          [
+            "cusum",
+            0.9971201
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.02298413
+          ],
+          [
+            "jsd",
+            0.39050169
+          ],
+          [
+            "wasserstein-1",
+            0.23416667
+          ],
+          [
+            "mmd-rbf",
+            0.42192377
+          ],
+          [
+            "pagerank",
+            0.30344332
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999969
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07955573
+          ],
+          [
+            "huber",
+            0.52048088
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.41332782,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.01050136,
+      "tail_risk": 0.45726667,
+      "uncertainty": 0.01923553,
+      "utility": 0.42505912
+    },
+    {
+      "anomaly": 0.46862984,
+      "bayesian_surprise": 0.24137661,
+      "change_point": 0.35559342,
+      "change_probability": 0.83327856,
+      "content_yield": 0.63386734,
+      "cost": 1,
+      "ecosystem": "ai-agents",
+      "entropy": 0.14609425,
+      "exploration": 0.39275657,
+      "full_name": "modelcontextprotocol/python-sdk",
+      "graph_influence": 0.1101752,
+      "momentum": 0.48373304,
+      "museum": {
+        "bandit_index": 0.68309908,
+        "change_consensus": 0.25274086,
+        "consensus": 0.28076377,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.45572644,
+        "graph_consensus": 0.1101752,
+        "information_gain": 0.36038977,
+        "robust_activity": 0.48505492,
+        "trace": [
+          [
+            "page-hinkley",
+            0.54852445
+          ],
+          [
+            "cusum",
+            0.99849129
+          ],
+          [
+            "bocpd-beta",
+            0.04510829
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.02732057
+          ],
+          [
+            "jsd",
+            0.41882123
+          ],
+          [
+            "wasserstein-1",
+            0.23229167
+          ],
+          [
+            "mmd-rbf",
+            0.44345291
+          ],
+          [
+            "pagerank",
+            0.28437
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99929117
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.07474351
+          ],
+          [
+            "huber",
+            0.48505492
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.40280227,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.00986614,
+      "tail_risk": 0.367825,
+      "uncertainty": 0.02624547,
+      "utility": 0.42234635
+    },
+    {
+      "anomaly": 0.52193797,
+      "bayesian_surprise": 0.20119653,
+      "change_point": 0.27594394,
+      "change_probability": 0.85016012,
+      "content_yield": 0.60486676,
+      "cost": 3,
+      "ecosystem": "cloud",
+      "entropy": 0.0,
+      "exploration": 0.39074141,
+      "full_name": "kubernetes/kubernetes",
+      "graph_influence": 0.11030039,
+      "momentum": 0.51942227,
+      "museum": {
+        "bandit_index": 0.68416735,
+        "change_consensus": 0.22073638,
+        "consensus": 0.23519848,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.52765374,
+        "graph_consensus": 0.11030039,
+        "information_gain": 0.03250898,
+        "robust_activity": 0.56809927,
+        "trace": [
+          [
+            "page-hinkley",
+            0.40660586
+          ],
+          [
+            "cusum",
+            0.9410756
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.02417077
+          ],
+          [
+            "wasserstein-1",
+            0.03395833
+          ],
+          [
+            "mmd-rbf",
+            0.04373664
+          ],
+          [
+            "pagerank",
+            0.28533314
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999953
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07738232
+          ],
+          [
+            "huber",
+            0.56809927
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.40789678,
+      "security_focus": 0.79396302,
+      "structural_novelty": 0.01021447,
+      "tail_risk": 0.40336667,
+      "uncertainty": 0.01886871,
+      "utility": 0.41611091
+    },
+    {
+      "anomaly": 0.60865081,
+      "bayesian_surprise": 0.24200646,
+      "change_point": 0.30735841,
+      "change_probability": 0.83301406,
+      "content_yield": 0.63842642,
+      "cost": 1,
+      "ecosystem": "security",
+      "entropy": 0.14609425,
+      "exploration": 0.39266175,
+      "full_name": "google/osv-scanner",
+      "graph_influence": 0.10755182,
+      "momentum": 0.5559677,
+      "museum": {
+        "bandit_index": 0.68296376,
+        "change_consensus": 0.22960895,
+        "consensus": 0.24727021,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.44003742,
+        "graph_consensus": 0.10755182,
+        "information_gain": 0.23457215,
+        "robust_activity": 0.4041094,
+        "trace": [
+          [
+            "page-hinkley",
+            0.42081851
+          ],
+          [
+            "cusum",
+            0.98796276
+          ],
+          [
+            "bocpd-beta",
+            0.04510829
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.01298246
+          ],
+          [
+            "jsd",
+            0.20993631
+          ],
+          [
+            "wasserstein-1",
+            0.170625
+          ],
+          [
+            "mmd-rbf",
+            0.35946515
+          ],
+          [
+            "pagerank",
+            0.26418759
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99926816
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.07432941
+          ],
+          [
+            "huber",
+            0.4041094
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.39594724,
+      "security_focus": 0.5,
+      "structural_novelty": 0.00981148,
+      "tail_risk": 0.4608,
+      "uncertainty": 0.02634254,
+      "utility": 0.41515872
+    },
+    {
+      "anomaly": 0.56476987,
+      "bayesian_surprise": 0.20119653,
+      "change_point": 0.12784019,
+      "change_probability": 0.85016012,
+      "content_yield": 0.39250738,
+      "cost": 3,
+      "ecosystem": "kernel",
+      "entropy": 0.0,
+      "exploration": 0.39025021,
+      "full_name": "torvalds/linux",
+      "graph_influence": 0.26367187,
+      "momentum": 0.46779309,
+      "museum": {
+        "bandit_index": 0.68360436,
+        "change_consensus": 0.18296173,
+        "consensus": 0.25885831,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.45393637,
+        "graph_consensus": 0.26367187,
+        "information_gain": 0.13702848,
+        "robust_activity": 0.47577904,
+        "trace": [
+          [
+            "page-hinkley",
+            0.17011752
+          ],
+          [
+            "cusum",
+            0.93857879
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.1093842
+          ],
+          [
+            "wasserstein-1",
+            0.09583333
+          ],
+          [
+            "mmd-rbf",
+            0.23068199
+          ],
+          [
+            "pagerank",
+            0.79658848
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            4e-08
+          ],
+          [
+            "katz",
+            0.83289752
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07559289
+          ],
+          [
+            "huber",
+            0.47577904
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.4060562,
+      "security_focus": 0.88323953,
+      "structural_novelty": 0.00997826,
+      "tail_risk": 0.3714,
+      "uncertainty": 0.01886871,
+      "utility": 0.41423325
+    },
+    {
+      "anomaly": 0.40827881,
+      "bayesian_surprise": 0.20119653,
+      "change_point": 0.28197207,
+      "change_probability": 0.85016012,
+      "content_yield": 0.69050844,
+      "cost": 2,
+      "ecosystem": "linux",
+      "entropy": 0.0,
+      "exploration": 0.39030975,
+      "full_name": "systemd/systemd",
+      "graph_influence": 0.17646131,
+      "momentum": 0.45358276,
+      "museum": {
+        "bandit_index": 0.68367259,
+        "change_consensus": 0.13631068,
+        "consensus": 0.22289458,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.49196518,
+        "graph_consensus": 0.17646131,
+        "information_gain": 0.04320656,
+        "robust_activity": 0.4767617,
+        "trace": [
+          [
+            "page-hinkley",
+            0.17359199
+          ],
+          [
+            "cusum",
+            0.55945822
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0211531
+          ],
+          [
+            "wasserstein-1",
+            0.02395833
+          ],
+          [
+            "mmd-rbf",
+            0.09835271
+          ],
+          [
+            "pagerank",
+            0.29432971
+          ],
+          [
+            "hits-hub",
+            3e-08
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0758098
+          ],
+          [
+            "huber",
+            0.4767617
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.40045824,
+      "security_focus": 0.66250795,
+      "structural_novelty": 0.20752316,
+      "tail_risk": 0.36748333,
+      "uncertainty": 0.01886871,
+      "utility": 0.41182427
+    },
+    {
+      "anomaly": 0.39749749,
+      "bayesian_surprise": 0.19954011,
+      "change_point": 0.32930686,
+      "change_probability": 0.85085781,
+      "content_yield": 0.66136061,
+      "cost": 1,
+      "ecosystem": "developer-tools",
+      "entropy": 0.0,
+      "exploration": 0.39010209,
+      "full_name": "astral-sh/ruff",
+      "graph_influence": 0.10848289,
+      "momentum": 0.49513731,
+      "museum": {
+        "bandit_index": 0.68360436,
+        "change_consensus": 0.19996587,
+        "consensus": 0.26114911,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.45845341,
+        "graph_consensus": 0.10848289,
+        "information_gain": 0.2907819,
+        "robust_activity": 0.47777778,
+        "trace": [
+          [
+            "page-hinkley",
+            0.23640237
+          ],
+          [
+            "cusum",
+            0.98210081
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.01272727
+          ],
+          [
+            "jsd",
+            0.356707
+          ],
+          [
+            "wasserstein-1",
+            0.15916667
+          ],
+          [
+            "mmd-rbf",
+            0.3583394
+          ],
+          [
+            "pagerank",
+            0.27135055
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07559289
+          ],
+          [
+            "huber",
+            0.47777778
+          ],
+          [
+            "hampel",
+            0.55555556
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.38270888,
+      "security_focus": 0.5,
+      "structural_novelty": 0.00997826,
+      "tail_risk": 0.33405,
+      "uncertainty": 0.01849265,
+      "utility": 0.40127803
+    },
+    {
+      "anomaly": 0.3716978,
+      "bayesian_surprise": 0.19954011,
+      "change_point": 0.22346199,
+      "change_probability": 0.85085781,
+      "content_yield": 0.64876714,
+      "cost": 1,
+      "ecosystem": "developer-tools",
+      "entropy": 0.0,
+      "exploration": 0.38998538,
+      "full_name": "astral-sh/uv",
+      "graph_influence": 0.10516956,
+      "momentum": 0.59345329,
+      "museum": {
+        "bandit_index": 0.68346964,
+        "change_consensus": 0.20844738,
+        "consensus": 0.28002733,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.46773232,
+        "graph_consensus": 0.10516956,
+        "information_gain": 0.41220172,
+        "robust_activity": 0.48333333,
+        "trace": [
+          [
+            "page-hinkley",
+            0.26263088
+          ],
+          [
+            "cusum",
+            0.99904853
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.03
+          ],
+          [
+            "jsd",
+            0.50466372
+          ],
+          [
+            "wasserstein-1",
+            0.25625
+          ],
+          [
+            "mmd-rbf",
+            0.48583247
+          ],
+          [
+            "pagerank",
+            0.24586006
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999922
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0751646
+          ],
+          [
+            "huber",
+            0.48333333
+          ],
+          [
+            "hampel",
+            0.66666667
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.37681217,
+      "security_focus": 0.5,
+      "structural_novelty": 0.00992173,
+      "tail_risk": 0.36069167,
+      "uncertainty": 0.01849265,
+      "utility": 0.39509521
+    },
+    {
+      "anomaly": 0.41102879,
+      "bayesian_surprise": 0.20376504,
+      "change_point": 0.25478738,
+      "change_probability": 0.84907875,
+      "content_yield": 0.74984088,
+      "cost": 2,
+      "ecosystem": "security",
+      "entropy": 0.0,
+      "exploration": 0.39109988,
+      "full_name": "aquasecurity/trivy",
+      "graph_influence": 0.10812674,
+      "momentum": 0.48495152,
+      "museum": {
+        "bandit_index": 0.68431447,
+        "change_consensus": 0.24219829,
+        "consensus": 0.23665307,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.53256752,
+        "graph_consensus": 0.10812674,
+        "information_gain": 0.02055106,
+        "robust_activity": 0.57281311,
+        "trace": [
+          [
+            "page-hinkley",
+            0.52751503
+          ],
+          [
+            "cusum",
+            0.96622384
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0
+          ],
+          [
+            "wasserstein-1",
+            0.02354167
+          ],
+          [
+            "mmd-rbf",
+            0.04860404
+          ],
+          [
+            "pagerank",
+            0.26861059
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999953
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07784989
+          ],
+          [
+            "huber",
+            0.57281311
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.38250163,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01027619,
+      "tail_risk": 0.453325,
+      "uncertainty": 0.01943602,
+      "utility": 0.39335801
+    },
+    {
+      "anomaly": 0.47816515,
+      "bayesian_surprise": 0.20119653,
+      "change_point": 0.08582008,
+      "change_probability": 0.85016012,
+      "content_yield": 0.68367738,
+      "cost": 3,
+      "ecosystem": "toolchain",
+      "entropy": 0.0,
+      "exploration": 0.39086977,
+      "full_name": "llvm/llvm-project",
+      "graph_influence": 0.21671799,
+      "momentum": 0.50203896,
+      "museum": {
+        "bandit_index": 0.68431447,
+        "change_consensus": 0.12879552,
+        "consensus": 0.22604219,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.49426066,
+        "graph_consensus": 0.21671799,
+        "information_gain": 0.03118235,
+        "robust_activity": 0.47777778,
+        "trace": [
+          [
+            "page-hinkley",
+            0.10774204
+          ],
+          [
+            "cusum",
+            0.58769833
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0211531
+          ],
+          [
+            "wasserstein-1",
+            0.01916667
+          ],
+          [
+            "mmd-rbf",
+            0.05964373
+          ],
+          [
+            "pagerank",
+            0.5096988
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.69806981
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.5
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999953
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07784989
+          ],
+          [
+            "huber",
+            0.47777778
+          ],
+          [
+            "hampel",
+            0.55555556
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.38507934,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01027619,
+      "tail_risk": 0.35939167,
+      "uncertainty": 0.01886871,
+      "utility": 0.39283397
+    },
+    {
+      "anomaly": 0.68643945,
+      "bayesian_surprise": 0.42719568,
+      "change_point": 0.38743683,
+      "change_probability": 0.75269061,
+      "content_yield": 0.68893851,
+      "cost": 1,
+      "ecosystem": "security",
+      "entropy": 0.54356444,
+      "exploration": 0.39364192,
+      "full_name": "ossf/scorecard",
+      "graph_influence": 0.10534955,
+      "momentum": 0.41073998,
+      "museum": {
+        "bandit_index": 0.67079548,
+        "change_consensus": 0.24794674,
+        "consensus": 0.21542959,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.44327775,
+        "graph_consensus": 0.10534955,
+        "information_gain": 0.08526746,
+        "robust_activity": 0.33710254,
+        "trace": [
+          [
+            "page-hinkley",
+            0.57284907
+          ],
+          [
+            "cusum",
+            0.93184699
+          ],
+          [
+            "bocpd-beta",
+            0.04806314
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00666667
+          ],
+          [
+            "jsd",
+            0.0538716
+          ],
+          [
+            "wasserstein-1",
+            0.05625
+          ],
+          [
+            "mmd-rbf",
+            0.16766741
+          ],
+          [
+            "pagerank",
+            0.24724482
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.96621128
+          ],
+          [
+            "bayes-ucb",
+            0.97615668
+          ],
+          [
+            "information-deficit",
+            0.07559289
+          ],
+          [
+            "huber",
+            0.33710254
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.36733706,
+      "security_focus": 0.5,
+      "structural_novelty": 0.00997826,
+      "tail_risk": 0.40080833,
+      "uncertainty": 0.04569165,
+      "utility": 0.38516036
+    },
+    {
+      "anomaly": 0.54548009,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.26455625,
+      "change_probability": 0.85069321,
+      "content_yield": 0.7425642,
+      "cost": 2,
+      "ecosystem": "ai-runtime",
+      "entropy": 0.0,
+      "exploration": 0.39019654,
+      "full_name": "ggml-org/llama.cpp",
+      "graph_influence": 0.10679308,
+      "momentum": 0.50407657,
+      "museum": {
+        "bandit_index": 0.68367259,
+        "change_consensus": 0.13144737,
+        "consensus": 0.21323081,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.51593239,
+        "graph_consensus": 0.10679308,
+        "information_gain": 0.03073192,
+        "robust_activity": 0.50754633,
+        "trace": [
+          [
+            "page-hinkley",
+            0.12014662
+          ],
+          [
+            "cusum",
+            0.59118805
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.02116732
+          ],
+          [
+            "wasserstein-1",
+            0.01895833
+          ],
+          [
+            "mmd-rbf",
+            0.05821284
+          ],
+          [
+            "pagerank",
+            0.25835032
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0758098
+          ],
+          [
+            "huber",
+            0.50754633
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.37320527,
+      "security_focus": 0.33749232,
+      "structural_novelty": 0.01000689,
+      "tail_risk": 0.33539167,
+      "uncertainty": 0.01858212,
+      "utility": 0.38379779
+    },
+    {
+      "anomaly": 0.58522105,
+      "bayesian_surprise": 0.20284769,
+      "change_point": 0.26586427,
+      "change_probability": 0.8494649,
+      "content_yield": 0.65549146,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.0,
+      "exploration": 0.39356021,
+      "full_name": "SagerNet/sing-box",
+      "graph_influence": 0.10599716,
+      "momentum": 0.37863906,
+      "museum": {
+        "bandit_index": 0.68720858,
+        "change_consensus": 0.20902598,
+        "consensus": 0.23287443,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.47755429,
+        "graph_consensus": 0.10599716,
+        "information_gain": 0.10883823,
+        "robust_activity": 0.46704973,
+        "trace": [
+          [
+            "page-hinkley",
+            0.3056645
+          ],
+          [
+            "cusum",
+            0.97010309
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.008775
+          ],
+          [
+            "jsd",
+            0.05800351
+          ],
+          [
+            "wasserstein-1",
+            0.12666667
+          ],
+          [
+            "mmd-rbf",
+            0.17134829
+          ],
+          [
+            "pagerank",
+            0.25222707
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.08703883
+          ],
+          [
+            "huber",
+            0.46704973
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.3704343,
+      "security_focus": 0.33749202,
+      "structural_novelty": 0.01148913,
+      "tail_risk": 0.49900833,
+      "uncertainty": 0.01923553,
+      "utility": 0.38094818
+    },
+    {
+      "anomaly": 0.54665027,
+      "bayesian_surprise": 0.23947266,
+      "change_point": 0.46071237,
+      "change_probability": 0.83407807,
+      "content_yield": 0.64754442,
+      "cost": 2,
+      "ecosystem": "runtime",
+      "entropy": 0.14609425,
+      "exploration": 0.39298025,
+      "full_name": "denoland/deno",
+      "graph_influence": 0.10759651,
+      "momentum": 0.44917452,
+      "museum": {
+        "bandit_index": 0.68344692,
+        "change_consensus": 0.25578865,
+        "consensus": 0.21566182,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.46272178,
+        "graph_consensus": 0.10759651,
+        "information_gain": 0.05167437,
+        "robust_activity": 0.35711605,
+        "trace": [
+          [
+            "page-hinkley",
+            0.61792769
+          ],
+          [
+            "cusum",
+            0.95697612
+          ],
+          [
+            "bocpd-beta",
+            0.04510829
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.03189911
+          ],
+          [
+            "wasserstein-1",
+            0.05666667
+          ],
+          [
+            "mmd-rbf",
+            0.07699244
+          ],
+          [
+            "pagerank",
+            0.26453136
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99934745
+          ],
+          [
+            "bayes-ucb",
+            0.9996334
+          ],
+          [
+            "information-deficit",
+            0.0758098
+          ],
+          [
+            "huber",
+            0.35711605
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "regime-shift",
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.36858624,
+      "security_focus": 0.44402801,
+      "structural_novelty": 0.01000689,
+      "tail_risk": 0.30955833,
+      "uncertainty": 0.02594946,
+      "utility": 0.37904766
+    },
+    {
+      "anomaly": 0.60276821,
+      "bayesian_surprise": 0.31733644,
+      "change_point": 0.05568773,
+      "change_probability": 0.80114918,
+      "content_yield": 0.5088325,
+      "cost": 2,
+      "ecosystem": "ai-agents",
+      "entropy": 0.33729007,
+      "exploration": 0.39604505,
+      "full_name": "microsoft/autogen",
+      "graph_influence": 0.10080785,
+      "momentum": 0.51448085,
+      "museum": {
+        "bandit_index": 0.68126661,
+        "change_consensus": 0.08564124,
+        "consensus": 0.19395978,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.48978469,
+        "graph_consensus": 0.10080785,
+        "information_gain": 0.0433961,
+        "robust_activity": 0.40766713,
+        "trace": [
+          [
+            "page-hinkley",
+            0.06704011
+          ],
+          [
+            "cusum",
+            0.35079062
+          ],
+          [
+            "bocpd-beta",
+            0.04618542
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0
+          ],
+          [
+            "wasserstein-1",
+            0.01666667
+          ],
+          [
+            "mmd-rbf",
+            0.13977283
+          ],
+          [
+            "pagerank",
+            0.21230412
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99176175
+          ],
+          [
+            "bayes-ucb",
+            0.99452618
+          ],
+          [
+            "information-deficit",
+            0.07784989
+          ],
+          [
+            "huber",
+            0.40766713
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.36483356,
+      "security_focus": 0.33749202,
+      "structural_novelty": 0.01027619,
+      "tail_risk": 0.278925,
+      "uncertainty": 0.03583526,
+      "utility": 0.37518847
+    },
+    {
+      "anomaly": 0.54987213,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.14427221,
+      "change_probability": 0.85069321,
+      "content_yield": 0.73938069,
+      "cost": 2,
+      "ecosystem": "ai-runtime",
+      "entropy": 0.0,
+      "exploration": 0.39037729,
+      "full_name": "ollama/ollama",
+      "graph_influence": 0.10305746,
+      "momentum": 0.5102137,
+      "museum": {
+        "bandit_index": 0.68388088,
+        "change_consensus": 0.17986079,
+        "consensus": 0.22667118,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.51086782,
+        "graph_consensus": 0.10305746,
+        "information_gain": 0.05588107,
+        "robust_activity": 0.5273995,
+        "trace": [
+          [
+            "page-hinkley",
+            0.23488118
+          ],
+          [
+            "cusum",
+            0.81745344
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.02222425
+          ],
+          [
+            "wasserstein-1",
+            0.05104167
+          ],
+          [
+            "mmd-rbf",
+            0.1137681
+          ],
+          [
+            "pagerank",
+            0.229611
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999938
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.07647191
+          ],
+          [
+            "huber",
+            0.5273995
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.36406283,
+      "security_focus": 0.33749232,
+      "structural_novelty": 0.01009429,
+      "tail_risk": 0.38139167,
+      "uncertainty": 0.01858212,
+      "utility": 0.37439587
+    },
+    {
+      "anomaly": 0.70532843,
+      "bayesian_surprise": 0.05624295,
+      "change_point": 0.27448883,
+      "change_probability": 0.81721387,
+      "content_yield": 0.63279192,
+      "cost": 1,
+      "ecosystem": "ai-agents",
+      "entropy": 0.24988229,
+      "exploration": 0.39435371,
+      "full_name": "anthropics/anthropic-sdk-python",
+      "graph_influence": 0.10245946,
+      "momentum": 0.50544576,
+      "museum": {
+        "bandit_index": 0.68216821,
+        "change_consensus": 0.23529013,
+        "consensus": 0.23349979,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.4466133,
+        "graph_consensus": 0.10245946,
+        "information_gain": 0.15732559,
+        "robust_activity": 0.39195312,
+        "trace": [
+          [
+            "page-hinkley",
+            0.47246343
+          ],
+          [
+            "cusum",
+            0.97080477
+          ],
+          [
+            "bocpd-beta",
+            0.04648142
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00620192
+          ],
+          [
+            "jsd",
+            0.13792538
+          ],
+          [
+            "wasserstein-1",
+            0.156875
+          ],
+          [
+            "mmd-rbf",
+            0.19047428
+          ],
+          [
+            "pagerank",
+            0.22501042
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99622929
+          ],
+          [
+            "bayes-ucb",
+            0.99791119
+          ],
+          [
+            "information-deficit",
+            0.0751646
+          ],
+          [
+            "huber",
+            0.39195312
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.35635554,
+      "security_focus": 0.66250798,
+      "structural_novelty": 0.00992173,
+      "tail_risk": 0.327,
+      "uncertainty": 0.03150762,
+      "utility": 0.37364602
+    },
+    {
+      "anomaly": 0.80191484,
+      "bayesian_surprise": 0.02043484,
+      "change_point": 0.12939914,
+      "change_probability": 0.70488268,
+      "content_yield": 0.56980823,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.69621226,
+      "exploration": 0.3888833,
+      "full_name": "WireGuard/wireguard-go",
+      "graph_influence": 0.10263457,
+      "momentum": 0.52308224,
+      "museum": {
+        "bandit_index": 0.65620092,
+        "change_consensus": 0.08083288,
+        "consensus": 0.18032963,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.45306124,
+        "graph_consensus": 0.10263457,
+        "information_gain": 0.0533661,
+        "robust_activity": 0.320945,
+        "trace": [
+          [
+            "page-hinkley",
+            0.02761163
+          ],
+          [
+            "cusum",
+            0.34311742
+          ],
+          [
+            "bocpd-beta",
+            0.06643506
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0
+          ],
+          [
+            "wasserstein-1",
+            0.02229167
+          ],
+          [
+            "mmd-rbf",
+            0.17069493
+          ],
+          [
+            "pagerank",
+            0.22635763
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            0.98104162
+          ],
+          [
+            "kl-ucb",
+            0.93565433
+          ],
+          [
+            "bayes-ucb",
+            0.94899234
+          ],
+          [
+            "information-deficit",
+            0.07808688
+          ],
+          [
+            "huber",
+            0.320945
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "security-focus",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.362819,
+      "security_focus": 0.88323957,
+      "structural_novelty": 0.01030747,
+      "tail_risk": 0.26353333,
+      "uncertainty": 0.05262419,
+      "utility": 0.37311674
+    },
+    {
+      "anomaly": 0.44645071,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.04809507,
+      "change_probability": 0.85069321,
+      "content_yield": 0.67650676,
+      "cost": 2,
+      "ecosystem": "language",
+      "entropy": 0.0,
+      "exploration": 0.39019654,
+      "full_name": "python/cpython",
+      "graph_influence": 0.10310698,
+      "momentum": 0.49972519,
+      "museum": {
+        "bandit_index": 0.68367259,
+        "change_consensus": 0.10021549,
+        "consensus": 0.20984771,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.53393584,
+        "graph_consensus": 0.10310698,
+        "information_gain": 0.02173572,
+        "robust_activity": 0.53541498,
+        "trace": [
+          [
+            "page-hinkley",
+            0.0198782
+          ],
+          [
+            "cusum",
+            0.49879997
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.0
+          ],
+          [
+            "wasserstein-1",
+            0.00895833
+          ],
+          [
+            "mmd-rbf",
+            0.06867439
+          ],
+          [
+            "pagerank",
+            0.22999199
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0758098
+          ],
+          [
+            "huber",
+            0.53541498
+          ],
+          [
+            "hampel",
+            1.0
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.36252194,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01000689,
+      "tail_risk": 0.3454,
+      "uncertainty": 0.01858212,
+      "utility": 0.37281124
+    },
+    {
+      "anomaly": 0.54784568,
+      "bayesian_surprise": 0.19993084,
+      "change_point": 0.3626011,
+      "change_probability": 0.85069321,
+      "content_yield": 0.30013703,
+      "cost": 2,
+      "ecosystem": "language",
+      "entropy": 0.0,
+      "exploration": 0.39019654,
+      "full_name": "golang/go",
+      "graph_influence": 0.10238794,
+      "momentum": 0.58123419,
+      "museum": {
+        "bandit_index": 0.68367259,
+        "change_consensus": 0.20750982,
+        "consensus": 0.22210563,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.46144365,
+        "graph_consensus": 0.10238794,
+        "information_gain": 0.10215372,
+        "robust_activity": 0.40287417,
+        "trace": [
+          [
+            "page-hinkley",
+            0.34683062
+          ],
+          [
+            "cusum",
+            0.90420071
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.0
+          ],
+          [
+            "jsd",
+            0.05166099
+          ],
+          [
+            "wasserstein-1",
+            0.08541667
+          ],
+          [
+            "mmd-rbf",
+            0.20255328
+          ],
+          [
+            "pagerank",
+            0.22446018
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.9999993
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.0758098
+          ],
+          [
+            "huber",
+            0.40287417
+          ],
+          [
+            "hampel",
+            0.88888889
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.35624143,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01000689,
+      "tail_risk": 0.341375,
+      "uncertainty": 0.01858212,
+      "utility": 0.36635247
+    },
+    {
+      "anomaly": 0.64577452,
+      "bayesian_surprise": 0.19954011,
+      "change_point": 0.28155549,
+      "change_probability": 0.85085781,
+      "content_yield": 0.76931406,
+      "cost": 2,
+      "ecosystem": "developer-tools",
+      "entropy": 0.0,
+      "exploration": 0.3933138,
+      "full_name": "neovim/neovim",
+      "graph_influence": 0.10175983,
+      "momentum": 0.48747223,
+      "museum": {
+        "bandit_index": 0.68731311,
+        "change_consensus": 0.17922681,
+        "consensus": 0.22224546,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.49070619,
+        "graph_consensus": 0.10175983,
+        "information_gain": 0.07215053,
+        "robust_activity": 0.47102856,
+        "trace": [
+          [
+            "page-hinkley",
+            0.19345856
+          ],
+          [
+            "cusum",
+            0.8653397
+          ],
+          [
+            "bocpd-beta",
+            0.04416326
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00388889
+          ],
+          [
+            "jsd",
+            0.03690968
+          ],
+          [
+            "wasserstein-1",
+            0.05583333
+          ],
+          [
+            "mmd-rbf",
+            0.14590965
+          ],
+          [
+            "pagerank",
+            0.219628
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99999992
+          ],
+          [
+            "bayes-ucb",
+            0.99999681
+          ],
+          [
+            "information-deficit",
+            0.08737041
+          ],
+          [
+            "huber",
+            0.47102856
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "algorithm-disagreement"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.34383869,
+      "security_focus": 0.01798621,
+      "structural_novelty": 0.01153289,
+      "tail_risk": 0.31273333,
+      "uncertainty": 0.01849265,
+      "utility": 0.35359772
+    },
+    {
+      "anomaly": 0.70625032,
+      "bayesian_surprise": 0.13811325,
+      "change_point": 0.30691844,
+      "change_probability": 0.76914145,
+      "content_yield": 0.71247126,
+      "cost": 2,
+      "ecosystem": "network",
+      "entropy": 0.48206615,
+      "exploration": 0.41041084,
+      "full_name": "haproxy/haproxy",
+      "graph_influence": 0.10124546,
+      "momentum": 0.58921149,
+      "museum": {
+        "bandit_index": 0.68895056,
+        "change_consensus": 0.19116529,
+        "consensus": 0.21418066,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.4481233,
+        "graph_consensus": 0.10124546,
+        "information_gain": 0.12879991,
+        "robust_activity": 0.32978876,
+        "trace": [
+          [
+            "page-hinkley",
+            0.17335822
+          ],
+          [
+            "cusum",
+            0.96803936
+          ],
+          [
+            "bocpd-beta",
+            0.04934621
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.02372685
+          ],
+          [
+            "jsd",
+            0.08429532
+          ],
+          [
+            "wasserstein-1",
+            0.10020833
+          ],
+          [
+            "mmd-rbf",
+            0.23464225
+          ],
+          [
+            "pagerank",
+            0.21567078
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99125661
+          ],
+          [
+            "bayes-ucb",
+            0.98344675
+          ],
+          [
+            "information-deficit",
+            0.11043153
+          ],
+          [
+            "huber",
+            0.32978876
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.34379544,
+      "security_focus": 0.33749202,
+      "structural_novelty": 0.01457696,
+      "tail_risk": 0.369825,
+      "uncertainty": 0.04275107,
+      "utility": 0.35355324
+    },
+    {
+      "anomaly": 0.68312201,
+      "bayesian_surprise": 0.07979028,
+      "change_point": 0.21842604,
+      "change_probability": 0.80193725,
+      "content_yield": 0.62020723,
+      "cost": 2,
+      "ecosystem": "ai",
+      "entropy": 0.33729007,
+      "exploration": 0.39532322,
+      "full_name": "jax-ml/jax",
+      "graph_influence": 0.09894292,
+      "momentum": 0.56858704,
+      "museum": {
+        "bandit_index": 0.68065031,
+        "change_consensus": 0.21237746,
+        "consensus": 0.21559299,
+        "dependency_novelty": 0.0,
+        "disagreement": 0.44698715,
+        "graph_consensus": 0.09894292,
+        "information_gain": 0.11229796,
+        "robust_activity": 0.34473381,
+        "trace": [
+          [
+            "page-hinkley",
+            0.3163777
+          ],
+          [
+            "cusum",
+            0.99029389
+          ],
+          [
+            "bocpd-beta",
+            0.04778678
+          ],
+          [
+            "adwin",
+            0.0
+          ],
+          [
+            "theil-sen",
+            0.00321882
+          ],
+          [
+            "jsd",
+            0.07878495
+          ],
+          [
+            "wasserstein-1",
+            0.09520833
+          ],
+          [
+            "mmd-rbf",
+            0.18611051
+          ],
+          [
+            "pagerank",
+            0.19795659
+          ],
+          [
+            "hits-hub",
+            0.0
+          ],
+          [
+            "hits-authority",
+            0.0
+          ],
+          [
+            "katz",
+            0.5632421
+          ],
+          [
+            "brandes",
+            0.0
+          ],
+          [
+            "k-core",
+            0.0
+          ],
+          [
+            "tarjan-cycle",
+            0.0
+          ],
+          [
+            "ucb-v",
+            1.0
+          ],
+          [
+            "kl-ucb",
+            0.99125174
+          ],
+          [
+            "bayes-ucb",
+            0.99452618
+          ],
+          [
+            "information-deficit",
+            0.07624929
+          ],
+          [
+            "huber",
+            0.34473381
+          ],
+          [
+            "hampel",
+            0.77777778
+          ],
+          [
+            "minhash",
+            0.0
+          ]
+        ]
+      },
+      "reasons": [
+        "high-content-yield",
+        "uncertainty-exploration",
+        "likely-change",
+        "anomalous"
+      ],
+      "reliability": 1.0,
+      "risk_adjusted_utility": 0.3374549,
+      "security_focus": 0.5,
+      "structural_novelty": 0.01006491,
+      "tail_risk": 0.32063333,
+      "uncertainty": 0.0356393,
+      "utility": 0.34703274
+    }
+  ],
+  "selected": [
+    "vllm-project/vllm",
+    "pytorch/pytorch",
+    "rust-lang/rust",
+    "openai/openai-agents-python",
+    "openai/openai-python",
+    "tensorflow/tensorflow",
+    "nodejs/node",
+    "MetaCubeX/mihomo",
+    "curl/curl",
+    "vitejs/vite",
+    "pnpm/pnpm",
+    "openssl/openssl",
+    "huggingface/diffusers",
+    "huggingface/transformers",
+    "tailscale/tailscale",
+    "modelcontextprotocol/python-sdk",
+    "kubernetes/kubernetes",
+    "google/osv-scanner",
+    "torvalds/linux",
+    "systemd/systemd",
+    "astral-sh/ruff",
+    "astral-sh/uv",
+    "aquasecurity/trivy",
+    "llvm/llvm-project",
+    "ossf/scorecard",
+    "ggml-org/llama.cpp",
+    "SagerNet/sing-box",
+    "denoland/deno",
+    "microsoft/autogen",
+    "ollama/ollama",
+    "anthropics/anthropic-sdk-python",
+    "WireGuard/wireguard-go",
+    "python/cpython",
+    "golang/go",
+    "neovim/neovim",
+    "haproxy/haproxy",
+    "jax-ml/jax"
+  ],
+  "unchanged": [
+    "WireGuard/wireguard-go",
+    "haproxy/haproxy"
+  ]
+}
