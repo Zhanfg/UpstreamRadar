@@ -1344,6 +1344,29 @@
   {
     "auto_fork_eligible": true,
     "category": "ai-agents",
+    "description": "Open-source, self-hosted observability and diagnostics for AI agents. Trace sessions, model usage, and memory with OpenTelemetry.",
+    "forks": 35,
+    "full_name": "antgroup/ai-vision",
+    "license_id": "Apache-2.0",
+    "platform": "github",
+    "pushed_at": "2026-12-31T06:45:00Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:llm",
+      "keyword:llmops",
+      "recently-active",
+      "license:Apache-2.0",
+      "community-signal"
+    ],
+    "score": 0.87964772,
+    "source_id": "1456216979",
+    "stars": 120,
+    "url": "https://github.com/antgroup/ai-vision"
+  },
+  {
+    "auto_fork_eligible": true,
+    "category": "ai-agents",
     "description": "Small wording changes in MCP tool descriptions can reorder LLM agent leaderboards. Pre-registered study on IBM AssetOpsBench: 10 models, 38,304 tool-selection decisions, open data and code.",
     "forks": 0,
     "full_name": "Mukkandi-Sridhar/SemanticDrift",
@@ -1483,29 +1506,6 @@
     "source_id": "1505355318",
     "stars": 336,
     "url": "https://github.com/hammerfen/supabase-postgres-kit"
-  },
-  {
-    "auto_fork_eligible": true,
-    "category": "ai-agents",
-    "description": "Open-source, self-hosted observability and diagnostics for AI agents. Trace sessions, model usage, and memory with OpenTelemetry.",
-    "forks": 31,
-    "full_name": "antgroup/ai-vision",
-    "license_id": "Apache-2.0",
-    "platform": "github",
-    "pushed_at": "2026-12-29T14:53:30Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:llm",
-      "keyword:llmops",
-      "recently-active",
-      "license:Apache-2.0",
-      "community-signal"
-    ],
-    "score": 0.87791865,
-    "source_id": "1456216979",
-    "stars": 111,
-    "url": "https://github.com/antgroup/ai-vision"
   },
   {
     "auto_fork_eligible": false,
@@ -3877,11 +3877,11 @@
     "auto_fork_eligible": false,
     "category": "databases-storage",
     "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
-    "forks": 2623,
+    "forks": 2621,
     "full_name": "prisma/orm",
     "license_id": "Apache-2.0",
     "platform": "github",
-    "pushed_at": "2026-12-26T18:52:23Z",
+    "pushed_at": "2026-12-31T09:25:59Z",
     "reasons": [
       "category:databases-storage",
       "keyword:database",
@@ -3892,9 +3892,9 @@
       "recently-active",
       "license:Apache-2.0"
     ],
-    "score": 0.85999939,
+    "score": 0.85999993,
     "source_id": "192925833",
-    "stars": 47764,
+    "stars": 47777,
     "url": "https://github.com/prisma/orm"
   },
   {
@@ -4402,6 +4402,30 @@
   {
     "auto_fork_eligible": false,
     "category": "ai-agents",
+    "description": "Multi-agent LLM system (LangGraph + MCP) for drug safety signal screening. 4 specialist agents query FAERS, drug labels, PubMed and ClinicalTrials.gov; every claim is cited and code-verified. 93% accuracy vs 83% single-agent. Langfuse tracing, Prometheus/Grafana monitoring, CI.",
+    "forks": 0,
+    "full_name": "Baidyam/pharmacovigilance-signal-agents",
+    "license_id": "MIT",
+    "platform": "github",
+    "pushed_at": "2026-12-31T05:20:28Z",
+    "reasons": [
+      "category:ai-agents",
+      "keyword:agent",
+      "keyword:mcp",
+      "keyword:llm",
+      "keyword:rag",
+      "recently-active",
+      "license:MIT",
+      "emerging"
+    ],
+    "score": 0.85625895,
+    "source_id": "1497119355",
+    "stars": 0,
+    "url": "https://github.com/Baidyam/pharmacovigilance-signal-agents"
+  },
+  {
+    "auto_fork_eligible": false,
+    "category": "ai-agents",
     "description": "MCP server with robot-fleet and ROS 2 docs tools behind a permission policy, and a tool-using agent evaluated on approvals, tool failures and prompt injection",
     "forks": 0,
     "full_name": "haroonkhan02/agent-mcp-robotics",
@@ -4758,29 +4782,5 @@
     "source_id": "1077028005",
     "stars": 0,
     "url": "https://github.com/Sohail-AI-Architect/connect_agent_mcp_server"
-  },
-  {
-    "auto_fork_eligible": false,
-    "category": "ai-agents",
-    "description": "RV dealer portal with an embedded Claude assistant: Next.js and ASP.NET Core portal, Python RAG and tool-using agent with an eval suite gating CI, MCP servers for the portal and Microsoft 365, Fabric reporting, Azure via Bicep",
-    "forks": 0,
-    "full_name": "methos237/dealer-assistant",
-    "license_id": "AGPL-3.0",
-    "platform": "github",
-    "pushed_at": "2026-11-24T16:50:49Z",
-    "reasons": [
-      "category:ai-agents",
-      "keyword:agent",
-      "keyword:mcp",
-      "keyword:llm",
-      "keyword:rag",
-      "recently-active",
-      "license:AGPL-3.0",
-      "emerging"
-    ],
-    "score": 0.8557987,
-    "source_id": "1392431489",
-    "stars": 0,
-    "url": "https://github.com/methos237/dealer-assistant"
   }
 ]
