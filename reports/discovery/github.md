@@ -1,7 +1,7 @@
 # GitHub Discovery Garden
 
-- total census repositories scanned: **1728000**
-- latest census cursor: **4947404**
+- total census repositories scanned: **1736000**
+- latest census cursor: **4970186**
 - retained candidates: **200**
 - governed fork queue: **64**
 
@@ -36,12 +36,12 @@
 ### networking
 
 - **HyNetworks/hysteria** — score=0.934, stars=23448; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
-- **yuhaiin/yuhaiin** — score=0.925, stars=170; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
+- **yuhaiin/yuhaiin** — score=0.925, stars=169; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 - **MiChongs/WutherCore** — score=0.905, stars=56; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:wireguard
 - **keminar/anyproxy** — score=0.903, stars=33; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
 - **tokyoxpa3/5G-Proxy-Client** — score=0.897, stars=24; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:tcp
 - **hedioum/Hedioum-Pool-Tunnel** — score=0.897, stars=143; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:vpn
-- **blue0x1/rosemary** — score=0.886, stars=17; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:network
+- **blue0x1/Rosemary** — score=0.888, stars=19; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:network
 - **v2macapp/noleaker** — score=0.886, stars=40; category:networking, keyword:proxy, keyword:tun, keyword:quic, keyword:dns
 
 ### security-sandbox
